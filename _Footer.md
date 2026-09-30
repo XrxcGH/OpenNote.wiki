@@ -1,0 +1,1 @@
+OpenNote is licensed under the [Apache License 2.0](https://github.com/XrxcGH/OpenNote/blob/main/LICENSE). [Repository](https://github.com/XrxcGH/OpenNote) | [Issues](https://github.com/XrxcGH/OpenNote/issues) | [Releases](https://github.com/XrxcGH/OpenNote/releases)

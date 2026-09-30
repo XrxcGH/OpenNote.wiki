@@ -1,0 +1,63 @@
+# Development updates
+
+News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
+
+## Sep 30, 2026: Phases 2 to 14 move forward in parallel
+
+With Phases 0 and 1 done, work on the later phases has started on separate branches, so several parts of the app grow at once. None of it is released yet, and each phase merges into the main branch only when it passes its exit gate.
+
+Early work so far:
+
+| Phase | Early work |
+|---|---|
+| 2 | The app's front-end skeleton, themes that apply before the window shows, the notebook tree with drag and drop, a Trash view, the command palette, and the update notice |
+| 3 | The note file format specification, and the test tools for safe saves and crash recovery |
+| 4 to 6 | The text editor libraries, the pen core (stroke shaping, pressure curves, erasers, and a lasso), and the paper backgrounds and page layout |
+| 7 and 8 | A table and formula engine, sorting and filters, and a rebuildable search index with saved searches, backlinks, and tags |
+| 9 and 10 | Recording the microphone and system audio to small files, recovery after a crash, and the math parser and grapher curves |
+| 11 and 12 | Export to Markdown, HTML, and Word, text in images, handwriting recognition, and a transcription queue, all tested so they can't reach the network |
+| 13 and 14 | Crash reports that you choose to send, a nightly test workflow, and release checks |
+
+A timers core for the planned timer tools is also under way.
+
+## Sep 30, 2026: Phase 1 results, the four spikes
+
+Phase 1 ran four throwaway experiments. Each one asked a risky question before real code depended on the answer. All four are now answered and recorded as decisions.
+
+| Question | The answer in plain words |
+|---|---|
+| Is pen ink fast enough in the web engine OpenNote uses? | Close. On a fast 120 Hz screen, ink appeared about 14 ms after the pen moved, which is about one frame behind a plain Windows window. The team keeps the plan and will try two fixes in Phase 5. A check with a real Surface Pen and a Wacom tablet, filmed in slow motion, is still to do. |
+| Can typing stay fast on a freeform page with several text boxes, zoom, and ink? | Yes, with three rules. Long notes need their paragraphs drawn separately, and ink must be drawn in cached tiles. Drawing a key press takes under 16 ms. The screen adds another 9 to 14 ms before you see it. |
+| Does a PDF match the page on screen? | Yes, to within 1 pixel at the screen's own detail, once two layout rules are followed. Ink stays as sharp vector shapes. Long exports run in a hidden window, so typing never stalls. |
+| Can OpenNote record the microphone and system audio together? | Yes. The two sounds are kept as separate tracks, lined up by one clock. Three hours of one track takes about 44 MB. Windows sends no system audio during silence, so OpenNote fills those gaps. |
+
+Two checks still need a person with real hardware: the pen camera check, and the audio tests with headsets and a three-hour recording. The decision records cover [ink latency](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0004-ink-latency.md), [text on a freeform page](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0005-freeform-text.md), [PDF export](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0006-pdf-export.md), and [audio capture](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0007-audio-capture.md).
+
+## Sep 30, 2026: Release files get clear names
+
+Pull request 3 settled what a release contains. Each release will carry one exe for each kind of Windows PC, named so that you can pick the right one.
+
+| File | For |
+|---|---|
+| `OpenNote_Windows64.exe` | 64-bit Windows, on most PCs |
+| `OpenNote_Windows32.exe` | 32-bit Windows |
+| `OpenNote_WindowsARM64.exe` | PCs with Arm processors, such as Snapdragon laptops |
+
+Each exe has a signature file beside it. The release also holds a small manifest, `latest.json`, which the app reads to find updates. You never need to download those two by hand. Later macOS and Linux builds will follow the same pattern, as `OpenNote_macOS.dmg` and `OpenNote_Linux.AppImage`.
+
+The release workflow builds all three exes and stops if any one fails or is unsigned, so a release never goes out half done. See [Installing and updating](Installing-and-Updating).
+
+## Sep 30, 2026: Phase 0, the foundation, is done
+
+Phase 0 built the base that every later phase relies on. It has no features for note-takers yet.
+
+- An empty OpenNote window that opens with one command and uses the brand colors and fonts.
+- Automatic checks on every change: formatting, linting, type checks, tests, and a build on Windows.
+- A quality gate called CHECKS that reviews writing, code, and design tokens.
+- A release workflow that builds the Windows exes and publishes them when a maintainer pushes a version tag.
+- Templates for issues and pull requests, a code of conduct, and a record format for big decisions.
+- The license: Apache 2.0, so anyone can use, change, and share OpenNote for free.
+
+## Sep 30, 2026: The plan
+
+The first pull request added the planning documents: research on popular note apps, the development plan, the brand and interface guide, the feature specification, wireframes of each screen, and CHECKS. Read them in the [repository](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md).
