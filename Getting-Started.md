@@ -1,6 +1,6 @@
 # Getting started
 
-Status: no release exists yet, so there is nothing to download today. This page describes how getting started will work. First-run setup and the look choices are planned for Phase 2. See [Roadmap and status](Roadmap-and-Status).
+OpenNote is available as a test build. Phase 2 shipped the responsive layout, themes, and first-run setup. Download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
 
 ## Download OpenNote
 
@@ -18,41 +18,36 @@ The release also holds files that end in `.sig` and a file named `latest.json`. 
 
 OpenNote runs on Windows 10 (version 22H2) and Windows 11. It uses Microsoft Edge WebView2, which is already part of both. If it is missing, OpenNote offers Microsoft's small installer.
 
-Early test builds may not be code-signed yet. Edge may say that the file isn't commonly downloaded, and Windows SmartScreen may say "Windows protected your PC". Only download OpenNote from the Releases page above. Then choose Keep, then More info, then Run anyway. The release checklist requires code signing before the first beta.
-
 ## First-run setup
 
-The first time you open OpenNote, a short setup asks five things. Each step has a Back button that keeps what you entered.
+The first time you open OpenNote, a short setup asks where to keep your notes, which theme you prefer, and whether to enable optional smart features.
 
-1. Welcome. One sentence about what OpenNote is.
-2. Choose your look. See the next section.
-3. Where to keep things. Pick the notes folder, where the app lives, and your first notebook. See [Installing and updating](Installing-and-Updating).
-4. Smart features. Choose Recommended, Custom, or Not now. See [On-device intelligence](On-Device-Intelligence).
-5. Bring your notes. Import from OneNote or Evernote, or skip. See [Import and export](Import-and-Export).
+### Choose your look
 
-## Choose your look
-
-OpenNote has two themes. Daylight is warm paper with walnut ink. Evening is the dark version.
+OpenNote has two themes:
 
 | Choice | What it does |
 |---|---|
-| Light | Always uses Daylight |
-| Dark | Always uses Evening |
+| Light | Always uses warm paper with dark ink |
+| Dark | Always uses a dark background |
 | Match Windows | Follows the Windows light or dark setting, and switches when Windows does |
 
-Setup shows the three choices as preview cards, and the whole screen changes as you pick. The card that matches your current Windows setting is selected in advance, so Continue keeps what you already use.
+Setup shows the three choices as preview cards, and the whole screen changes as you pick. The card that matches your current Windows setting is selected in advance, so clicking Continue keeps what you already use.
 
 You can change the look at any time:
 
-- Select the sun and moon button in the title bar. A long press or right-click shows all three choices.
+- Click the sun and moon button in the title bar.
 - Press Ctrl+Shift+D.
-- Run "Toggle dark mode" from the command palette (Ctrl+K).
-- Open Settings, then Appearance.
+- Open Settings, then choose a theme.
 
-Switching keeps your place on the page. Notes don't change, and ink uses each pen's light or dark color. A separate "Page color" setting keeps white pages inside the dark interface. Windows contrast themes always take priority.
+Switching keeps your place on the page. Notes don't change, and pens use each theme's colors.
+
+### Where to keep your notes
+
+You choose a folder for your notes on first launch. OpenNote can keep them in Documents, on a USB drive, or on cloud storage like OneDrive. The folder can be anywhere Windows lets you write files.
 
 ## What next
 
 - Learn how notes are organized in [Notebooks, sections, and pages](Notebooks-Sections-and-Pages).
-- See the planned shortcuts in [Keyboard shortcuts](Keyboard-Shortcuts).
+- See the keyboard shortcuts in [Keyboard shortcuts](Keyboard-Shortcuts).
 - If something goes wrong, read [Troubleshooting](Troubleshooting).

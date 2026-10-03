@@ -2,6 +2,14 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 2, 2026: Phase 2 ships—app shell and navigation
+
+Phase 2 merged into main today as [pull request #8](https://github.com/XrxcGH/OpenNote/pull/8). The app now has a responsive three-pane layout (notebook tree, page content, details), light and dark themes that match Windows, a command palette and shortcut reference, first-run setup, the self-updater, and keyboard navigation throughout. All E2E keyboard tests pass, accessibility checks pass, and start-up meets the performance budget.
+
+The pre-merge review found five issues that the team fixed: one prevented people from closing the app when notes couldn't be saved; another was seeding unwanted sample notebooks and claiming unsaved notes were saved; a third fixed deleting the old exe after moving the app; the fourth refused network and device paths for notes folders; and the fifth pinned the updater to GitHub rather than risking third-party hosts.
+
+Phase 3 will bring the note file format, safe saves, crash recovery, undo, Trash restore, and page history. That work is in review and will merge as the next pull request.
+
 ## Sep 30, 2026: Phases 2 to 14 move forward in parallel
 
 With Phases 0 and 1 done, work on the later phases has started on separate branches, so several parts of the app grow at once. None of it is released yet, and each phase merges into the main branch only when it passes its exit gate.

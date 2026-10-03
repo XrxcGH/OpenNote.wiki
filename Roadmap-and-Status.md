@@ -6,14 +6,14 @@ There is no release yet. Test builds may appear along the way, and from Phase 2 
 
 ## Phases
 
-Phases 0 and 1 are done. Phases 2 to 14 are in progress, with early work started on most of them. That work lives on separate branches and isn't released.
+Phases 0, 1, and 2 are done. Phases 3 to 14 are in progress, with early work started on most of them. That work lives on separate branches and isn't released.
 
 | Phase | Name | What it delivers | Status |
 |---|---|---|---|
 | 0 | Foundation | A project that builds, tests, and ships: an empty window, quality checks, continuous integration, and a release workflow | Done |
 | 1 | Spikes | Four experiments that answer the riskiest questions: ink speed, typing on a freeform page, PDF export, and audio capture | Done |
-| 2 | App shell and navigation | Light and dark themes, the notebook tree, the command palette, settings, first-run setup, and the self-updater | In progress |
-| 3 | Document model and storage | The note file format, safe saves, crash recovery, undo, Trash, and page history | In progress |
+| 2 | App shell and navigation | Light and dark themes, the notebook tree, the command palette, settings, first-run setup, and the self-updater | Done (Oct 2, 2026, [PR #8](https://github.com/XrxcGH/OpenNote/pull/8)) |
+| 3 | Document model and storage | The note file format, safe saves, crash recovery, undo, Trash, and page history | In review, PR next |
 | 4 | Typed notes | Text boxes anywhere on a page, formatting, Markdown shortcuts, images, basic tables, and code blocks | In progress |
 | 5 | Ink | Pens, erasers, palm rejection, a lasso, and shape recognition | In progress |
 | 6 | Page views and export | Infinite and paginated pages, paper backgrounds, printing, and PDF export that matches the screen | In progress |
