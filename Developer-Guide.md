@@ -59,6 +59,14 @@ Details are in [Development process](Development-Process).
 - UI code uses design tokens only. To change how OpenNote looks, edit `brand/tokens.json`, run `npm run tokens`, and commit both together. Never edit the generated files by hand.
 - Anything hard to reverse needs an architecture decision record before the code. See [Design decisions](Design-Decisions).
 
+## Note file format and storage
+
+The note file format is frozen and specified in [`docs/format/README.md`](https://github.com/XrxcGH/OpenNote/blob/main/docs/format/README.md) in the repository. A notebook is a folder; sections are subfolders; each page is a folder with `page.json` (the source of truth), a readable `page.md` copy, and an `assets/` folder for images and recordings. The `crates/core` library implements reading, writing, and atomic saves.
+
+Crash recovery works in three sentences: edits reach a write-ahead journal before the page changes. If the app stops, the journal is replayed on the next open, bringing the page to the exact state it was in when the crash happened. The kill-harness test kills the app 1,000 times during saves and finds no damage.
+
+To run the crash-safety test locally, build the optimized `perf` profile and run `cargo crashtest measure all --dir /tmp`, which will take time. Read the instructions in [DEVELOPMENT.md](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md#6-testing-strategy) for how to set up and run the full test suite.
+
 ## Where to go next
 
 - [Architecture overview](Architecture-Overview) explains how the parts fit together.

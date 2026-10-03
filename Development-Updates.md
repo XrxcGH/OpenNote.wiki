@@ -2,6 +2,20 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 2, 2026: Phase 3 ships—document model and storage
+
+Phase 3 merged into main today as [pull request #9](https://github.com/XrxcGH/OpenNote/pull/9). The app now has a solid foundation for keeping your notes safe. Here's what's inside.
+
+Your notes are plain files in a folder on your computer. One folder holds a notebook, subfolders hold sections, and each page lives in its own folder with a `page.json` that stores everything, plus a readable `page.md` copy, and an `assets/` folder for images and audio. The specification lives in `docs/format/` on GitHub and is complete enough for another program to read your notebooks.
+
+Every save is atomic: the app writes to a temporary file, flushes it to disk, then renames it in place. A crash while saving can't damage a page. If the app stops unexpectedly, a small write-ahead journal records what happened, and the next time you open your notebook, the journal replays your work. The kill-harness test crashed the core 1,000 times while saving—with seeds triggering fails at random moments, just after a save step, and at armed fail points—and never lost or damaged a page.
+
+Undo and redo work across text, ink, and every kind of content. Deleted pages and notebooks go to Trash, where they wait 30 days before being removed. Old versions of each page are kept in history and can be restored whole or by block. External edits are detected: if another program changes a file while your page is open, the app brings those changes in safely. Cloud folders like OneDrive and Dropbox are detected and handled so they can't corrupt a notebook. Scheduled backups run in the background, keeping sets under a retention rule.
+
+The pre-merge review found eight issues, all fixed before the merge. Recovery meets its time gate on a quiet machine and within 97 ms on average. The app passes all property-based, fuzz, and crash-safety tests on the reference architecture.
+
+Next comes Phase 4: the typed notes editor. While that work finishes, the cores for every later phase are being built in parallel—table engines, search indexes, ink rendering, audio recording, math parsing, import tools, and on-device intelligence—so phases can wire together quickly once the wiring layer is in place.
+
 ## Oct 2, 2026: Phase 2 ships—app shell and navigation
 
 Phase 2 merged into main today as [pull request #8](https://github.com/XrxcGH/OpenNote/pull/8). The app now has a responsive three-pane layout (notebook tree, page content, details), light and dark themes that match Windows, a command palette and shortcut reference, first-run setup, the self-updater, and keyboard navigation throughout. All E2E keyboard tests pass, accessibility checks pass, and start-up meets the performance budget.

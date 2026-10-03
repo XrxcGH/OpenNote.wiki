@@ -4,6 +4,7 @@
 
 - [Getting started](Getting-Started)
 - [Installing and updating](Installing-and-Updating)
+- [Where your notes are stored and how they stay safe](Note-Storage-and-Safety)
 - [Notebooks, sections, and pages](Notebooks-Sections-and-Pages)
 - [Typed notes](Typed-Notes)
 - [Ink and drawing](Ink-and-Drawing)
