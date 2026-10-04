@@ -26,6 +26,7 @@
 
 - [Roadmap and status](Roadmap-and-Status)
 - [Development updates](Development-Updates)
+- [Testing the beta](Testing-the-beta)
 
 ### Developers
 

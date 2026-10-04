@@ -6,7 +6,7 @@ There is no release yet. Test builds may appear along the way, and from Phase 2 
 
 ## Phases
 
-Phases 0, 1, 2, and 3 are done. Phases 4 to 14 are in progress, with the cores and wiring for most of them under way. That work lives on separate branches and isn't released.
+Phases 0 to 4 are done. Phases 5 to 12 are built and in beta testing. Phases 13 to 14 are built but waiting on the beta period, code signing, and the update key. That work lives on separate branches.
 
 | Phase | Name | What it delivers | Status |
 |---|---|---|---|
@@ -14,17 +14,17 @@ Phases 0, 1, 2, and 3 are done. Phases 4 to 14 are in progress, with the cores a
 | 1 | Spikes | Four experiments that answer the riskiest questions: ink speed, typing on a freeform page, PDF export, and audio capture | Done |
 | 2 | App shell and navigation | Light and dark themes, the notebook tree, the command palette, settings, first-run setup, and the self-updater | Done (Oct 2, 2026, [PR #8](https://github.com/XrxcGH/OpenNote/pull/8)) |
 | 3 | Document model and storage | The note file format, safe saves, crash recovery, undo, Trash, and page history | Done (Oct 2, 2026, [PR #9](https://github.com/XrxcGH/OpenNote/pull/9)) |
-| 4 | Typed notes | Text boxes anywhere on a page, formatting, Markdown shortcuts, images, basic tables, and code blocks | In progress (typed notes editor) |
-| 5 | Ink | Pens, erasers, palm rejection, a lasso, and shape recognition | Cores in progress, wiring after Phase 4 |
-| 6 | Page views and export | Infinite and paginated pages, paper backgrounds, printing, and PDF export that matches the screen | Cores in progress, wiring after Phase 4 |
-| 7 | Smart tables and charts | Tables with formulas, sorting, and filters, plus charts made from them | Cores in progress, wiring after Phase 4 |
-| 8 | Search and linking | Instant search, page links, backlinks, and tags | Cores in progress, wiring after Phase 4 |
-| 9 | Audio recording | Recording with the microphone and system audio, and notes time-stamped to the sound | Cores in progress, wiring after Phase 4 |
-| 10 | Math and study tools | Math blocks, a function grapher, flashcards, and quizzes | Cores in progress, wiring after Phase 4 |
-| 11 | Import and export | Markdown, HTML, Word, and PDF export, and import from OneNote, Evernote, and Markdown folders | Cores in progress, wiring after Phase 4 |
-| 12 | On-device intelligence | Text in images, handwriting recognition, and transcription that run on your PC | Cores in progress, wiring after Phase 4 |
-| 13 | Hardening and beta | Fixes from soak and fuzz tests, an accessibility audit, translation files, and a public beta | Cores in progress, wiring after Phase 4 |
-| 14 | Windows release | The release checklist, signed exes, and version 1.0.0 | Cores in progress, wiring after Phase 4 |
+| 4 | Typed notes | Text boxes anywhere on a page, formatting, Markdown shortcuts, images, basic tables, and code blocks | Done (Oct 2, 2026, [PR #15](https://github.com/XrxcGH/OpenNote/pull/15)) |
+| 5 | Ink | Pens, erasers, palm rejection, a lasso, and shape recognition | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 6 | Page views and export | Infinite and paginated pages, paper backgrounds, printing, and PDF export that matches the screen | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 7 | Smart tables and charts | Tables with formulas, sorting, and filters, plus charts made from them | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 8 | Search and linking | Instant search, page links, backlinks, and tags | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 9 | Audio recording | Recording with the microphone and system audio, and notes time-stamped to the sound | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 10 | Math and study tools | Math blocks, a function grapher, flashcards, and quizzes | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 11 | Import and export | Markdown, HTML, Word, and PDF export, and import from OneNote, Evernote, and Markdown folders | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 12 | On-device intelligence | Text in images, handwriting recognition, and transcription that run on your PC | Built and in beta testing (Beta 4, 0.1.0-beta.4) |
+| 13 | Hardening and beta | Fixes from soak and fuzz tests, an accessibility audit, translation files, and a public beta | Built, waiting on beta period and code signing |
+| 14 | Windows release | The release checklist, signed exes, and version 1.0.0 | Built, waiting on beta period and update key |
 
 ## After the Windows release
 

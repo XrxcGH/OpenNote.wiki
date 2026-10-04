@@ -2,6 +2,16 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 3, 2026: Beta 4 brings all phases into one Windows build
+
+Beta 4 (version 0.1.0-beta.4) integrates every feature built so far into one test build. Phases 2 through 4 are merged from main, and Phases 5 through 12 have been wired into the app for beta testing. This build carries everything except release signing (Phase 14) and the final hardening pass (Phase 13).
+
+The build includes 142 of 168 planned quality-of-life features, plus 11 smaller lanes and a new Connectors settings page. Only start-up was tested by agents; everything else is for hand testing. A [test checklist](Testing-the-beta) guides people through each phase's features and known issues.
+
+The three requests from the owner are in this build: new pages now show only the title and a gray "Changed ..." subtitle with no separate date box; text on lined paper sits on the rules with no rules cutting through text boxes; and the page area shrinks and grows with the window without leaving dead space to scroll into.
+
+Beta 4 is available as `OpenNote_Windows64.exe` (version 0.1.0-beta.4, unsigned). See the [test checklist](Testing-the-beta) for setup and results. The build is [PR #16](https://github.com/XrxcGH/OpenNote/pull/16), not yet merged.
+
 ## Oct 2, 2026: Phase 3 ships—document model and storage
 
 Phase 3 merged into main today as [pull request #9](https://github.com/XrxcGH/OpenNote/pull/9). The app now has a solid foundation for keeping your notes safe. Here's what's inside.
