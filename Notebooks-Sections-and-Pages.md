@@ -1,6 +1,6 @@
 # Notebooks, sections, and pages
 
-OpenNote organizes notes the way OneNote does. Phase 2 shipped the tree with create, rename, reorder, and color. Phase 3 will add saving to disk and Trash restore.
+OpenNote organizes notes the way OneNote does. Beta 4 has full notebook management, Trash with restore, undo, page history, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## How notes are organized
 
@@ -8,31 +8,26 @@ OpenNote organizes notes the way OneNote does. Phase 2 shipped the tree with cre
 |---|---|
 | Notebook | A folder of related notes, such as a course or a project |
 | Section | A group of pages inside a notebook |
+| Section group | A folder of sections inside a notebook |
 | Page | One note, where you write, draw, and record |
 
 On disk, a notebook is a folder, each section is a subfolder, and each page is a folder of its own. You can open your notes in another app at any time.
 
-## What you can do now
+## What you can do
 
-- **Create** notebooks, sections, and pages
-- **Rename** them
-- **Reorder** them by dragging
-- **Color** sections and pages
-- **Delete** to Trash (restore comes in Phase 3)
-- **Navigate** with the keyboard: arrow keys move around, Enter opens a page
-
-## What's coming
-
-- Safe saves and crash recovery (Phase 3)
-- Trash with restore (Phase 3)
-- Page history and version comparison (Phase 3 and 4)
-- Undo and redo (Phase 3)
-- Subpages and section groups (Phase 2)
-- Quick switcher to find pages (Phase 2)
-- Breadcrumb navigation (Phase 2)
-- Back and forward between visited pages (Phase 2)
-- Scheduled backups (Phase 3)
-- Archive for finished items (Phase 8)
+| Feature | Status |
+|---|---|
+| Create, rename, reorder | Built. Create notebooks, sections, and pages. Rename and reorder by dragging. |
+| Color sections and pages | Built. Color-code your notes. |
+| Delete to Trash | Built. Trash restores items for 30 days, then deletes them. |
+| Page history | Built. See old versions of a page and restore any one of them. |
+| Undo and redo | Built. Works across text, ink, and all content. |
+| Section groups | Built. Folders of sections inside a notebook. |
+| Quick switcher | Built. Ctrl+O finds a page by name, recent pages first. |
+| Navigation | Built. Arrow keys move around, Tab opens the next page in sequence. |
+| Breadcrumbs and back/forward | Built. Navigate with breadcrumbs or back and forward buttons. |
+| Scheduled backups | Built. Automatic backups run in the background. |
+| Archive | Built. Mark notebooks or sections as finished. |
 
 ## Keeping notes safe
 

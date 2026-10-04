@@ -1,30 +1,33 @@
 # Audio recording
 
-Status: planned for Phase 9. A Phase 1 test showed that recording both the microphone and system audio works, and early recording code exists. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Record lectures and meetings with timestamps on your notes. Beta 4 has the core recording tools with microphone and system audio, timestamps on text and ink, playback with speed control, and trim and split. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
-## How it will work
+## How it works
 
 Press Record, and OpenNote captures your microphone. Optionally, it also captures what your PC plays, which helps with meetings and online lectures. A clear on-screen indicator shows whenever recording is on. Recording never starts by itself.
 
 While you record, every stroke and text change gets a timestamp. Later, tap a word or a stroke to hear that moment. A highlight moves along the page during playback. A page can hold several recordings, and you can pause and resume.
 
-## Planned features
+## What you can do
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Microphone and system audio | Records both at the same time, as separate tracks | 9 |
-| Timestamps | Every stroke and text change made while recording is time-stamped | 9 |
-| Tap to hear | Tap any word or stroke to play that moment | 9 |
-| Pause and resume | Several recordings per page | 9 |
-| Playback speed | 0.5x to 3x without changing pitch, skip silence, and 10-second skips | 9 |
-| Recording guard | A level meter, and warnings if the microphone goes silent or disconnects, or if disk space or battery runs low | 9 |
-| Trim, split, and remove parts | Cut an "off the record" part from the audio and its transcript | 9 |
-| Snap the screen | A shortcut captures a slide or whiteboard onto the page, time-stamped | 9 |
-| Audio and video files | Drop an MP3, M4A, WAV, or MP4 file onto a page for the same player and notes | 9 |
-| Video links | Paste a YouTube, Vimeo, or podcast link to embed a player with time-stamped notes | 9 |
-| Meeting audio | Records Teams, Zoom, and Google Meet audio without a bot | 9 |
-| Transcripts | Automatic, with a summary, speaker labels, and clickable timestamps. See [On-device intelligence](On-Device-Intelligence). | 9 and 12 |
-| Live captions | Shows speech as text while recording | 12 |
+| Feature | Status |
+|---|---|
+| Microphone and system audio | Built. Records both at the same time, as separate tracks. |
+| Timestamps | Built. Every stroke and text change made while recording is time-stamped. |
+| Tap to hear | Built. Tap any word or stroke to play from that moment. |
+| Pause and resume | Built. Several recordings per page. |
+| Playback speed | Built. 0.5x to 3x without changing pitch, skip silence, and 10-second skips. |
+| Recording level meter | Built. Shows the microphone input level. |
+| Trim, split, and remove parts | Built. Cut an "off the record" part from the audio. |
+| Screen snap | Built. A shortcut captures a slide or whiteboard onto the page, time-stamped. |
+| Audio and video files | Built. Drop an MP3, M4A, WAV, or MP4 file onto a page for the same player and notes. |
+| Voice enhancement | Built. Makes a quiet voice clearer. |
+| Recording storage list | Built. Compress a recording to save space, or remove its audio and keep the transcript. |
+| Transcript block | Built. Lists each line with its time; click to jump to that moment. |
+| Speakers and labels | Built. Rename a speaker once, and every line updates. |
+| Action items and chapters | Built. Pull out action items and chapters from a transcript. |
+| Meeting recap | Built. Copy a recap of the meeting with action items and key points. |
+| Transcripts and captions | Not yet built. The transcript block is ready, but the speech engine is not. See [On-device intelligence](On-Device-Intelligence). |
 
 ## Targets
 

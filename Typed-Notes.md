@@ -1,36 +1,35 @@
 # Typed notes
 
-Status: planned for Phase 4. Only early groundwork exists, and no release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Type and format text on your pages. Beta 4 has the core typed notes editor, formatting, styles, and typing helpers. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Where text goes
 
 A page can hold text in two ways. You can place text boxes anywhere on a page, as in OneNote, or stack them in a simple document flow. Each text box is its own editor, so a page can mix several text boxes with ink and images.
 
-Typing is planned to stay within 16 ms on the reference laptop, even in a 20-page note. The reference laptop has 4 cores, 8 GB of memory, and integrated graphics. See [Phase 1 spike results](Phase-1-Spike-Results) for how this was tested.
+## What you can do
 
-## Planned features
+| Feature | Status |
+|---|---|
+| Basic formatting | Built. Headings, bulleted and numbered lists, checkboxes, bold, italic, links, quotes, and callouts. |
+| Markdown shortcuts | Built. Type `# ` for a heading and other Markdown patterns, and paste Markdown. |
+| Images and attachments | Built. Paste, drag, or pick a file, then resize and crop. Attachments save back with your note. |
+| Tables and code blocks | Built. Basic tables and code blocks with syntax highlighting. See [Tables and charts](Tables-and-Charts) for smart tables with formulas. |
+| Spell check | Built. Uses the Windows spelling service. Several languages work at once, with a personal dictionary. |
+| Text styles | Built. Each text style (Normal, Heading 1-6, Page title, Quote, Code) can have its own font, size, color, and spacing per notebook. |
+| Slash menu | Built. Type "/" at the start of a line to insert a block, or use "Turn into" to change one. |
+| Outline and headings | Built. Alt+Shift+Up and Alt+Shift+Down move a paragraph with its children, or a heading with its section. |
+| Typing helpers | Built. Auto-replace, and Alt+Shift+D, T, and F to insert the date, the time, or both. |
+| Paste shortcuts | Built. Paste a web address over selected words to make a link. Broken lines from PDFs are joined. |
+| Page templates and series | Built. Start a page from a template, or make one a step in a series. |
+| Markdown source view | Built. Show a page as Markdown text that you can edit. |
+| Read aloud | Built. Read a page or selection with Windows voices, with each word highlighted. |
+| Reading order | Built. See a page's items in the order that screen readers and Tab visit them. |
+| Alt text | Built. Describe any image or object, or mark it as decorative. |
+| Find and replace | Built. Find text across a page and replace it. |
+| Word count and table of contents | Built. Count words and show a table of contents. |
+| Extract and embed | Built. Pull out a section into a new page, merge pages, split a page, or embed one page inside another. |
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Basic formatting | Headings, bulleted and numbered lists, checkboxes, bold, italic, links, quotes, and callouts | 4 |
-| Markdown shortcuts | Type `# ` for a heading and other Markdown patterns, and paste Markdown | 4 |
-| Images | Paste, drag, or pick a file, then resize and crop | 4 |
-| Basic tables and code blocks | Code blocks have syntax highlighting. See [Tables and charts](Tables-and-Charts) for smart tables. | 4 |
-| Spell check | Uses the Windows spelling service. Several languages work at once, with a personal dictionary. | 4 |
-| Editable text styles | Give Normal text, Heading 1 to 6, Page title, Quote, and Code their own font, size, color, and spacing for each notebook | 4 |
-| Slash menu | Type "/" at the start of a line to insert a block, or use "Turn into" to change one | 4 |
-| Outline moves and folding | Alt+Shift+Up and Alt+Shift+Down move a paragraph with everything under it. Headings and list items fold. | 4 |
-| Typing helpers | A personal AutoCorrect list, and Alt+Shift+D, T, and F to insert the date, the time, or both | 4 |
-| Paste extras | Paste a web address over selected words to make a link. Broken lines from PDFs are joined. | 4 |
-| Page templates | Start a page from a template, such as a dated log or a meeting agenda | 4 |
-| Markdown source view | Shows a typed page as Markdown text that you can edit | 4 |
-| Read aloud | Reads a page or selection with the voices installed on Windows, and highlights each word | 4 |
-| Reading order | Lists a page's items in the order that screen readers and the Tab key visit them | 4 |
-| Alt text | Describe any image, drawing, or object, or mark it as decorative | 4 |
-| Compare versions | Shows what changed between two versions of a page, and restores one part of it | 4 |
-| Clean paste | Pasting from the web keeps structure and drops stray fonts and colors. Ctrl+Shift+V pastes plain text. | Not set yet |
-
-Every automatic change, such as a Markdown shortcut or AutoCorrect, is undone with one Ctrl+Z. Each helper can be turned off.
+Every automatic change, such as a Markdown shortcut or AutoCorrect, is undone with one Ctrl+Z. Each helper can be turned off in Settings.
 
 ## Good to know
 

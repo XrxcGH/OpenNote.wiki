@@ -1,6 +1,6 @@
 # Getting started
 
-OpenNote is available as a test build. Phase 2 shipped the responsive layout, themes, and first-run setup. Download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
+Beta 4 is now available for testing. It includes Phases 2 to 4 from the main branch, plus Phases 5 to 12 built and integrated. Download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
 
 ## Download OpenNote
 
@@ -20,7 +20,7 @@ OpenNote runs on Windows 10 (version 22H2) and Windows 11. It uses Microsoft Edg
 
 ## First-run setup
 
-The first time you open OpenNote, a short setup asks where to keep your notes, which theme you prefer, and whether to enable optional smart features.
+The first time you open OpenNote, a short setup asks where to keep your notes, which theme you prefer, and whether to enable optional smart features. A new page starts with just your title and a gray "Changed ..." subtitle—no separate date box.
 
 ### Choose your look
 

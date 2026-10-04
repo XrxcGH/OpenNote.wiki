@@ -2,7 +2,7 @@
 
 OpenNote is built in phases. Each phase adds a small set of features and ends with an exit gate: tests and measurements that must pass before the next phase counts as done. The plan has no dates on purpose. The gates decide when to move on.
 
-There is no release yet. Test builds may appear along the way, and from Phase 2 on they update themselves. A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
+Beta 4 is now available for testing. It integrates Phases 2 to 4 from the main branch, plus Phases 5 to 12 built and ready. A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
 
 ## Phases
 

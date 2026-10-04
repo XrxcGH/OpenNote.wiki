@@ -1,23 +1,33 @@
 # Productivity and study tools
 
-Status: planned, in Phases 8, 10, and 11. A timers core is in early development. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Manage time, tasks, and study materials without notifications or gamification. Beta 4 has tool windows for timers, a calculator, unit converter, flashcards, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 These tools help with time, tasks, and study. They need no account and work offline. They follow the brand rules: no streaks, scores, badges, or nagging. Nothing notifies you unless you set a reminder or a timer notice yourself.
 
-## Timers
+## Timers and calculator
 
-Planned for Phase 10.
+| Feature | Status |
+|---|---|
+| Countdown, stopwatch, and focus timers | Built. Three kinds with configurable work and break lengths. |
+| Timer names | Built. Give each timer a name. |
+| Timer display | Built. A running timer shows as a small chip in the title bar or in a tool window. |
+| Windows notification | Built. Optional at the end of each timer. |
+| Calculator pop-out | Built. The calculator opens in its own small window. |
+| Unit converter | Built. Convert between units of measurement. |
+| Reference tables | Built. Store and access reference information. |
 
-- Three kinds: a countdown, a stopwatch with laps, and a focus timer with work and break lengths you set, such as 25 and 5 minutes.
-- Several timers can run at once, each with a name.
-- A running timer shows as a small chip in the title bar or in a tool window.
-- Timers count by the clock, so they stay correct across sleep. A timer that ends during sleep shows as finished when the PC wakes.
-- A Windows notification at the end is optional for each timer.
-- There are no streaks, totals, or session history.
+Timers count by the clock, so they stay correct across sleep. There are no streaks, totals, or session history.
 
-## Calculator pop-out
+## Study features
 
-Planned for Phase 10. The calculator opens in its own small window.
+| Feature | Status |
+|---|---|
+| Flashcards | Built. Question and answer, fill-in-the-blank, multiple choice, and image occlusion cards. |
+| Card review | Built. Spaced repetition scheduling. |
+| Exam countdown | Built. Count down to an exam date. |
+| Timetable | Built. Create and share a timetable. |
+| Reminders and due dates | Built. Set reminders and due dates on notes. |
+| Citation support | Built. Add citations to notes. |
 
 - A scientific calculator with expression entry, history, memory keys, degrees and radians, constants, and unit conversion.
 - A Graphing tab uses the function grapher. Type functions, zoom, pan, and trace points.

@@ -1,22 +1,23 @@
 # Page views, printing, and PDF
 
-Status: planned for Phase 6. A test in Phase 1 showed that PDF export can match the screen, and early work on page layout has started. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
-
-This phase delivers a top request from OpenNote's owner: seeing page breaks.
+Choose how your page looks and print or export it. Beta 4 has infinite and paginated page views, paper backgrounds, printing, PDF export, and slide presentations. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Page views
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Infinite canvas or paginated | Switch each page between an endless canvas and sheets in Letter, A4, or a custom size | 6 |
-| Margins and page breaks | Shows visible margins and where pages break | 6 |
-| Manual page breaks | Start a new sheet where you choose | 6 |
-| Keep together | Keeps an image or table on one sheet | 6 |
-| Default paper size | Set a size for each notebook | 6 |
-| Sheet navigator | A strip of sheet thumbnails and a "Go to sheet" command. Writing past the last sheet adds a new one. | 6 |
-| Reading aids | A line focus band, soft page tints such as cream and sepia, extra spacing, and a maximum line width. These change only the display. | 6 |
-| Page gallery | A thumbnail of every page in a section | 6 |
-| Present as slides | Split a page at its headings and show each part full screen | 6 |
+| Feature | Status |
+|---|---|
+| Infinite canvas or paginated | Built. Switch each page between an endless canvas and sheets in Letter, A4, or custom sizes. |
+| Margins and page breaks | Built. Shows visible margins and where pages break. |
+| Manual page breaks | Built. Start a new sheet where you choose. |
+| Keep together | Built. Keeps an image or table on one sheet. |
+| Default paper size | Built. Set a size for each notebook. |
+| Sheet navigator | Built. A strip of sheet thumbnails and a "Go to sheet" command. Writing past the last sheet adds a new one. |
+| Paper and backgrounds | Built. Choose paper (blank, lined, grid, or dot) with backgrounds (white, warm, cream, sepia, or dark). |
+| Reading aids | Built. A line focus band, soft page tints, extra spacing, and a maximum line width. These change only the display. |
+| Page gallery | Built. A thumbnail of every page in a section. |
+| Slide presentation | Built. Split a page at its headings and show each part full screen. |
+| Laser pointer and fading ink | Built. Point to elements and watch ink fade for a presentation. |
+| Syllable counting | Built. Show syllables in text for reading instruction. |
 
 ## Paper backgrounds
 

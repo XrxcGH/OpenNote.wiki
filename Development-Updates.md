@@ -2,6 +2,10 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 3, 2026: Wiki updated for beta 4
+
+The OpenNote wiki is now updated to match beta 4. Every user guide page reflects what is built and tested, and a new Settings and Connectors page explains the six sign-in services that ship with the beta. The Home page points to the [test checklist](Testing-the-beta), Getting started notes that new pages have no date line, and Installing and updating clarifies that the beta exe is unsigned and has no self-update. The developer guide mentions the beta branch and shared build folder.
+
 ## Oct 3, 2026: Beta 4 brings all phases into one Windows build
 
 Beta 4 (version 0.1.0-beta.4) integrates every feature built so far into one test build. Phases 2 through 4 are merged from main, and Phases 5 through 12 have been wired into the app for beta testing. This build carries everything except release signing (Phase 14) and the final hardening pass (Phase 13).

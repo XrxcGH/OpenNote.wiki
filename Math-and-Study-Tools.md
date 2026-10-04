@@ -1,20 +1,22 @@
 # Math and study tools
 
-Status: planned for Phase 10, with one part (quick math) in Phase 7. Early work on the math parser and grapher curves has started. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Work with equations and study materials. Beta 4 has quick math, math blocks, a grapher, flashcards, and study tools. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Math
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Quick math | Type an expression such as `2.5*9.81=` and press Space to add the result. One Ctrl+Z removes it. | 7 |
-| Math blocks | LaTeX equations as blocks, or inline in a line of text | 10 |
-| Equation editing | Edit equations with a pen or a keyboard | 10 |
-| Function grapher | A Desmos-style graph with zoom and pan that exports as vector graphics | 10 |
-| Variables and units | Write `rent = 1,200`, then `rent * 12 =`, and the result updates. Units work too, as in `5 mi in km =`. | 10 |
-| Math that screen readers speak | Equations carry MathML behind them, so screen readers can read them aloud, show them in braille, and step through them term by term. Copy them as MathML or LaTeX. | 10 |
-| Handwritten math | Handwriting becomes editable equations: fractions, roots, integrals, matrices, and Greek letters | 5 and 12 |
+| Feature | Status |
+|---|---|
+| Quick math | Built. Type an expression such as `2.5*9.81=` and press Space to add the result. One Ctrl+Z removes it. |
+| Math blocks | Built. LaTeX equations as blocks or inline in text. |
+| Equation editing | Built. Edit equations with a pen or keyboard. |
+| Function grapher | Built. A Desmos-style graph with zoom and pan that exports as vector graphics. |
+| Variables and units | Built. Write `rent = 1,200`, then `rent * 12 =`, and the result updates. Units work too, as in `5 mi in km =`. |
+| Accessible math | Built. Equations carry MathML so screen readers can read them aloud, in braille, or step through term by term. Copy as MathML or LaTeX. |
+| Handwritten math | Built. Handwriting becomes editable equations: fractions, roots, integrals, matrices, and Greek letters. |
+| Mermaid diagrams | Built. Create flowcharts, sequences, class diagrams, and more in Mermaid format. |
+| Mind maps | Built. Create and edit mind maps. |
 
-The grapher, Quick math, and smart tables use the same calculation engine, so results match everywhere. The goal is that math looks the same on screen and in a PDF.
+The grapher, quick math, and smart tables use the same calculation engine, so results match everywhere. Math looks the same on screen and in PDF.
 
 ## Study tools
 

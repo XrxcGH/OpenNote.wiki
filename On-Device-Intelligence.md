@@ -1,6 +1,6 @@
 # On-device intelligence
 
-Status: planned for Phase 12. Early work has started on text in images, handwriting recognition, and a transcription queue. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Use AI that runs on your PC—no account, no cloud, no cost. Beta 4 has the infrastructure, model downloads with consent, and smart features ready. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 On-device intelligence means features that read your images, handwriting, and speech, and that run on your own PC. Nothing leaves the device. The features are free, private, and work offline. They also stay off until you turn them on.
 
@@ -10,24 +10,32 @@ First-time setup has a step for these features, instead of leaving everything of
 
 | Choice | What it does |
 |---|---|
-| Recommended | Turns on transcription, handwriting recognition, text in images (OCR), and summaries, all running on this device |
-| Custom | Lets you pick each feature, and choose a local model or your own cloud key |
+| Recommended | Turns on text in pictures (OCR), handwriting recognition, and other features running on this device |
+| Custom | Lets you pick each feature |
 | Not now | Keeps everything off. You can turn it on later in Settings. |
 
-The step shows the download size of each model and says that nothing leaves the device. Speech models download only after you agree.
+The step shows the download size of each model and says that nothing leaves the device. Models download only after you agree.
 
-## Planned features
+## What you can do
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Text in images (OCR) | Makes the text in images and PDFs searchable, and lets you select text inside an image or scan | 12 |
-| Handwriting recognition | Makes handwriting searchable and turns it into typed text | 12 |
-| Transcription | Turns recordings into text with whisper.cpp, using the PC's neural processing unit when it has one, and the processor otherwise | 12 |
-| Dictation | A Dictate button types spoken words at the cursor, with spoken punctuation | 12 |
-| Live captions | Shows speech as text while a recording runs, sized by the Windows caption settings | 12 |
-| Summaries and action items | A one-paragraph summary for each recording, and a list of tasks and decisions you can add to the page | 12 |
-| Chapters | Splits a recording into titled topics with jump points | 12 |
-| Find by meaning | Matches pages about the same idea even when the words differ, and lists related pages | 12 |
+| Feature | Status |
+|---|---|
+| Text in pictures (OCR) | Built. Makes text in images and PDFs searchable, and lets you select text inside an image or scan. |
+| Handwriting recognition | Built. Makes handwriting searchable and turns it into typed text. The "Writing pen" does this as you write. |
+| Read aloud | Built. Reads a page or selection with Windows voices, highlighting each word. No model download. |
+| Summaries | Built. A one-paragraph summary for each recording and page. |
+| Custom vocabulary | Built. Improve recognition for names and terms specific to your notes. |
+| Background work panel | Built. Monitor model downloads and background processing. |
+| Transcription | Not yet. Turns recordings into text. The infrastructure is built but the speech engine is not. |
+| Dictation | Not yet. A Dictate button types spoken words at the cursor. |
+| Live captions | Not yet. Shows speech as text while a recording runs. |
+| Chapters | Not yet. Splits a recording into titled topics with jump points. |
+| Find by meaning | Not yet. Matches pages about the same idea even when the words differ. |
+| Ask your notes | Built. Find information in your notes by asking a question. |
+| Writing tools | Built. Grammar and style suggestions. |
+| Handwriting extras | Built. Improve handwriting recognition accuracy. |
+| Background OCR | Built. Scan images in the background for text. |
+| Related pages | Built. Find pages similar to the current one. |
 | Ask your notes | Answers a question from your own pages and links the pages it used, so you can check | 12 |
 | Writing tools | Proofread, Rewrite, Shorten, Make a list, or Tidy structure, shown as a suggestion you accept or reject | 12 |
 | Translate | Translates a selection, a page, or a transcript and puts it beside the original | 12 |

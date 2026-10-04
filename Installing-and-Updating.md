@@ -1,25 +1,20 @@
 # Installing and updating
 
-Test builds are available from the [Releases page](https://github.com/XrxcGH/OpenNote/releases). After Phase 2, every test build can update itself. A public beta starts in Phase 13, and the first release ships as version 1.0.0 in Phase 14.
+Beta test builds are available from the [Releases page](https://github.com/XrxcGH/OpenNote/releases). The beta exe is unsigned and has no self-update. A public beta will start in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
 
-## Where the app lives
+## Running the beta
 
-OpenNote is a single exe that holds only the program: code, interface, fonts, and icons. It has no installer and needs no administrator rights.
+The beta exe (`OpenNote_Windows64.exe`) is unsigned because code signing costs money and is reserved for the official releases. Windows will show a SmartScreen warning about an unknown publisher. To run it, click More info, then Run anyway.
 
-On first launch, the app asks where to keep itself.
+There is no installer and no self-update in the beta. To keep your beta build up to date, download the latest release from [Releases](https://github.com/XrxcGH/OpenNote/releases) and replace your current exe. To run it at the same location (for example, `%LOCALAPPDATA%\Programs\OpenNote\`), you can quit the app and move the new exe there.
 
-| Choice | What happens |
-|---|---|
-| Stay where it was downloaded | The exe runs from your Downloads folder, or wherever you put it |
-| Move to `%LOCALAPPDATA%\Programs\OpenNote\` | OpenNote moves there and adds a Start menu shortcut |
+Your notes and settings are kept elsewhere and never affected by replacing the exe. See [Privacy and your data](Privacy-and-Your-Data) for the folders.
 
-Both choices let the app replace its own exe later. Your notes and settings are kept elsewhere. See [Privacy and your data](Privacy-and-Your-Data) for the folders.
+## When updates arrive (Phase 14)
 
-## How updates work
+In the final release, OpenNote will check for a newer version at start-up and every six hours. If there is a newer version, the app downloads it quietly in the background. A "Update ready" notice appears. Choose "Restart to update", or just close the app.
 
-OpenNote checks for a newer version at start-up and every six hours. If there is a newer version, the app downloads it quietly in the background. A "Update ready" notice appears in the title bar. Choose "Restart to update", or just close the app.
-
-In Settings, you choose how updates behave:
+In Settings, you will choose how updates behave:
 
 - Install updates automatically (the default).
 - Ask first.
@@ -29,7 +24,7 @@ You can also skip a version, or join the beta channel.
 
 ## Going back a version
 
-If something goes wrong with an update, Settings offers "Go back to the previous version" in one click. An older version opens newer files read-only instead of changing them, so going back is always safe.
+In the final release, Settings will offer "Go back to the previous version" in one click. An older version opens newer files read-only instead of changing them, so going back is always safe.
 
 ## Why updates never touch your notes
 
@@ -37,6 +32,6 @@ The exe holds no personal data, so replacing it can't delete anyone's work. Your
 
 ## Who can publish an update
 
-Each release is signed with a private key that only the release workflow can use. The matching public key is built into the app. Without the private key, nobody can push an update to OpenNote, even from a fake server.
+Each signed release is signed with a private key that only the release workflow can use. The matching public key is built into the app. Without the private key, nobody can push an update to OpenNote, even from a fake server.
 
-For more details, see [Releasing](Releasing) and [section 9 of the development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md#9-distribution-and-updates).
+For more details, see [Releasing](Releasing) and [section 14 of the development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md#14-release-pipeline).

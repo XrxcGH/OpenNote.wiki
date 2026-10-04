@@ -1,23 +1,25 @@
 # Import and export
 
-Status: planned for Phase 11. Early work on export to Markdown, HTML, and Word has started. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Move your notes in and out of OpenNote. Beta 4 has import and export for Markdown, Office formats, Obsidian notebooks, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 Your notes are never locked in. A page already keeps a readable `page.md` copy, and a whole notebook exports in one step.
 
 ## Export
 
-Planned for Phase 11, for a page, a section, or a whole notebook.
+Export a page, a section, or a whole notebook.
 
-| Format | Notes |
+| Format | Status |
 |---|---|
-| Markdown | Also a readable copy on every save |
-| HTML | "Export as web page" writes one self-contained file, with ink as vector graphics. A notebook can export as linked pages. |
-| Word (`.docx`) | Text, tables, and images |
-| PDF | Matches the paginated view. See [Page views, printing, and PDF](Page-Views-Printing-and-PDF). |
-| Excel (`.xlsx`) and CSV | From smart tables |
-| PowerPoint (`.pptx`) | One page per slide |
-| Anki and CSV | For flashcard decks |
-| Share as a file | One file that opens in OpenNote, with structure, tags, properties, and optionally history. A password can encrypt it. |
+| Markdown | Built. Also a readable copy on every save. |
+| HTML | Built. "Export as web page" writes one self-contained file, with ink as vector graphics. A notebook can export as linked pages. |
+| Word (`.docx`) | Built. Text, tables, images, ink, and more. |
+| PDF | Built. Matches the paginated view. See [Page views, printing, and PDF](Page-Views-Printing-and-PDF). |
+| Excel (`.xlsx`) and CSV | Built. From smart tables. |
+| PowerPoint (`.pptx`) | Built. One page per slide. |
+| PNG, SVG, and image | Built. Export a page or selection as an image. |
+| Anki and CSV | Built. For flashcard decks. |
+| Audio file | Built. Export a recording as an audio file. |
+| Share as a file | Not yet. One file that opens in OpenNote, with structure, tags, properties, and optionally history.
 
 Each export gets a short report. Locked sections stay out unless you open them first.
 

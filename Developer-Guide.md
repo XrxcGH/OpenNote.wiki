@@ -41,13 +41,16 @@ npm run setup-hooks
 | `npm run format` | Formats code with Prettier |
 | `npm run checks` | Runs CHECKS on files changed since `origin/main` |
 | `npm run tokens` | Regenerates the design tokens from `brand/tokens.json` |
+| `npm run build` | Builds the release exe (requires CMake for audio encoding) |
 
 The full list of scripts, and the Rust commands, are in [CONTRIBUTING.md](https://github.com/XrxcGH/OpenNote/blob/main/CONTRIBUTING.md#npm-scripts). See [Testing and quality](Testing-and-Quality) for what each check covers.
+
+The build process uses a shared build cache to speed up rebuilds. CMake (from Visual Studio Build Tools or installed separately) is required for the audio encoder. On most systems, Tauri will find these tools automatically.
 
 ## Make a change
 
 1. For a small fix, open a pull request right away. For a new feature, open an issue first, so everyone can agree that it fits the current phase.
-2. Branch off the phase branch in progress, such as `phase-2`, and open the pull request into it. A fix outside any phase branches off `main` and targets `main`.
+2. Branch off the phase branch in progress. The current beta branch is `beta`, which holds Phases 5 to 12 being tested. Earlier phases branch from `main` and target `main`. See [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16) for how beta is merged.
 3. Keep the pull request small, under about 400 changed lines, and add screenshots for visual changes in both themes.
 4. Write the commit subject in the imperative mood, under about 72 characters.
 5. Make sure every CI check passes, and get one approving review.
@@ -72,6 +75,7 @@ To run the crash-safety test locally, build the optimized `perf` profile and run
 - [Architecture overview](Architecture-Overview) explains how the parts fit together.
 - [Repository map](Repository-Map) shows where things live.
 - [Testing and quality](Testing-and-Quality) covers the CHECKS gate.
+- [Testing the beta](Testing-the-beta) guides people through hand testing each feature.
 - [Releasing](Releasing) is for maintainers.
 - The [development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md) and the [brand guide](https://github.com/XrxcGH/OpenNote/blob/main/docs/BRAND.md) describe what to build and how it should feel.
 - Report security problems privately, as the [security policy](https://github.com/XrxcGH/OpenNote/blob/main/SECURITY.md) describes.

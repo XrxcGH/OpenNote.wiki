@@ -1,34 +1,41 @@
 # Ink and drawing
 
-Status: planned for Phase 5. Early work on the pen core has started, and a measured test of pen speed is done. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Write and draw with a pen on your pages. Beta 4 has the core pen tools, palm rejection, shapes, eraser, and lasso. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Writing with a pen
 
 OpenNote is built for a pen first. A pen draws, a finger scrolls by default, and a tap never does something hidden. Ink stores the raw pen points: position, pressure, tilt, and time. Drawing can get better later without changing your notes.
 
-## Planned features
+## What you can do
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Pens, pencil, and highlighter | Respond to pressure and tilt, with the pen colors from the brand palette | 5 |
-| Erasers | A stroke eraser, a partial eraser, and the pen's own eraser button | 5 |
-| Palm rejection | While a pen is near the screen, touch never draws | 5 |
-| Lasso | Selects ink and text together, to move, resize, recolor, or delete | 5 |
-| Shape recognition | Draw a rough shape and hold still for half a second to snap it to a circle, rectangle, triangle, arrow, and more | 5 |
-| Straight lines | Lines snap to 15 degree steps near horizontal and vertical | 5 |
-| Insert space | Drag a line across the page to push everything below it down, or up to close a gap | 5 |
-| Ink that stays with text | Underlines and circles drawn on typed text move with those words | 5 |
-| Zoom writing box | Write large in a strip at the bottom, and the ink lands small on the page | 5 |
-| Pen and touch gestures | Scribble to erase, and two-finger double tap to undo. Each can be turned off. | 5 |
-| Eraser and lasso filters | Erase only highlighter, or lasso only ink | 5 |
-| Pen buttons | Choose what the pen's side button and eraser end do | 5 |
-| Pressure and steady pen | A pressure curve for each pen device, and an optional stabilizer for shaky hands | 5 |
-| Layers | Put ink, shapes, text, and images on named layers that can be hidden or locked | 5 |
-| Pen library | Adds a fountain pen, a brush, a calligraphy nib, and dashed and dotted pens | 5 |
-| Handwriting to text | A "Writing pen" converts handwriting to typed text as you write, and keeps the original ink. See [On-device intelligence](On-Device-Intelligence). | 5 and 12 |
-| Reflow and tidy handwriting | Rewrap, straighten, and even out handwriting | 12 |
+| Feature | Status |
+|---|---|
+| Pens, pencil, and highlighter | Built. Respond to pressure and tilt, with colors from the brand palette. |
+| Erasers | Built. A stroke eraser, a partial eraser, and the pen's own eraser button. |
+| Palm rejection | Built. While a pen is near the screen, touch never draws. |
+| Lasso | Built. Selects ink and text together, to move, resize, recolor, or delete. |
+| Shapes | Built. Draw a shape and hold still to snap it to a circle, rectangle, triangle, arrow, and more. Resize and edit with handles. |
+| Straight lines | Built. Hold and release to snap to 15 degree steps near horizontal and vertical. |
+| Insert space | Built. Drag a line across the page to push everything below it down, or up to close a gap. |
+| Ink anchored to text | Built. Underlines and circles drawn on typed text move with those words. |
+| Zoom writing box | Built. Write large in a strip at the bottom, and the ink lands small on the page. |
+| Pen and touch gestures | Built. Scribble to erase, and two-finger double tap to undo. Each can be turned off. |
+| Eraser and lasso filters | Built. Erase only highlighter, or lasso only ink. |
+| Pen buttons | Built. Choose what the pen's side button and eraser end do. |
+| Pressure and steady pen | Built. A pressure curve for each pen device, and an optional stabilizer for shaky hands. |
+| Shape tools | Built. A ruler, a protractor, and snap to grid. |
+| Shape libraries | Built. Store and reuse shapes. Text goes in shapes. |
+| Shape connectors | Built. Connect shapes with lines and arrows. |
+| Ink replay | Built. Play back ink in the order you drew it, or step through it frame by frame. |
+| Hover preview | Built. Hover over a pen stroke to see a faint preview of another tool's effect. |
+| Canvas lock | Built. Lock a page to prevent accidental edits. |
+| Handwriting to text | Built. The "Writing pen" converts handwriting to typed text as you write, and keeps the original ink. See [On-device intelligence](On-Device-Intelligence). |
+| Reflow and tidy handwriting | Built. Rewrap, straighten, and even out handwriting. |
+| Describe a drawing | Built. Tell OpenNote what a drawing is, and it can help with the next step. |
+| Convert lasso to table | Built. Lasso cells and turn them into a table. |
+| Pen editing of text | Built. Write corrections over text. |
 
-Large pages stay smooth because finished strokes are drawn into cached tiles. Left-handed mode and snap tools (a ruler, a protractor, and snap-to-grid) are also planned, with no phase set yet.
+Large pages stay smooth because finished strokes are drawn into cached tiles. Pen library (fountain pen, brush, calligraphy, dashed, dotted, and dotted pens) is not yet built. Left-handed mode is planned.
 
 ## How fast will it feel?
 

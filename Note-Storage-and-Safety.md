@@ -1,6 +1,6 @@
 # Where your notes are stored and how they stay safe
 
-Your notes are plain files that you can read, back up, and sync however you want. OpenNote is built to keep them safe, even when the unexpected happens.
+Your notes are plain files that you can read, back up, and sync however you want. OpenNote is built to keep them safe, even when the unexpected happens. Everything except start-up is untested by hand in beta 4, so check the [test checklist](Testing-the-beta) before you rely on backup and recovery features.
 
 ## Plain files you can access
 

@@ -16,6 +16,7 @@
 - [Page views, printing, and PDF](Page-Views-Printing-and-PDF)
 - [Import and export](Import-and-Export)
 - [On-device intelligence](On-Device-Intelligence)
+- [Settings and Connectors](Settings-Connectors)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 - [Accessibility](Accessibility)
 - [Privacy and your data](Privacy-and-Your-Data)

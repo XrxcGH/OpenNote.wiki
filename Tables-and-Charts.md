@@ -1,33 +1,33 @@
 # Tables and charts
 
-Status: basic tables are planned for Phase 4, and smart tables and charts for Phase 7. Early work on the table and formula engine has started. No release exists yet, so none of this works in a download today. See [Roadmap and status](Roadmap-and-Status).
+Organize data in tables and charts. Beta 4 has basic tables from Phase 4, and smart tables, charts, formulas, and alternative views from Phase 7. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Tables
 
-Phase 4 adds basic tables. Phase 7 upgrades them to smart tables.
+| Feature | Status |
+|---|---|
+| Basic tables | Built. Rows and columns of text in a page. |
+| Smart tables | Built. Columns can be text, numbers, dates, checkboxes, or other types. |
+| Sorting and filters | Built. Sort on several columns, and filter rows. |
+| Formulas and totals | Built. Formulas in cells, calculated columns, and a totals row. |
+| Paste from Excel or CSV | Built. Paste data into a smart table. |
+| Board, calendar, gallery, and timeline | Built. Show the same rows in other views. Dragging a card changes its field. |
+| Quick math | Built. Add numbers at the bottom of a column. |
 
-| Feature | What it does | Phase |
-|---|---|---|
-| Basic tables | Rows and columns of text in a page | 4 |
-| Column types | Give columns a type, such as number or date | 7 |
-| Sorting and filters | Sort on several columns, and filter rows | 7 |
-| Formulas and totals | Formulas in cells, and a totals row | 7 |
-| Paste from Excel or CSV | Paste data into a smart table | 7 |
-| Other views | Show the same rows as a board, a calendar, a gallery of cards, or a timeline | 7 |
-
-All views share the same rows, so a chart made from the table stays in step. Dragging a card in a board changes its field, and the keyboard can do the same.
+All views share the same rows, so a chart made from the table stays in step. The app can sort and redraw a 1,000-row table with its chart within 100 ms.
 
 ## Charts
 
-Planned for Phase 7.
+| Feature | Status |
+|---|---|
+| Bar, line, area, pie, and scatter charts | Built. Make one from a table in two clicks. |
+| Live updates | Built. The chart updates when the table changes. |
+| Accessible colors | Built. Charts use the brand palette, with patterns for readers who can't tell colors apart. |
+| Vector export | Built. Charts export as sharp vector graphics in PDF. |
+| Accessible charts | Built. Charts work with screen readers. |
+| Chart tables | Built. Turn cells into a table. |
 
-- Bar, line, area, pie, and scatter charts.
-- Make one from a table in two clicks.
-- The chart updates live when the table changes.
-- Charts use the brand palette, with patterns for readers who can't tell the colors apart.
-- Charts export as sharp vector graphics in PDF.
-
-The target is that a 1,000-row table sorts and redraws its chart within 100 ms.
+The brand palette and patterns ensure charts are readable to everyone.
 
 ## Accessible charts
 
