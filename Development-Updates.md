@@ -2,6 +2,27 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 24, 2026: Beta 6 fixes the owner's bug reports
+
+Beta 6 (version 0.1.0-beta.6) fixes the bugs the owner reported in beta 4. The build is in [PR #16](https://github.com/XrxcGH/OpenNote/pull/16), which is not merged yet, and its checks are still failing. No Beta 6 download is on the Releases page yet.
+
+The fixes, in brief:
+
+- The window no longer scrolls as a whole. Only the setup steps and the page area scroll.
+- Popups fit on screen. The microphone list in the options popup is fully visible, and the lasso options box opens above or below the selection when it would be cut off.
+- Scrollbars on page boxes are no longer clipped.
+- Replay ink opens a bar with Play, Pause, a timeline slider, and speeds from 0.5x to 4x.
+- Fast circles and sharp turns draw round and smooth.
+- Moving a drawn object no longer moves the window.
+- Convert to text and the other lasso buttons respond.
+- Undo and Redo buttons sit in the title bar.
+- Shape recognition snaps a rectangle, circle, triangle, or arrow after a short hold at the end of a stroke.
+- Text boxes work by touch in tablet mode: tap to select, delete with a button, and drag with a grip.
+
+Each of the eleven fixes was checked on the built exe at 1280 by 800 and 2560 by 1600 pixels, with handwriting recognition switched on. The checks used simulated pen and touch input and screenshots. They did not use real pen hardware, so hand testing with a Surface Pen is still to do.
+
+Still open: the Symbols panel in the three-panel layout runs past the left edge and covers the notebook and pages panes. A toast about handwriting being off keeps showing while Settings says it is on. In tablet mode, a new text box can appear over the page title.
+
 ## Oct 3, 2026: Wiki updated for beta 4
 
 The OpenNote wiki is now updated to match beta 4. Every user guide page reflects what is built and tested, and a new Settings and Connectors page explains the six sign-in services that ship with the beta. The Home page points to the [test checklist](Testing-the-beta), Getting started notes that new pages have no date line, and Installing and updating clarifies that the beta exe is unsigned and has no self-update. The developer guide mentions the beta branch and shared build folder.
