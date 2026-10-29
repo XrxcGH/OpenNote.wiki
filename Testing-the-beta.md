@@ -1,30 +1,30 @@
-# Testing Beta 4
+# Testing Beta 6
 
 Agents only started the exe and opened each main entry point once. Everything below is untested by hand. Tick each step; when one fails, stop that section, report it (see "Reporting a failure"), and go on to the next section.
 
 ## Before you start: run with a throwaway profile and notes folder
 
-Your real notes stay safe if you do this every time you test beta 4:
+Your real notes stay safe if you do this every time you test beta 6:
 
 1. Make a test folder and copy the exe into it (setup's Start menu option moves the file it was started from):
 
    ```powershell
-   $t = "$env:TEMP\OpenNote-beta4-test"; New-Item -ItemType Directory -Force $t | Out-Null
+   $t = "$env:TEMP\OpenNote-beta6-test"; New-Item -ItemType Directory -Force $t | Out-Null
    Copy-Item "$HOME\Downloads\OpenNote_Windows64.exe" $t
    $env:OPENNOTE_PROFILE_DIR = $t; & "$t\OpenNote_Windows64.exe"
    ```
 
 2. Windows SmartScreen warns (the exe is unsigned): choose **More info**, then **Run anyway**.
 3. In setup, keep the proposed notes folder. With `OPENNOTE_PROFILE_DIR` set it is inside the test folder
-   (`...\OpenNote-beta4-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
-   `...\OpenNote-beta4-test\local` and `...\roaming`.
-4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta4-test`.
+   (`...\OpenNote-beta6-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
+   `...\OpenNote-beta6-test\local` and `...\roaming`.
+4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta6-test`.
 5. Always start the test copy from a PowerShell window where `$env:OPENNOTE_PROFILE_DIR` is set (step 1's last line).
 
 ## Reporting a failure
 
 - The log: `%LOCALAPPDATA%\OpenNote\logs\opennote.log` for a normal run; for the test profile it is
-  `%TEMP%\OpenNote-beta4-test\local\logs\opennote.log`. Attach it.
+  `%TEMP%\OpenNote-beta6-test\local\logs\opennote.log`. Attach it.
 - In the app: **Help > Send feedback** (or Ctrl+K, type "feedback"). It builds a file with the log and a self-check,
   with note titles removed; save it and attach it.
 - Say which step number failed, what you did, what you expected, and what happened. A screenshot helps.
@@ -315,7 +315,7 @@ Quality-of-life features (intel lane):
 
 The build ships with no client IDs, so Microsoft, Google, Slack, Dropbox, Box, and Vimeo say "Needs setup" until you
 add your own app registrations (`docs/CONNECTORS.md` says where to register and how: a `connectors.json` file in the
-data folder, which for the test profile is `%TEMP%\OpenNote-beta4-test\local`). Readwise, Canvas, and Moodle take a
+data folder, which for the test profile is `%TEMP%\OpenNote-beta6-test\local`). Readwise, Canvas, and Moodle take a
 personal token and work without setup.
 
 1. Settings (Ctrl+,) > **Connectors**: the page opens with a card per service; the six above say "Needs setup".

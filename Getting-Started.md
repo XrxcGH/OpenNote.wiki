@@ -1,6 +1,6 @@
 # Getting started
 
-Beta 4 is now available for testing. It includes Phases 2 to 4 from the main branch, plus Phases 5 to 12 built and integrated. Download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
+Beta 6 is now available for testing. It includes Phases 2 to 4 from the main branch, plus Phases 5 to 12 built and integrated, and the fixes from the beta 4 hand test. Download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
 
 ## Download OpenNote
 

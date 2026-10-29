@@ -2,9 +2,26 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 29, 2026: Beta 6 is merged into main
+
+[PR #16](https://github.com/XrxcGH/OpenNote/pull/16) is merged into main, and the beta branch now matches it. Beta 6 (version 0.1.0-beta.6) is the build for testing. Use the [test checklist](Testing-the-beta) to try each part.
+
+What is new since beta 4, in brief:
+
+- Ink: fast circles and sharp turns draw round. Shapes snap after a short hold, and Alt snaps while you drag. Replay ink has a timeline bar with speeds from 0.5x to 4x.
+- Pens and objects: a pen library with fountain, brush, calligraphy, dashed, and dotted pens. Object groups (Ctrl+G), ink layers, and links on handwriting.
+- Windows: tool windows open side by side, remember their place and size, and can dock to the left or right edge of the page.
+- Import and export: Word list styles, Markdown math, and OneNote files import better. Export shows what is on the page. "Update the copy" moves the old file to the Recycle Bin first.
+- Study tools: `$x$` turns into math as you type. Inline `Q :: A` and `{{blank}}` cards are listed. The focus timer shows the time left. The dictionary is an optional download, checked against a SHA-256 hash.
+- Printing: a print job goes only to the printer you choose.
+- Safety: only document, picture, audio, video, and archive attachments open. A file dropped on the window cannot send it to another page.
+- Quick capture is off until you turn it on in Settings, where you can pick its shortcut.
+
+Still open: the Symbols panel in the three-panel layout runs past the left edge and covers the notebook and pages panes. A toast about handwriting being off keeps showing while Settings says it is on.
+
 ## Oct 24, 2026: Beta 6 fixes the owner's bug reports
 
-Beta 6 (version 0.1.0-beta.6) fixes the bugs the owner reported in beta 4. The build is in [PR #16](https://github.com/XrxcGH/OpenNote/pull/16), which is not merged yet, and its checks are still failing. No Beta 6 download is on the Releases page yet.
+Beta 6 (version 0.1.0-beta.6) fixes the bugs the owner reported in beta 4. The build was [PR #16](https://github.com/XrxcGH/OpenNote/pull/16), merged into main on Oct 29, 2026. Check the Releases page for the Beta 6 download.
 
 The fixes, in brief:
 
