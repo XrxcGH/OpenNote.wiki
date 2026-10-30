@@ -10,6 +10,7 @@
 - [Ink and drawing](Ink-and-Drawing)
 - [Audio recording](Audio-Recording)
 - [Math and study tools](Math-and-Study-Tools)
+- [Engineering tools](Engineering-Tools)
 - [Productivity and study tools](Productivity-and-Study-Tools)
 - [Tables and charts](Tables-and-Charts)
 - [Search and links](Search-and-Links)

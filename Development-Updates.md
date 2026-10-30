@@ -2,6 +2,10 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 29, 2026: Engineering tools land in beta
+
+Many engineering and math tools are now in the beta build. Each subject is one window with a tab per tool. Open them from Ctrl+K, or by typing the tool's name. The subjects are mathematics, circuits and energy, fluids and heat transfer, solid mechanics, aerospace, chemistry and materials, thermodynamics, mechanisms and dynamics, dynamics and control, and drafting and design. Each tool shows its steps and can insert its answer into a page. Read the [engineering tools](Engineering-Tools) page for the list. Every tool is built and checked by agents, but nobody has tried it by hand yet.
+
 ## Oct 29, 2026: Beta 6 is merged into main
 
 [PR #16](https://github.com/XrxcGH/OpenNote/pull/16) is merged into main, and the beta branch now matches it. Beta 6 (version 0.1.0-beta.6) is the build for testing. Use the [test checklist](Testing-the-beta) to try each part.

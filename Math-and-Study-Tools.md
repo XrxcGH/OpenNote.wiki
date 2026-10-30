@@ -36,5 +36,6 @@ Generating cards from your notes uses [on-device intelligence](On-Device-Intelli
 ## Related pages
 
 - [Productivity and study tools](Productivity-and-Study-Tools) for timers, the calculator, and the upcoming list.
+- [Engineering tools](Engineering-Tools) for the engineering and subject tool windows.
 - [Tables and charts](Tables-and-Charts) for the formula engine.
 - [Page views, printing, and PDF](Page-Views-Printing-and-PDF) for printing study tape as blanks with an answer key.
