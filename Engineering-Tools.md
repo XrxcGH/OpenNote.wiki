@@ -127,6 +127,24 @@ The design window has these tabs. Status: Built, untested by hand. Flag `kits.de
 - Machining calculations, such as turning and drilling.
 - Programming foundations for manufacturing.
 
+## More subject kits
+
+Fourteen more subject kits are in beta. Each kit is one window with a tab per tool. Open a kit from Ctrl+K by its subject name. Status: every kit is **Built, untested by hand**.
+
+- Economics
+- Statistical inference
+- Statistical models
+- Mind
+- Molecular biology
+- Life systems
+- Civil engineering
+- Modern physics
+- Signals
+- Earth science
+- Humanities
+- Reasoning
+- Music
+
 ## Related pages
 
 - [Math and study tools](Math-and-Study-Tools) for the study tools and the math solvers.

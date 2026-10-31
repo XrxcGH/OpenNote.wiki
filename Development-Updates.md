@@ -2,6 +2,10 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 31, 2026: Fourteen more subject kits land in beta
+
+[PR #100](https://github.com/XrxcGH/OpenNote/pull/100) adds fourteen subject kits to beta. They cover economics, statistics, biology, physics, signals, earth science, humanities, reasoning, and music. Read [Engineering tools](Engineering-Tools) for the list. Agents checked each kit, but nobody has tried it by hand yet.
+
 ## Oct 31, 2026: Study checks, tutor, exams, and imports land in beta
 
 The seven held lanes are merged into beta through [PR #91](https://github.com/XrxcGH/OpenNote/pull/91). Each one is off or on by its own setting, and most of them were checked only by agents.
