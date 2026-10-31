@@ -18,6 +18,7 @@ Export a page, a section, or a whole notebook.
 | PowerPoint (`.pptx`) | Built. One page per slide. |
 | PNG, SVG, and image | Built. Export a page or selection as an image. |
 | Anki and CSV | Built. For flashcard decks. |
+| LaTeX | Beta. Export a page or notebook from the Export dialog. Math, tables, footnotes, and ink become a `.tex` file or a PDF. The output is checked by a real TeX engine in CI. |
 | Audio file | Built. Export a recording as an audio file. |
 | Share as a file | Not yet. One file that opens in OpenNote, with structure, tags, properties, and optionally history.
 
@@ -35,6 +36,7 @@ Each export gets a short report. Locked sections stay out unless you open them f
 | Notion, Google Keep, Bear, and Logseq | Notion Markdown and CSV, Keep exports from Takeout, Bear TextBundle files, and Logseq folders | 11 |
 | Windows Sticky Notes | Text, colors, and dates from this PC, with no account | 11 |
 | Calendar files (`.ics`) | Classes, exam dates, and due dates | 11 |
+| Goodnotes, Notability, and Samsung Notes | Notability keeps strokes, text, images, audio, and PDFs. Goodnotes and Samsung Notes bring over page order, text, and attachments, but not handwriting. Export a PDF from those apps to keep the ink. | 11 |
 | Anki decks and CSV | Flashcards with their images | 10 |
 | PDFs and scans | Highlight text on imported PDF pages, and clean up photos of pages | 11 |
 

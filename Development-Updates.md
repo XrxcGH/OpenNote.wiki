@@ -2,6 +2,18 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 31, 2026: Study checks, tutor, exams, and imports land in beta
+
+The seven held lanes are merged into beta through [PR #91](https://github.com/XrxcGH/OpenNote/pull/91). Each one is off or on by its own setting, and most of them were checked only by agents.
+
+- Check my work: select typed or ink lines of working, and OpenNote checks each step. Read [Math and study tools](Math-and-Study-Tools).
+- AI tutor: an opt-in helper that gives hints in four steps, then the full solution. It does not give the answer at once.
+- Practice exams: build a timed exam from a page, a section, or a notebook. Answers can be typed or written.
+- Import from Goodnotes, Notability, and Samsung Notes. See [Import and export](Import-and-Export).
+- LaTeX export from the Export dialog. Each export is checked by a real TeX engine in CI.
+- Optional end-to-end-encrypted sync, in Settings > Sync. It is off until you set it up. See [Where your notes are stored](Note-Storage-and-Safety).
+- macOS and Linux builds are in the beta branch. Nobody has run them by hand yet.
+
 ## Oct 29, 2026: Engineering tools land in beta
 
 Many engineering and math tools are now in the beta build. Each subject is one window with a tab per tool. Open them from Ctrl+K, or by typing the tool's name. The subjects are mathematics, circuits and energy, fluids and heat transfer, solid mechanics, aerospace, chemistry and materials, thermodynamics, mechanisms and dynamics, dynamics and control, and drafting and design. Each tool shows its steps and can insert its answer into a page. Read the [engineering tools](Engineering-Tools) page for the list. Every tool is built and checked by agents, but nobody has tried it by hand yet.

@@ -33,6 +33,29 @@ The grapher, quick math, and smart tables use the same calculation engine, so re
 
 Generating cards from your notes uses [on-device intelligence](On-Device-Intelligence), which stays off until you turn it on.
 
+## Check my work
+
+Select typed lines of working, or lasso ink rows, then choose "Check my work" from Ctrl+K, the text menu, or the lasso toolbar. OpenNote checks each step and marks the ones that do not follow. Leave the selection empty to check the whole page.
+
+- Works on algebra, derivatives, integrals, and limits that settle to a number.
+- Some cases are left "unchecked": complex numbers, symbolic matrices, and nonlinear systems.
+- Handwriting needs the recognizer to read the symbols. If it cannot, a dialog asks you to confirm.
+
+## AI tutor
+
+An opt-in helper for when you are stuck. Turn it on in Settings > Editing. Use "Use selected lines" in the tutor panel, then ask for a hint. Each hint is one step more than the last. The full solution comes only on the last step. A guard stops answers from leaking early.
+
+The tutor uses the rules first. It can also use the on-device model, or your own cloud key after you give consent for each session.
+
+## Practice exams
+
+Open a page, press Ctrl+K, and choose "Make a practice exam from this page". You can also choose a section or a notebook. The exam is saved to the "Practice exams" section with a key and results.
+
+- Questions come from the rules, or from the on-device model when it is on.
+- Math answers are compared by value, with units.
+- Handwritten answers are accepted, but do not appear on the results page.
+- Missed questions can become flashcards.
+
 ## Related pages
 
 - [Productivity and study tools](Productivity-and-Study-Tools) for timers, the calculator, and the upcoming list.

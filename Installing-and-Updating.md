@@ -6,7 +6,9 @@ The current test build is Beta 6 (version 0.1.0-beta.6). It is not on the [Relea
 
 The beta exe (`OpenNote_Windows64.exe`) is unsigned because code signing costs money and is reserved for the official releases. Windows will show a SmartScreen warning about an unknown publisher. To run it, click More info, then Run anyway.
 
-There is no installer and no self-update in the beta. To keep your beta build up to date, download the latest release from [Releases](https://github.com/XrxcGH/OpenNote/releases) and replace your current exe. To run it at the same location (for example, `%LOCALAPPDATA%\Programs\OpenNote\`), you can quit the app and move the new exe there.
+The beta also has macOS and Linux builds (`OpenNote_macOS.dmg` and `OpenNote_Linux.AppImage`). They are unsigned, and nobody has run them by hand yet. On macOS, update by installing the new dmg. On Linux, the AppImage can update itself.
+
+There is no installer and no self-update in the Windows beta. To keep your beta build up to date, download the latest release from [Releases](https://github.com/XrxcGH/OpenNote/releases) and replace your current exe. To run it at the same location (for example, `%LOCALAPPDATA%\Programs\OpenNote\`), you can quit the app and move the new exe there.
 
 Your notes and settings are kept elsewhere and never affected by replacing the exe. See [Privacy and your data](Privacy-and-Your-Data) for the folders.
 

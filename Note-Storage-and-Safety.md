@@ -32,6 +32,16 @@ Your notes are your own. OpenNote doesn't sync them to a server or send them els
 
 If you open a note file in another program, or sync it with another device, the app notices and brings those changes in safely without overwriting your own edits.
 
+## Sync between your computers (optional)
+
+Sync is off until you set it up in Settings > Sync. It is labeled Beta. Sync keeps your notebooks the same on two or more computers, and it works through a folder you choose or a WebDAV server.
+
+- Your notes are encrypted on your computer before they leave it. The storage sees only encrypted files.
+- Add a new computer with a one-time pairing code, which expires after 24 hours.
+- Save the recovery key somewhere safe. It is shown once.
+- Pause sync, or use Work offline, at any time. Sync does not run in safe mode.
+- Two edits to the same page keep both versions. The losing version goes to a conflicts folder.
+
 ## Where to read more
 
 - [Privacy and your data](Privacy-and-Your-Data) for how the app uses the network.
