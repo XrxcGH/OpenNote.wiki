@@ -50,7 +50,7 @@ The build process uses a shared build cache to speed up rebuilds. CMake (from Vi
 ## Make a change
 
 1. For a small fix, open a pull request right away. For a new feature, open an issue first, so everyone can agree that it fits the current phase.
-2. Branch off the phase branch in progress. The current beta branch is `beta`, which holds Phases 5 to 12 being tested. Earlier phases branch from `main` and target `main`. See [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16) for how beta is merged.
+2. Branch off the phase branch in progress. The `beta` branch holds the next beta build. Beta 7 was merged from `beta` into `main` in [pull request #101](https://github.com/XrxcGH/OpenNote/pull/101). Earlier phases branch from `main` and target `main`.
 3. Keep the pull request small, under about 400 changed lines, and add screenshots for visual changes in both themes.
 4. Write the commit subject in the imperative mood, under about 72 characters.
 5. Make sure every CI check passes, and get one approving review.

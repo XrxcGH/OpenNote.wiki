@@ -1,6 +1,6 @@
 # Notebooks, sections, and pages
 
-OpenNote organizes notes the way OneNote does. Beta 4 has full notebook management, Trash with restore, undo, page history, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+OpenNote organizes notes the way OneNote does. Beta 7 has full notebook management, Trash with restore, undo, page history, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## How notes are organized
 

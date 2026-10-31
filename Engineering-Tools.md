@@ -129,21 +129,22 @@ The design window has these tabs. Status: Built, untested by hand. Flag `kits.de
 
 ## More subject kits
 
-Fourteen more subject kits are in beta. Each kit is one window with a tab per tool. Open a kit from Ctrl+K by its subject name. Status: every kit is **Built, untested by hand**.
+Fourteen more subject kits are in Beta 7. Each kit is one window with a tab per tool. Open a kit from Ctrl+K by its subject name. Status: every kit is **Built, untested by hand**.
 
 - Economics
 - Statistical inference
 - Statistical models
-- Mind
+- Psychology and behavior
 - Molecular biology
 - Life systems
 - Civil engineering
+- Physics
 - Modern physics
 - Signals
 - Earth science
 - Humanities
 - Reasoning
-- Music
+- Music and studio
 
 ## Related pages
 

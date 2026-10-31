@@ -1,6 +1,6 @@
 # Audio recording
 
-Record lectures and meetings with timestamps on your notes. Beta 4 has the core recording tools with microphone and system audio, timestamps on text and ink, playback with speed control, and trim and split. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Record lectures and meetings with timestamps on your notes. Beta 7 has the core recording tools with microphone and system audio, timestamps on text and ink, playback with speed control, and trim and split. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## How it works
 

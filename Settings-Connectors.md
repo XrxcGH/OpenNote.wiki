@@ -25,7 +25,7 @@ Open Settings (press Ctrl+comma or click the menu) to choose your preferences:
 
 ## Connectors
 
-A connector signs OpenNote in to another service so that a future feature can use it. In beta 4, connectors are built but nothing uses them yet. Everything is off until you connect it, and you can disconnect at any time.
+A connector signs OpenNote in to another service so that a future feature can use it. In Beta 7, connectors are built but nothing uses them yet. Everything is off until you connect it, and you can disconnect at any time.
 
 ### Connect a service
 
@@ -44,7 +44,7 @@ OpenNote keeps each token in Windows Credential Manager. It never writes one to 
 
 ### Why a card says "Needs setup"
 
-The six sign-in services (Microsoft, Google, Slack, Dropbox, Box, and Vimeo) need a client ID from their developer pages. A client ID says which app is asking for access. Beta 4 ships without any, so those cards say "Needs setup".
+The six sign-in services (Microsoft, Google, Slack, Dropbox, Box, and Vimeo) need a client ID from their developer pages. A client ID says which app is asking for access. Beta 7 ships without any, so those cards say "Needs setup".
 
 In the final release, the owner will register OpenNote with these services and add the IDs so they work. Readwise, Canvas, and Moodle need no setup and work now if you have an account and token.
 

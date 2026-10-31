@@ -1,6 +1,6 @@
 # Page views, printing, and PDF
 
-Choose how your page looks and print or export it. Beta 4 has infinite and paginated page views, paper backgrounds, printing, PDF export, and slide presentations. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Choose how your page looks and print or export it. Beta 7 has infinite and paginated page views, paper backgrounds, printing, PDF export, and slide presentations. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Page views
 

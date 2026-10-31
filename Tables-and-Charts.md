@@ -1,6 +1,6 @@
 # Tables and charts
 
-Organize data in tables and charts. Beta 4 has basic tables from Phase 4, and smart tables, charts, formulas, and alternative views from Phase 7. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Organize data in tables and charts. Beta 7 has basic tables from Phase 4, and smart tables, charts, formulas, and alternative views from Phase 7. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Tables
 

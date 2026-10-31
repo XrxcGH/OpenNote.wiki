@@ -1,6 +1,6 @@
 # Ink and drawing
 
-Write and draw with a pen on your pages. Beta 6 has the core pen tools, palm rejection, shapes, eraser, and lasso, with smoother strokes, better shape recognition, Undo and Redo buttons, and text boxes that work by touch in tablet mode. Beta 6 was checked with simulated pen and touch input, not real pen hardware, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Write and draw with a pen on your pages. Beta 7 has the core pen tools, palm rejection, shapes, eraser, and lasso, with smoother strokes, better shape recognition, Undo and Redo buttons, and text boxes that work by touch in tablet mode. Ink that has been saved survives a forced close: in Beta 7 tests, a stroke that had about 2.5 seconds to save came back after the restart in all 11 trials. Beta 7 was checked with simulated pen and touch input, not real pen hardware, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Writing with a pen
 

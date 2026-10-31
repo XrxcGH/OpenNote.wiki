@@ -1,6 +1,6 @@
 # Installing and updating
 
-The current test build is Beta 6 (version 0.1.0-beta.6). It is not on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) yet. Its pull request, [PR #16](https://github.com/XrxcGH/OpenNote/pull/16), is not merged and its checks are still failing. The beta exe is unsigned and has no self-update. A public beta will start in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
+The current test build is Beta 7 (version 0.1.0-beta.7). It is merged into main through [PR #101](https://github.com/XrxcGH/OpenNote/pull/101), and its checks passed before the merge. Its build is not on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) yet. The beta exe is unsigned and has no self-update. A public beta will start in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
 
 ## Running the beta
 

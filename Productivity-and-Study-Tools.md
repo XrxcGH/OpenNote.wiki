@@ -1,6 +1,6 @@
 # Productivity and study tools
 
-Manage time, tasks, and study materials without notifications or gamification. Beta 4 has tool windows for timers, a calculator, unit converter, flashcards, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Manage time, tasks, and study materials without notifications or gamification. Beta 7 has tool windows for timers, a calculator, unit converter, flashcards, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 These tools help with time, tasks, and study. They need no account and work offline. They follow the brand rules: no streaks, scores, badges, or nagging. Nothing notifies you unless you set a reminder or a timer notice yourself.
 

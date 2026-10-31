@@ -2,6 +2,28 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Oct 31, 2026: Beta 7 is merged into main
+
+[PR #101](https://github.com/XrxcGH/OpenNote/pull/101) merges the beta branch into main with a merge commit. Beta 7 (version 0.1.0-beta.7) is now the build on main. It brings together the Beta 6 fixes, the ink fixes, the layout fixes, the study tools, and the engineering and subject tool kits.
+
+What is in it:
+
+- Ink: ink that has been saved survives a forced close. After a crash, start-up waits briefly so that ink in the journal shows on the page. Shapes are smoother.
+- Layout: fixes for overlap and clipping that a layout audit found. Tool panels stay inside the window, and a wide floating text box no longer adds a second vertical scroll bar.
+- Handwriting: the toast that says handwriting reading is off no longer shows while handwriting is on.
+- Tool kits: ten engineering kits and fourteen subject kits, each in one window with a tab per tool. They are on in Beta builds and off in Stable. Read [Engineering tools](Engineering-Tools) for the list.
+- Study tools: the study checks, tutor, practice exams, imports, LaTeX export, and sync from the entries below are in this build too.
+
+How it was checked: each lane passed its own checks before it merged into beta. PR #101 ran the full checks on the combined branch, and all 27 passed before the merge. Agents then ran the Beta 7 exe on a throwaway profile. They checked ink after forced closes (11 of 11 trials kept the stroke), the tool panels, and the handwriting toast. They opened ten tool kits and checked some answers by hand. The pen tests used simulated input, not real pen hardware. Nobody has tried Beta 7 by hand yet.
+
+Still open:
+
+- Some menus clip their text: the Civil tool menu and the Thermodynamics "Known properties" menu. A hint line in the Civil kit touches its text box border, and the Thermodynamics tab strip shows "Combustion" twice.
+- Carried over from Beta 6 and not rechecked in Beta 7: the Symbols panel in the three-panel layout runs past the left edge, and in tablet mode a new text box can appear over the page title.
+- Hand testing, including with real pen hardware, is still to do.
+
+Use the [test checklist](Testing-the-beta) to try it. It has a Beta 7 section at the end.
+
 ## Oct 31, 2026: Fourteen more subject kits land in beta
 
 [PR #100](https://github.com/XrxcGH/OpenNote/pull/100) adds fourteen subject kits to beta. They cover economics, statistics, biology, physics, signals, earth science, humanities, reasoning, and music. Read [Engineering tools](Engineering-Tools) for the list. Agents checked each kit, but nobody has tried it by hand yet.

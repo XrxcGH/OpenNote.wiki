@@ -1,6 +1,6 @@
 # Search and links
 
-Find your notes and link them together. Beta 4 has the core search, quick switcher, links, backlinks, tags, and a graph view. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Find your notes and link them together. Beta 7 has the core search, quick switcher, links, backlinks, tags, and a graph view. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Search
 

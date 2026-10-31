@@ -1,6 +1,6 @@
 # On-device intelligence
 
-Use AI that runs on your PC—no account, no cloud, no cost. Beta 4 has the infrastructure, model downloads with consent, and smart features ready. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Use AI that runs on your PC—no account, no cloud, no cost. Beta 7 has the infrastructure, model downloads with consent, and smart features ready. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 On-device intelligence means features that read your images, handwriting, and speech, and that run on your own PC. Nothing leaves the device. The features are free, private, and work offline. They also stay off until you turn them on.
 

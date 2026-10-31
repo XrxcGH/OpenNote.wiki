@@ -1,6 +1,6 @@
 # Math and study tools
 
-Work with equations and study materials. Beta 4 has quick math, math blocks, a grapher, flashcards, and study tools. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Work with equations and study materials. Beta 7 has quick math, math blocks, a grapher, flashcards, and study tools. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Math
 

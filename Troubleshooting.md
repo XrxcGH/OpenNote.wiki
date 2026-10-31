@@ -16,6 +16,10 @@ Early test builds may not be code-signed. Code signing is required before the fi
 - Check that you picked the right file: `OpenNote_Windows64.exe` for most PCs, `OpenNote_Windows32.exe` for 32-bit PCs, and `OpenNote_WindowsARM64.exe` for Arm PCs.
 - OpenNote supports Windows 10 version 22H2 and Windows 11. Older versions aren't supported.
 
+## OpenNote says it did not close properly
+
+After several forced closes in a row (for example, ending the app in Task Manager), the next start may say "OpenNote did not close properly" and offer Start normally or Start in safe mode. Choose Start normally. Ink and pages that were saved stay as they were. In Beta 7 tests, a stroke that had about 2.5 seconds to save came back after a forced close in every trial.
+
 ## A new version crashes
 
 If a new version crashes twice in a row at start-up, OpenNote puts the previous exe back automatically and reports the problem. You can also choose "Go back to the previous version" in Settings, or download an older release from the Releases page.

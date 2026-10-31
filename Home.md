@@ -12,9 +12,9 @@ Your notes stay in plain folders on your own computer. OpenNote needs no account
 
 ## Where things stand
 
-OpenNote is in early development. Phases 0 to 4 are complete. Phases 5 to 12 are built and in beta testing—you can try them in beta 6, which is merged into main. Phase 13 and 14 are built but waiting on the beta testing period and code signing. See [Roadmap and status](Roadmap-and-Status) for the full picture.
+OpenNote is in early development. Phases 0 to 4 are complete. Phases 5 to 12 are built and in beta testing—you can try them in beta 7, which is merged into main. Phase 13 and 14 are built but waiting on the beta testing period and code signing. See [Roadmap and status](Roadmap-and-Status) for the full picture.
 
-To test the beta, download the latest build from the [Releases page](https://github.com/XrxcGH/OpenNote/releases) and follow the [Getting started](Getting-Started) guide. The beta exe is unsigned, so Windows will warn you; choose More info, then Run anyway. Everything except start-up is untested by hand, so use the [test checklist](Testing-the-beta) to find known issues.
+To test the beta, follow the [Getting started](Getting-Started) guide. Beta 7 is merged into main, but its build is not on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) yet, so read [Installing and updating](Installing-and-Updating) first. The beta exe is unsigned, so Windows will warn you; choose More info, then Run anyway. Everything except start-up is untested by hand, so use the [test checklist](Testing-the-beta) to find known issues.
 
 ## Find your way
 

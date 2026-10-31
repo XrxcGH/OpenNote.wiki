@@ -1,6 +1,6 @@
 # Import and export
 
-Move your notes in and out of OpenNote. Beta 4 has import and export for Markdown, Office formats, Obsidian notebooks, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Move your notes in and out of OpenNote. Beta 7 has import and export for Markdown, Office formats, Obsidian notebooks, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 Your notes are never locked in. A page already keeps a readable `page.md` copy, and a whole notebook exports in one step.
 

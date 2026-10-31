@@ -1,6 +1,6 @@
 # Typed notes
 
-Type and format text on your pages. Beta 4 has the core typed notes editor, formatting, styles, and typing helpers. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Type and format text on your pages. Beta 7 has the core typed notes editor, formatting, styles, and typing helpers. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
 
 ## Where text goes
 

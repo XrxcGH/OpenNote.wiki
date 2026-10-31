@@ -1,30 +1,30 @@
-# Testing Beta 6
+# Testing Beta 7
 
-Agents only started the exe and opened each main entry point once. Everything below is untested by hand. Tick each step; when one fails, stop that section, report it (see "Reporting a failure"), and go on to the next section.
+Agents started the Beta 7 exe and checked the changes in [Beta 7 checks](#beta-7-checks), at the end of this page. Everything below is untested by hand. Tick each step; when one fails, stop that section, report it (see "Reporting a failure"), and go on to the next section.
 
 ## Before you start: run with a throwaway profile and notes folder
 
-Your real notes stay safe if you do this every time you test beta 6:
+Your real notes stay safe if you do this every time you test beta 7:
 
 1. Make a test folder and copy the exe into it (setup's Start menu option moves the file it was started from):
 
    ```powershell
-   $t = "$env:TEMP\OpenNote-beta6-test"; New-Item -ItemType Directory -Force $t | Out-Null
+   $t = "$env:TEMP\OpenNote-beta7-test"; New-Item -ItemType Directory -Force $t | Out-Null
    Copy-Item "$HOME\Downloads\OpenNote_Windows64.exe" $t
    $env:OPENNOTE_PROFILE_DIR = $t; & "$t\OpenNote_Windows64.exe"
    ```
 
 2. Windows SmartScreen warns (the exe is unsigned): choose **More info**, then **Run anyway**.
 3. In setup, keep the proposed notes folder. With `OPENNOTE_PROFILE_DIR` set it is inside the test folder
-   (`...\OpenNote-beta6-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
-   `...\OpenNote-beta6-test\local` and `...\roaming`.
-4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta6-test`.
+   (`...\OpenNote-beta7-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
+   `...\OpenNote-beta7-test\local` and `...\roaming`.
+4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta7-test`.
 5. Always start the test copy from a PowerShell window where `$env:OPENNOTE_PROFILE_DIR` is set (step 1's last line).
 
 ## Reporting a failure
 
 - The log: `%LOCALAPPDATA%\OpenNote\logs\opennote.log` for a normal run; for the test profile it is
-  `%TEMP%\OpenNote-beta6-test\local\logs\opennote.log`. Attach it.
+  `%TEMP%\OpenNote-beta7-test\local\logs\opennote.log`. Attach it.
 - In the app: **Help > Send feedback** (or Ctrl+K, type "feedback"). It builds a file with the log and a self-check,
   with note titles removed; save it and attach it.
 - Say which step number failed, what you did, what you expected, and what happened. A screenshot helps.
@@ -315,7 +315,7 @@ Quality-of-life features (intel lane):
 
 The build ships with no client IDs, so Microsoft, Google, Slack, Dropbox, Box, and Vimeo say "Needs setup" until you
 add your own app registrations (`docs/CONNECTORS.md` says where to register and how: a `connectors.json` file in the
-data folder, which for the test profile is `%TEMP%\OpenNote-beta6-test\local`). Readwise, Canvas, and Moodle take a
+data folder, which for the test profile is `%TEMP%\OpenNote-beta7-test\local`). Readwise, Canvas, and Moodle take a
 personal token and work without setup.
 
 1. Settings (Ctrl+,) > **Connectors**: the page opens with a card per service; the six above say "Needs setup".
@@ -328,3 +328,20 @@ personal token and work without setup.
 7. Add a `connectors.json` with a Microsoft or Google client ID: the card changes to **Connect** without a restart.
    Connect opens the sign-in page in your default browser, never inside the app. After sign-in, the browser tab says it
    can be closed, and the card shows your account.
+
+## Beta 7 checks
+
+Agents ran these on the Beta 7 exe with simulated input and screenshots. Check each one by hand.
+
+1. Ink after a forced close: draw a stroke, wait about 3 seconds, then end OpenNote in Task Manager. Start it again. The stroke is still there, in the same place. Repeat three times.
+2. If OpenNote says it did not close properly, choose **Start normally**. See [Troubleshooting](Troubleshooting).
+3. Panels: open Reference tables, the Calculator, and Upcoming at 1280 by 800. Each stays inside the window. Click an older panel to bring it to the front.
+4. Handwriting: Settings > On-device intelligence shows handwriting as "On and ready". Write with the pen. The toast reports the lines as text, and never says that handwriting reading is off.
+5. Wide text box: widen a floating text box past the page edge. The page shows one vertical scroll bar, and a horizontal bar appears under the page. The box has no scroll bar of its own.
+6. Tool kits: open each kit from Ctrl+K and check that its tabs open. Then check these answers:
+   - Statistical inference kit, data 3, 5, 8, 10: mean 6.5, sample standard deviation 3.1091.
+   - Economics: present value 2,500 at 6 percent for 8 periods gives a future value of 3,984.62.
+   - Earth science: 30 °C and 40 percent relative humidity give a dew point of about 14.9 °C.
+7. Study tools: Check my work, Practice exams, Import notes, Export as LaTeX, Tutor, and Sync settings each open from Ctrl+K. Leave Tutor off unless you are testing it.
+
+Known from the Beta 7 checks, so you can skip these: the Civil tool menu and the Thermodynamics "Known properties" menu clip their text, a hint line in the Civil kit touches its text box border, and the Thermodynamics tab strip shows "Combustion" twice. Carried over from Beta 6 and not rechecked: the Symbols panel runs past the left edge in the three-panel layout, and in tablet mode a new text box can appear over the page title.

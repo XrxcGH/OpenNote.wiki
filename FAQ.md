@@ -10,7 +10,7 @@ An open-source note-taking app for Windows that combines writing, drawing, and r
 
 ### Can I use it today?
 
-Not yet. Phase 0 (the foundation) and Phase 1 (four experiments) are done. The app itself is built in Phases 2 to 14. Test builds may appear after Phase 2, when the self-updater arrives. A public beta opens in Phase 13, and version 1.0.0 is planned for Phase 14.
+Not as a finished release. Phases 0 to 4 are done, and Phases 5 to 12 are built and in beta testing. Beta 7 is a test build, merged into main, but its build is not on the Releases page yet. A public beta opens in Phase 13, and version 1.0.0 is planned for Phase 14.
 
 ### Is it free?
 
