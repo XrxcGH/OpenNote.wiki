@@ -4,7 +4,7 @@ OpenNote runs on a Mac and on Linux as well as on Windows. Your notebooks are th
 
 ## Install on a Mac
 
-1. Download `OpenNote_macOS.dmg` from the [releases page](https://github.com/XrxcGH/OpenNote/releases). It runs on macOS 11 or later, on Apple silicon and Intel Macs.
+1. There is no release yet. Once one exists, download `OpenNote_macOS.dmg` from the [Releases page](https://github.com/XrxcGH/OpenNote/releases). Until then, build it from the `beta` branch with `npx tauri build`, as the [README](https://github.com/XrxcGH/OpenNote#try-the-beta) describes. It runs on macOS 11 or later, on Apple silicon and Intel Macs.
 2. Open the dmg, then drag OpenNote to the Applications folder.
 3. Open OpenNote from Applications. While the beta is unsigned, macOS says it can't check the app. Open System Settings, then **Privacy & Security**, scroll to the message about OpenNote, and choose **Open Anyway**. You only do this once.
 4. The first time you record, macOS asks whether OpenNote may use the microphone. It asks again for the Documents folder if your notes folder is there.
@@ -13,7 +13,7 @@ Your settings live in `~/Library/Application Support/OpenNote`, and this Mac's c
 
 ## Install on Linux
 
-1. Download `OpenNote_Linux.AppImage` from the [releases page](https://github.com/XrxcGH/OpenNote/releases). It runs on 64-bit Linux with glibc 2.35 or later, such as Ubuntu 22.04, Fedora 36, or Debian 12.
+1. There is no release yet. Once one exists, download `OpenNote_Linux.AppImage` from the [Releases page](https://github.com/XrxcGH/OpenNote/releases). Until then, build it from the `beta` branch with `npx tauri build`, as the [README](https://github.com/XrxcGH/OpenNote#try-the-beta) describes. It runs on 64-bit Linux with glibc 2.35 or later, such as Ubuntu 22.04, Fedora 36, or Debian 12.
 2. Make it runnable, then start it: `chmod +x OpenNote_Linux.AppImage`, then `./OpenNote_Linux.AppImage`. Many file managers do the same with Properties, then **Allow executing file as program**.
 3. Some systems need FUSE to run any AppImage. If it says so, install `libfuse2` (Ubuntu and Debian) or `fuse` (Fedora), or run it with `--appimage-extract-and-run`.
 

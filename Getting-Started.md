@@ -6,7 +6,7 @@ OpenNote is in beta testing. The current build is Beta 8: beta 7 plus the finish
 
 ## Download OpenNote
 
-Builds are on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). OpenNote is one file. Download the one that matches your PC.
+There is no release yet. To try the beta, build it from the `beta` branch: run `git switch beta`, `npm install`, and `npx tauri build --no-bundle --target x86_64-pc-windows-msvc`. The [README](https://github.com/XrxcGH/OpenNote#try-the-beta) has the details. Once a release exists, it will appear on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). OpenNote is one file, and a release will hold these files. Pick the one that matches your PC.
 
 | File | Choose it if |
 |---|---|

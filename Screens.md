@@ -91,9 +91,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Home tab with the recording control and the formatting bar.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-light.png)
 
-![The Insert tab: link, code block, callout, divider, template, file, equation, and table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-dark.png)
+![The Insert tab, with buttons for the chemistry, structure, materials, and economics tools, then Link, Insert table, and More.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-dark.png)
 
-*The Insert tab: link, code block, callout, divider, template, file, equation, and table.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-light.png)
+*The Insert tab, with buttons for the chemistry, structure, materials, and economics tools, then Link, Insert table, and More.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-light.png)
 
 ![The Draw tab: the tools, the pen slots, color, and width (1600 by 900).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-draw-dark.png)
 
@@ -379,9 +379,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Dynamics and control kit drawing a Bode plot for a transfer function.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-light.png)
 
-![The circuit simulator of the Circuits and energy kit, with a small circuit and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
+![The circuit simulator of the Circuits and energy kit, showing the AC sweep of an RC low-pass filter with its magnitude and phase plots.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
 
-*The circuit simulator of the Circuits and energy kit, with a small circuit and its results.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)
+*The circuit simulator of the Circuits and energy kit, showing the AC sweep of an RC low-pass filter with its magnitude and phase plots.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)
 
 ![The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-dark.png)
 
@@ -469,9 +469,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Music, script, camera, and studio kit on its music theory tab.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-light.png)
 
-![A score block on a page, with a short melody on the staff.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png)
+![A short melody on a staff, shown as a selected image on a page with its Crop image, Alt text, and Copy text bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png)
 
-*A score block on a page, with a short melody on the staff.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png)
+*A short melody on a staff, shown as a selected image on a page with its Crop image, Alt text, and Copy text bar.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png)
 
 ## Connectors and sync
 

@@ -11,7 +11,8 @@ Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a
 - The title bar says Saved only after an edit is written to the journal. Before, a slow disk could leave a stroke acknowledged but unwritten, and a forced close then lost it.
 - A page whose last edit is not yet written shows Saving until the save holds that edit, or the page closes.
 - Undo and redo answer the same way: they say whether the change is written.
-- The pull request is [#107](https://github.com/XrxcGH/OpenNote/pull/107). The save status is described on [The title bar and workspace](Title-Bar-and-Workspace).
+- The title bar fix is a separate change: OpenNote now shows one title bar and hides the native Windows frame ([#107](https://github.com/XrxcGH/OpenNote/pull/107)).
+- The pull request is [#106](https://github.com/XrxcGH/OpenNote/pull/106). The save status is described on [The title bar and workspace](Title-Bar-and-Workspace).
 
 ### A neutral dark theme
 
@@ -40,6 +41,13 @@ Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a
 - Every major page has a real screenshot in the dark and light theme. See [Screens](Screens).
 - The [Feature list](Feature-List) names every tool, action, and feature, grouped by category.
 - There is a wiki page for each tool family. They are linked from [Home](Home).
+
+### Smaller fixes
+
+- Saved gap: empty title bar items no longer take space, so the Saved status sits next to its neighbors ([#112](https://github.com/XrxcGH/OpenNote/pull/112)).
+- Tool windows: floating tool windows have rounded bottom corners and a border like the top ([#113](https://github.com/XrxcGH/OpenNote/pull/113)).
+- Code cells: a cell that recurses too deeply reports a stack overflow, and only the real time limit counts as a time-out ([#110](https://github.com/XrxcGH/OpenNote/pull/110)).
+- Nightly workflow: the nightly checks had stopped starting because the workflow file was invalid. It is valid again ([#111](https://github.com/XrxcGH/OpenNote/pull/111)).
 
 ## What did not change
 

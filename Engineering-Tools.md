@@ -3,7 +3,7 @@
 Draw statics and circuit problems as parts that snap together, and see the answers worked out beside the drawing.
 These tools are new in Beta, so check the answers against your own work while you learn them.
 
-![The circuit simulator of the Circuits and energy kit, with a small circuit and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
+![The circuit simulator of the Circuits and energy kit, showing the AC sweep of an RC low-pass filter with its magnitude and phase plots.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
 
 *Light theme: [kit-circuits-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)*
 

@@ -6,7 +6,12 @@ News about OpenNote, newest first. These entries are written for people who will
 
 Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray. The full list is in [Release notes for Beta 8](Release-Notes-Beta-8).
 
-- Saved: the title bar says Saved only after an edit is written, and says Saving until then ([PR #107](https://github.com/XrxcGH/OpenNote/pull/107)).
+- Saved: the title bar says Saved only after an edit is written, and says Saving until then ([PR #106](https://github.com/XrxcGH/OpenNote/pull/106)).
+- Title bar: one title bar shows, because the native Windows frame is hidden ([PR #107](https://github.com/XrxcGH/OpenNote/pull/107)).
+- Saved gap: the Saved status no longer sits far from its neighbors, because empty title bar items take no space ([PR #112](https://github.com/XrxcGH/OpenNote/pull/112)).
+- Tool windows: the bottom corners of floating tool windows are rounded like the top ones ([PR #113](https://github.com/XrxcGH/OpenNote/pull/113)).
+- Code cells: a cell that recurses too deeply reports a stack overflow ([PR #110](https://github.com/XrxcGH/OpenNote/pull/110)).
+- Nightly workflow: the nightly checks run again, because the workflow file is valid ([PR #111](https://github.com/XrxcGH/OpenNote/pull/111)).
 - Dark theme: surfaces, text, and borders are a neutral charcoal gray, not brown ([PR #109](https://github.com/XrxcGH/OpenNote/pull/109)).
 - American English is the default for spelling, the dictionary, read aloud, and recognition. Setup has a Language and spelling step.
 - The Mac and Linux builds are closer to Windows. Tool windows no longer cover each other.

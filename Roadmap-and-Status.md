@@ -6,7 +6,7 @@ Beta 8 is the current test build. It is beta 7 plus the finish-all lanes, the ti
 
 ## Phases
 
-Phases 0 to 4 are done and merged. Phases 5 to 14 are built and wait together on the `beta` branch for their hand tests. Phases 13 and 14 also wait on the beta period, code signing, and the update key.
+Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16). They are now in beta testing. Phases 13 and 14 also wait on the beta period, code signing, and the update key.
 
 | Phase | Name | What it delivers | Status |
 |---|---|---|---|

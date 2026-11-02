@@ -1,6 +1,6 @@
 # Installing and updating
 
-The current test build is Beta 8. It is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and the neutral dark-gray theme. The version files in the repository still read 0.1.0-beta.7 at the time of writing. Builds are published on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). The beta exe is unsigned and has no update key, so it does not update itself yet. A public beta opens in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
+The current test build is Beta 8. It is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and the neutral dark-gray theme. The version files in the repository still read 0.1.0-beta.7 at the time of writing. There is no release yet, so build the beta from the `beta` branch: run `git switch beta`, `npm install`, and `npx tauri build --no-bundle --target x86_64-pc-windows-msvc`. The [README](https://github.com/XrxcGH/OpenNote#try-the-beta) has the details. Releases will appear on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). The beta exe is unsigned and has no update key, so it does not update itself yet. A public beta opens in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
 
 OpenNote is one file, and it never needs administrator rights.
 
@@ -12,7 +12,7 @@ Each release ships three Windows files: `OpenNote_Windows64.exe` for 64-bit PCs,
 
 The first time it starts, setup offers to move OpenNote into your own Programs folder (`%LOCALAPPDATA%\Programs\OpenNote`) and add it to the Start menu. After the move, OpenNote also shows in Windows Settings, then Apps, then Installed apps, with its version.
 
-To update the unsigned beta by hand, download the latest build from [Releases](https://github.com/XrxcGH/OpenNote/releases), quit the app, and replace your current exe.
+To update the unsigned beta by hand, build the latest `beta` branch again, quit the app, and replace your current exe.
 
 ## Remove OpenNote
 
