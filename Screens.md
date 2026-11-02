@@ -109,17 +109,17 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The slash menu after typing a slash on an empty line, listing the blocks to insert.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/slash-menu-light.png)
 
-![The formatting bar over a selected sentence, with bold, italic, color, and link.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-dark.png)
+![The formatting bar over a selected sentence, with Bold, Italic, Highlight, Link, and More formatting.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-dark.png)
 
-*The formatting bar over a selected sentence, with bold, italic, color, and link.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-light.png)
+*The formatting bar over a selected sentence, with Bold, Italic, Highlight, Link, and More formatting.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-light.png)
 
 ![Note, tip, and warning callouts on a page, each with its own color and icon.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-dark.png)
 
 *Note, tip, and warning callouts on a page, each with its own color and icon.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-light.png)
 
-![A code block with Python highlighting, its language label, and the copy button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png)
+![A code block with Python highlighting and its language label.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png)
 
-*A code block with Python highlighting, its language label, and the copy button.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-light.png)
+*A code block with Python highlighting and its language label.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-light.png)
 
 ![Typed notes on lined paper, with the text sitting on the rules.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-dark.png)
 
@@ -231,9 +231,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The recording options under the Record button. Nothing is recording.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-light.png)
 
-![A recording block on a page, with its player, speed, and time-stamped notes beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-dark.png)
+![A recording block on a page: its player, speed, Skip silence, and flags that mark moments, with the notes typed below it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-dark.png)
 
-*A recording block on a page, with its player, speed, and time-stamped notes beside it.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-light.png)
+*A recording block on a page: its player, speed, Skip silence, and flags that mark moments, with the notes typed below it.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-light.png)
 
 ![A transcript block with speaker names and time stamps under its recording.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/transcript-block-dark.png)
 
