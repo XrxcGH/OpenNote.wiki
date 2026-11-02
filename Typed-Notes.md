@@ -1,44 +1,112 @@
 # Typed notes
 
-Type and format text on your pages. Beta 7 has the core typed notes editor, formatting, styles, and typing helpers. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+A page holds text boxes, headings, lists, checklists, quotes, code, callouts, tables, and pictures. This page covers the everyday keys and menus.
 
-## Where text goes
+![A page of typed notes with a heading, a list, and a page link](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-dark.png)
 
-A page can hold text in two ways. You can place text boxes anywhere on a page, as in OneNote, or stack them in a simple document flow. Each text box is its own editor, so a page can mix several text boxes with ink and images.
+*Light theme: [workspace-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-light.png)*
 
-## What you can do
+## Add things to a page
 
-| Feature | Status |
+| To do this | Do this |
 |---|---|
-| Basic formatting | Built. Headings, bulleted and numbered lists, checkboxes, bold, italic, links, quotes, and callouts. |
-| Markdown shortcuts | Built. Type `# ` for a heading and other Markdown patterns, and paste Markdown. |
-| Images and attachments | Built. Paste, drag, or pick a file, then resize and crop. Attachments save back with your note. |
-| Tables and code blocks | Built. Basic tables and code blocks with syntax highlighting. See [Tables and charts](Tables-and-Charts) for smart tables with formulas. |
-| Spell check | Built. Uses the Windows spelling service. Several languages work at once, with a personal dictionary. |
-| Text styles | Built. Each text style (Normal, Heading 1-6, Page title, Quote, Code) can have its own font, size, color, and spacing per notebook. |
-| Slash menu | Built. Type "/" at the start of a line to insert a block, or use "Turn into" to change one. |
-| Outline and headings | Built. Alt+Shift+Up and Alt+Shift+Down move a paragraph with its children, or a heading with its section. |
-| Typing helpers | Built. Auto-replace, and Alt+Shift+D, T, and F to insert the date, the time, or both. |
-| Paste shortcuts | Built. Paste a web address over selected words to make a link. Broken lines from PDFs are joined. |
-| Page templates and series | Built. Start a page from a template, or make one a step in a series. |
-| Markdown source view | Built. Show a page as Markdown text that you can edit. |
-| Read aloud | Built. Read a page or selection with Windows voices, with each word highlighted. |
-| Reading order | Built. See a page's items in the order that screen readers and Tab visit them. |
-| Alt text | Built. Describe any image or object, or mark it as decorative. |
-| Find and replace | Built. Find text across a page and replace it. |
-| Word count and table of contents | Built. Count words and show a table of contents. |
-| Extract and embed | Built. Pull out a section into a new page, merge pages, split a page, or embed one page inside another. |
+| Insert a table, code block, callout, divider, or date | Type `/` on an empty line to open the slash menu. The Insert tab has the same items. |
+| Make a heading | Press Ctrl+Alt+1, Ctrl+Alt+2, or Ctrl+Alt+3. |
+| Make text bold | Press Ctrl+B. |
+| Link to another page | Type `[[` and pick a page. |
+| Show another page inside this one | Type `![[` and pick a page. To show one paragraph, write `![[Page#^id]]` with the paragraph ID you copied. When you export, the embedded text is included. |
+| Paste with the structure and without stray fonts | Press Ctrl+V. Press Ctrl+Shift+V to paste plain text. |
+| Paste a screenshot | Press Win+Shift+S, then Ctrl+V. |
 
-Every automatic change, such as a Markdown shortcut or AutoCorrect, is undone with one Ctrl+Z. Each helper can be turned off in Settings.
+Moving around without a mouse is in [moving between blocks](Typed-Notes).
 
-## Good to know
+## Checklists
 
-- Your typed text is stored as Markdown, so it stays readable outside OpenNote through the `page.md` copy of each page.
-- Read aloud never sends text anywhere. It only uses voices already on your PC.
-- Ctrl+K adds a link when text is selected, and opens the command palette otherwise.
+Press Ctrl+Enter to check or uncheck an item. Finished items move down, and the list shows a count. Choose Check all to finish a whole list.
 
-## Related pages
+## Find, count, and navigate
 
-- [Keyboard shortcuts](Keyboard-Shortcuts)
-- [Ink and drawing](Ink-and-Drawing), for mixing handwriting with text
-- [Accessibility](Accessibility), for reading order and alt text
+| To do this | Do this |
+|---|---|
+| Find on the page | Press Ctrl+F. |
+| Replace on the page | Press Ctrl+H. |
+| See the word count and reading time | Press Ctrl+K and choose Word count. |
+| Jump between headings | Press Ctrl+K and choose Contents. Select a heading to go to it. |
+| Stop accidental edits and ink | Press Ctrl+K and choose Lock page. Choose it again to turn the lock off. |
+| Make the caret easier to see | The caret follows the Windows text cursor settings: its thickness, its blinking, and the indicator color. Turn on Settings, Accessibility, Text cursor in Windows, or choose a width in OpenNote's settings. |
+
+## Templates, series, and the source
+
+- Start a page from a template when you make it.
+- Choose Next in series to make the next numbered page, such as the next lecture.
+- Choose Show pages in this series to list every page of the series, oldest first, and open any of them.
+- Press Ctrl+K and choose Markdown source to edit the page as Markdown. The page updates as you type.
+- Lasso handwriting, or select blocks, and choose Extract to new page to move them out. A link takes their place; pictures and attachments stay. Select two pages and choose Merge pages, or choose Split at headings. Each one is a single Undo, and Page history gets an entry. Press Ctrl+Z straight away to undo it.
+
+## Pictures and files
+
+- Right-click a picture and choose Alt text to get a first draft you can edit.
+- Choose Wrap on a picture to set text around it on a document page.
+- Choose Size and position on a picture to type its size and how much to crop from each side. Reset crop puts the whole picture back.
+- Drop a file, a PDF, or a link on the page to attach it. A Word file you edit and save comes back into the page.
+- Documents, pictures, audio, video, and ZIP files open in their own app. Other files are shown in their folder, and programs and scripts never open from a note.
+- A PDF or Office attachment shows its first page on the card. Right-click the attachment and choose Save a copy of the attachment to keep a file outside the note. The note keeps its own copy.
+
+## Spelling and reading aloud
+
+A misspelled word is marked. Right-click it for fixes. Select text, open the command palette, and choose Read aloud to hear it in a Windows voice. Nothing is sent anywhere.
+
+The [feature list](https://github.com/XrxcGH/OpenNote/blob/beta/docs/FEATURE-LIST.md) has one sentence on every typed-note feature.
+- In the Elements library, choose Move to put an element in another folder. Folders have Rename and Move too.
+
+## Checking accessibility before you export
+
+Turn on Check accessibility first in the Export, Print or PDF, or Send dialog. OpenNote then looks for problems such as images with no description before it writes the file. You can continue anyway, review and fix, or cancel. The choice is remembered.
+
+## Moving between blocks
+
+A page holds blocks: text, images, tables, and code. On a document page they stack from top to bottom. On a freeform page, text boxes sit wherever you put them. These keys move between them without the mouse.
+
+![A code block with Python highlighting, its language label, and the copy button](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png)
+
+*Light theme: [block-code-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-light.png)*
+
+### In the flow of a document page
+
+| Key | What it does |
+|---|---|
+| Up Arrow on the first line, Down Arrow on the last | Moves to the block above or below, near the same place in the line. An image is selected as a whole. |
+| Shift+Up Arrow or Shift+Down Arrow past the edge of a block | Selects this block and the next as whole blocks. OpenNote says how many are selected. |
+| Backspace at the very start of a text block | Joins it to the text block above, or selects the image or table above. |
+| Ctrl+A | Selects all the text in the block. Press it again to select every block on the page. |
+| Delete, with blocks selected | Deletes them. Undo in the message that appears, or Ctrl+Z, brings them back. |
+
+### Leaving a text box
+
+Arrow keys stay inside a floating text box. To leave it:
+
+1. Press Escape. The text box is selected as an object.
+2. Press Tab or Shift+Tab to go to the next or previous block in reading order.
+
+With the box selected, the arrow keys nudge it, and Enter puts the caret back in its text. Screen readers announce "Press Escape, then Tab, to leave the text box" in every text box.
+
+### Tab inside text
+
+Tab stays inside the text, as it does in most editors:
+
+- In a list, Tab indents the item and Shift+Tab outdents it.
+- At the start of a paragraph, Tab turns it into a bulleted list item.
+- Anywhere else, Tab types a tab character.
+- In code blocks and tables, Tab keeps its own meaning: an indent in code, the next cell in a table.
+
+### Moving items and headings
+
+| Key | What it does |
+|---|---|
+| Alt+Shift+Up Arrow, Alt+Shift+Down Arrow | Moves the list item, with its children, or the heading, with its section, up or down. |
+| Alt+Shift+Right Arrow, Alt+Shift+Left Arrow | Moves a list item or heading one level deeper or one level up. |
+| Alt+Shift+1 to Alt+Shift+9, Alt+Shift+0 | Shows the outline down to that level, or shows everything. |
+
+### Zooming the page
+
+Ctrl+Alt+= and Ctrl+Alt+- zoom the page, and Ctrl+Alt+0 goes back to 100%. Ctrl+= and Ctrl+- change the size of text in all of OpenNote instead.

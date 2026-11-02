@@ -4,7 +4,7 @@ Two things keep OpenNote reliable: a layered test plan, and a quality gate calle
 
 ## Test layers
 
-Each layer arrives with the phase that needs it. Today, `main` runs the CHECKS tests, the UI unit tests, and the Rust tests.
+Each layer arrived with the phase that needs it. `npm test` runs the CHECKS tests, the design tests, the lint-rule tests, the matrix and extension tests, the hardware, soak, and NVDA suites, and the interface unit tests. Browser tests (`npm run test:ui`) and real-app tests (`npm run test:e2e`) run separately. See [docs/CHECKS.md](https://github.com/XrxcGH/OpenNote/blob/beta/docs/CHECKS.md) and [docs/HARDENING.md](https://github.com/XrxcGH/OpenNote/blob/beta/docs/HARDENING.md).
 
 | Layer | Tools | What it covers |
 |---|---|---|

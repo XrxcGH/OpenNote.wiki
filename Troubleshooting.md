@@ -1,10 +1,10 @@
 # Troubleshooting
 
-Status: no release exists yet, so there are no known problems with a released app. This page holds what is known about early builds, and the planned safety nets. It will grow when builds exist. See [Roadmap and status](Roadmap-and-Status).
+This page covers known problems in the Beta 8 test build and the safety nets that exist. On a Mac or Linux, also read [macOS and Linux](macOS-and-Linux). See [Roadmap and status](Roadmap-and-Status).
 
 ## Windows warns about the file
 
-Early test builds may not be code-signed. Code signing is required before the first beta.
+The beta builds are not code-signed. Code signing is reserved for the official releases.
 
 1. Download OpenNote only from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
 2. If Edge says the file "isn't commonly downloaded", choose Keep.
@@ -18,7 +18,11 @@ Early test builds may not be code-signed. Code signing is required before the fi
 
 ## OpenNote says it did not close properly
 
-After several forced closes in a row (for example, ending the app in Task Manager), the next start may say "OpenNote did not close properly" and offer Start normally or Start in safe mode. Choose Start normally. Ink and pages that were saved stay as they were. In Beta 7 tests, a stroke that had about 2.5 seconds to save came back after a forced close in every trial.
+After several forced closes in a row (for example, ending the app in Task Manager), the next start may say "OpenNote did not close properly" and offer Start normally or Start in safe mode. Choose Start normally. Ink and pages that were saved stay as they were. A restart waits briefly for the last run to close, so the ink in the journal shows on the page.
+
+## The title bar says Saving, Offline, or Couldn't save
+
+The save status in the title bar says Saved only after an edit is written. It says Saving until then. If it says Couldn't save, keep the window open and check that the notes folder still exists and has free space. See [The title bar and workspace](Title-Bar-and-Workspace) and [Note storage and safety](Note-Storage-and-Safety).
 
 ## A new version crashes
 
@@ -43,10 +47,14 @@ OpenNote notices when your notes folder sits inside a sync service. Choose "Alwa
 
 ## Ink feels late
 
-Phase 1 measured ink about one frame behind a plain Windows window on a fast screen. Real-pen tests happen in Phase 5. If ink lags on your PC, open an issue with your PC model, your pen, and your screen refresh rate.
+Phase 1 measured ink about one frame behind a plain Windows window on a fast screen. See [Ink and drawing](Ink-and-Drawing) for the palm and pen settings.
+
+## Sync stops
+
+See [If sync stops](Sync#if-sync-stops).
 
 ## Report a problem
 
 - Search the [open issues](https://github.com/XrxcGH/OpenNote/issues) first.
-- Open a new issue with steps to reproduce, your Windows version, and which exe you use.
+- Open a new issue with steps to reproduce, your Windows, macOS, or Linux version, and which file you use.
 - Don't post note content you want to keep private. Report security problems privately, as the [security policy](https://github.com/XrxcGH/OpenNote/blob/main/SECURITY.md) explains.

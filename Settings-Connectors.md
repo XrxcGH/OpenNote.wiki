@@ -1,53 +1,51 @@
-# Settings and Connectors
+# Settings
 
-OpenNote keeps your notes on your own computer and does not require an account. Settings let you choose how the app behaves, and Connectors let you link OpenNote to other services.
+Press Ctrl+, to open Settings. A list of sections is on the left. Choose a section to see its options. Choose **Back to notes** to return. Changes take effect as you make them.
 
-## Settings sections
+![Appearance in Settings, with theme cards, page color, text size, and interface size](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-dark.png)
 
-Open Settings (press Ctrl+comma or click the menu) to choose your preferences:
+*Light theme: [settings-appearance-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-light.png)*
 
-| Section | What you can do |
+## The sections
+
+| Section | What it holds |
 |---|---|
-| General | Choose the language. |
-| Appearance | Pick a light, dark, or auto theme; choose the UI scale. |
-| Editing | Set auto-save, spell check, and typing helpers. |
-| Recording | Choose your microphone, whether to record system audio, and voice enhancement. |
-| Pen and touch | Adjust pen pressure, pen button actions, and touch gestures. |
-| On-device intelligence | Turn on smart features like text in pictures, read aloud, and handwriting recognition (all off by default). |
-| Storage and backups | Set your notes folder, turn on scheduled backups, and set a backup retention time. |
-| Updates | In the final release, choose how often OpenNote checks for updates. |
-| Privacy | Turn on crash reports, view your self-check, and choose Work offline. |
-| Windows and power | Control the window title bar and power saving mode. |
-| Connectors | Link OpenNote to other services (see below). |
-| Help | Read shortcuts, see the about page, and send feedback. |
-| Shortcuts | View and change keyboard shortcuts. |
-| About | Check the version and license. |
+| General | The notes folder, where OpenNote lives, the Start menu entry, and what opens at start-up. |
+| Appearance | Theme (Light, Dark, or Match Windows), page color in dark mode, text size, interface size, the size of buttons and rows, and reduce motion. |
+| Language | The language and the spelling dialect. American English is the default. See [Language and spelling](Language-and-Spelling). |
+| Editing | Markdown shortcuts, the slash menu, and AutoCorrect. |
+| Recording | Live captions, a transcript of every recording, formats, and the consent reminder. See [Recording](Audio-Recording). |
+| Pen and touch | The writing hand, drawing with a finger, steady pen, and the pressure curve. See [Ink and palm rejection](Ink-and-Drawing). |
+| My handwriting | Calibration and the symbols in your own hand. See [My handwriting](My-Handwriting). |
+| On-device intelligence | Each feature, off by default, and what it runs on. See [On-device intelligence](On-Device-Intelligence). |
+| Storage and backups | Scheduled backups, notebooks that cannot be found, and portable mode. |
+| Updates | The update channel, checking for updates, and going back to the last version. |
+| Windows and power | Quick capture and its shortcut, keeping OpenNote on top, docking, low-power mode, and **Start on Home**. |
+| Privacy | Work offline and a plain list of every network use. See [Privacy and Work offline](Privacy-and-Your-Data). |
+| App permissions | The local API and the apps allowed to use it. See [The local API](Local-API-and-Command-Line). |
+| Connectors | Accounts that some features use. See [Connectors](Integrations-and-Connectors). |
+| Sync | Optional encrypted sync. See [Sync](Sync). |
+| Help | This copy of OpenNote and the ways to get help. |
+| Shortcuts | Two shortcut sets and the list of commands you can rebind. |
+| About | The version, the channel, the license, and the list of feature flags. |
 
-## Connectors
+## Appearance
 
-A connector signs OpenNote in to another service so that a future feature can use it. In Beta 7, connectors are built but nothing uses them yet. Everything is off until you connect it, and you can disconnect at any time.
+- **Theme.** Light is warm paper. Dark is a neutral charcoal gray. Match Windows follows your PC. If a Windows contrast theme is on, Windows sets the colors.
+- **Text size.** Scales everything. Ctrl+= and Ctrl+- change it from anywhere, and Ctrl+0 resets it.
+- **Interface size.** Scales the sidebars, toolbars, and menus. The pages keep their size.
+- **Page color in dark mode.** Choose Match the theme or Always paper white.
+- **Size of buttons and rows.** Automatic follows the pointer you used last. Standard and Large set it yourself, and Large gives every pointer touch-size targets.
+- **Reduce motion.** Choose Match Windows or Always reduce motion.
 
-### Connect a service
+## Shortcuts
 
-Open Settings, then Connectors. Each service has a card.
+Settings, then **Shortcuts** lists every command with its keys. Filter the list by name or by key. Choose a command to rebind it. OpenNote warns you when two commands share a key, and you can reset a command. A few keys, such as Tab, Escape, and the arrow keys, always work. They cannot be changed.
 
-| Service type | How you connect |
-|---|---|
-| Microsoft, Google, Slack, Dropbox, Box, and Vimeo | Choose Connect. The service's own sign-in page opens in your browser. |
-| Readwise, Canvas, and Moodle | Choose Connect and paste a personal token from your account. |
+## Setup
 
-When a card says Connected, it shows the account name. Choose Disconnect to remove the connection. OpenNote then forgets the token.
+First-run setup has seven steps. When an update adds a step you have not seen, setup opens it on the next start.
 
-### Where your tokens live
+![Setup step 2, with the Light, Dark, and Match Windows preview cards](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-dark.png)
 
-OpenNote keeps each token in Windows Credential Manager. It never writes one to a file, the log, or the feedback file. The Work offline setting blocks connecting.
-
-### Why a card says "Needs setup"
-
-The six sign-in services (Microsoft, Google, Slack, Dropbox, Box, and Vimeo) need a client ID from their developer pages. A client ID says which app is asking for access. Beta 7 ships without any, so those cards say "Needs setup".
-
-In the final release, the owner will register OpenNote with these services and add the IDs so they work. Readwise, Canvas, and Moodle need no setup and work now if you have an account and token.
-
-## What's next
-
-Connectors will power features like syncing with OneDrive, sending notes to Google Drive, importing from a course site, and more. See [Roadmap and status](Roadmap-and-Status) for the plan.
+*Light theme: [setup-look-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-light.png)*

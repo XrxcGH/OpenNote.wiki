@@ -1,153 +1,103 @@
 # Engineering tools
 
-OpenNote has a set of calculating tools for engineering subjects. Each tool works from typed values with units. It shows the answer, the steps, the assumptions, and a plot or table where that helps. Any result can go into a page.
+Draw statics and circuit problems as parts that snap together, and see the answers worked out beside the drawing.
+These tools are new in Beta, so check the answers against your own work while you learn them.
 
-Status: every tool below is **Built, untested by hand**. Agents built them and checked each one against closed-form or reference values. The tools are on in Beta.
+![The circuit simulator of the Circuits and energy kit, with a small circuit and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
 
-## How to open a tool
+*Light theme: [kit-circuits-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)*
 
-- Press Ctrl+K and type "Open the" and the subject, for example "Open the solid mechanics tools".
-- Or type the tool's name, for example "Lamé", "Bode", or "Linkage analyzer".
-- Each tool window has an SI or US units switch, an Example menu, and an Insert menu.
-- The Insert menu puts the answer line, a LaTeX equation, a result table, worked steps, or a picture into the page.
+![The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-dark.png)
 
-## Shared behavior
+*Light theme: [kit-solids-fem-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-light.png)*
 
-- Every tool uses the same layout. Values have units, and a unit of the wrong kind is marked on its field.
-- Switching SI and US keeps the values.
-- Worked steps show typeset math. Steps are in SI.
-- Errors name the problem, such as a negative length or an impossible input.
+![The Civil and chemical engineering kit on its hydrology and open channels tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-dark.png)
 
-## Mathematics
+*Light theme: [kit-civil-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-light.png)*
 
-Eight tools sit in one window, "Engineering mathematics". Status: Built, untested by hand. Flag `kits.math`.
+![The beam deflection tool of the solid mechanics kit, with its supports and loads](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
 
-- Series and convergence.
-- Complex analysis.
-- Systems of ODEs with phase portraits.
-- Fourier series and boundary value problems.
-- Numerical methods, with 12 methods.
-- A matrix console in the style of MATLAB.
-- A linear algebra workbench, with 15 operations.
-- Vector calculus and optimization, with 12 operations.
+*Light theme: [engineering-beam-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png)*
 
-## Circuits and energy
+## Free-body diagrams
 
-Nine tools sit in one window. Status: Built, untested by hand. Flag `kits.electrical`.
+- On the Insert tab, choose Insert free-body diagram, or type `/free` on a new line. The diagram starts as a beam on a pin and a roller with one force, already solved.
+- Add a body, a force, a moment, a pin, a roller, or a fixed support from the diagram's toolbar. Drag a part to move it. It snaps to the grid, and to the corners, edge midpoints, and center of a body and to the other parts, so a force lands exactly on the point it acts at. Drag the head of a force to turn it in 15° steps.
+- Moving a body moves everything attached to it.
+- Without a mouse, press Tab to reach a part, the arrow keys to move it (hold Shift for small steps), R and Shift+R to turn it, and Delete to remove it. The fields under the drawing change the selected part's label, size, magnitude, angle, and position.
+- Beside the drawing, ΣFx, ΣFy, and ΣM about the point O update as you work, with the resultant of the applied loads. Drag O, or choose Sum moments about the selected part, to take moments somewhere else.
+- When the supports give exactly three unknowns, OpenNote solves the reactions that hold the body in equilibrium and draws them as dashed arrows. With more unknowns it says the body is statically indeterminate; with fewer, or with supports that all push the same way, it says the body can move.
+- A positive moment turns counterclockwise. A roller's angle is the direction it pushes on the body: 90° is straight up.
+- The Draw tab's Shapes menu has a Mechanics group: pin, roller, and fixed supports, force and moment arrows, a distributed load, and a spring, drawn as ordinary ink you can move and resize.
 
-- Transients for RC, RL, and RLC circuits.
-- A SPICE-style simulator. It runs DC, AC, and transient analysis, and finds the Thevenin and Norton equivalents.
-- Op-amp circuits, such as inverting, summing, and integrator circuits.
-- Filters and other electronics tools.
-- Power and energy, and lab instrument data fitting.
+## Beams
 
-## Fluids and heat transfer
+- On the Insert tab, choose Insert beam solver, or type `/beam` on a new line. The beam starts on a pin and a roller with a point load and a uniform load.
+- Add pin, roller, and fixed supports, point loads, distributed loads, and moments from the toolbar. Drag them along the beam, or use the arrow keys. They snap to even steps of the length.
+- A positive load points down. A positive moment turns counterclockwise. A distributed load can change linearly from its start to its end, which gives a triangular or trapezoidal load.
+- Beside the beam are the reactions, the largest shear and bending moment and where they are, and the places where the shear is zero. Under it are the shear and bending moment diagrams, drawn with sagging moment above the line.
+- A beam with more supports than statics needs, such as a propped cantilever or a continuous beam, is solved too, with the same EI along its length. To change that, add an EI segment and set how many times stiffer or softer that stretch is. A beam its supports cannot hold says so.
+- Hinge adds an internal hinge, as in a Gerber beam: the two sides turn freely there, so the bending moment at the hinge is zero.
 
-Eleven tabs sit in one window, "Fluids and heat transfer". Status: Built, untested by hand. Flag `kits.fluidheat`.
+## Trusses
 
-- Fluid statics, Bernoulli, and flow measurement, such as pitot and venturi meters.
-- Pipe flow and pumps, with pump and system curves and a Hardy Cross network.
-- Dimensional analysis and scaling by Reynolds, Froude, or Mach number.
-- External flow, drag, and boundary layers.
-- Heat transfer and mass transfer tools.
+- On the Insert tab, choose Insert truss solver, or type `/truss`. The truss starts as a small Warren truss with one load.
+- With Add and move joints on, click an empty grid point to add a joint, and drag a joint to move it. With Draw members on, drag from one joint to another to join them. You can also select a joint and pick the other end under Add member to.
+- Give a joint a pin or a roller, and a load, in the fields under the drawing. A roller's angle is the direction it pushes.
+- Member forces show on the members and in the table beside them, with T for tension and C for compression. Blue members are in tension and red ones in compression. Zero-force members say so.
+- OpenNote counts members, reactions, and joints. It says when the truss can move, and solves a truss with redundant members assuming the same AE for every member.
 
-## Solid mechanics
+## Circuits
 
-Eleven tools, one per tab. Status: Built, untested by hand. Flag `kits.solids`.
+- On the Insert tab, choose Insert circuit, or type `/circuit`. The circuit starts as a 12 V battery across two resistors in series, already solved.
+- Add resistors, voltage sources, current sources, grounds, and wires from the toolbar. With Place and move parts on, drag a part to move it on the grid. With Draw wires on, drag from one grid point to another to add a wire.
+- Terminals on the same grid point are joined. A wire joins its ends and any terminal or wire end along it, so a ground can sit anywhere on the bottom wire. Two wires that only cross are not joined; to join them, end one wire at the crossing.
+- Select a part to change its label and value. Type values with a prefix, such as 4.7k, 220 Ω, or 2 mA. Press R to turn a part, or choose Turn. A voltage source's + end is its long plate; a current source pushes current the way its arrow points.
+- Nodal analysis runs as you work. Each node's voltage shows in the drawing and in the table beside it, with every part's current, which way it flows, and the power it delivers or takes.
+- Without a ground, the circuit asks for one. A part of the circuit with no path to ground is called floating, and the circuit names its parts. A circuit with two sources fighting in parallel says it cannot be solved.
+- The Draw tab's Shapes menu has a Circuit symbols group: resistor, battery, voltage and current sources, ground, capacitor, inductor, and switch, drawn as ink you can move, turn, and resize.
 
-- Columns and buckling.
-- Stress and strain transformation, with failure checks.
-- Section properties.
-- Axial, torsion, bending, and combined loading.
-- Other tools for shafts, pressure vessels, and fatigue.
+## Units in tables
 
-## Aerospace
+- In a smart table, open the Data menu, then Number format, then Unit, and type a unit such as kN, mm, MPa, N·m, m/s^2, or kΩ. The command palette has Set column unit too.
+- The column becomes a number column in that unit. A cell typed in another unit of the same kind is converted: 250 N in a kN column is 0.25 kN. A cell with a unit of another kind, such as 3 m in a kN column, is marked as not fitting the column.
+- Totals and formulas use the converted values, so a sum adds like with like.
+- Under Number format, choose Engineering to write values with powers of ten in steps of three, such as 12.5×10³ kN, or SI prefixes to write them as 12.5 MN. Plain writes ordinary numbers.
+- OpenNote knows SI units with any prefix, US customary units such as lbf, kip, psi, ksi, ft, and in, and products, quotients, and powers of them. C is the coulomb and F the farad, so write temperatures as °C and °F.
 
-Ten tools sit in one window. Status: Built, untested by hand. Flag `kits.aero`.
+## Civil, environmental, and chemical engineering tools
 
-- Standard atmosphere.
-- Compressible flow relations and nozzle and diffuser flow.
-- Rocket nozzle performance.
-- Finite wings and airfoils.
-- Aircraft performance, static stability, and dynamic modes.
-- Potential flow.
-- Jet engine cycle analysis.
+Nine tools share one window. Press Ctrl+K and type the tool's name, such as "Open hydrology and open channels", then pick a calculation from the list at the top. These tools are new in Beta, so check the answers against your own work while you learn them.
 
-## Chemistry and materials
+![The Civil and chemical engineering kit on its hydrology and open channels tab](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-dark.png)
 
-Ten tools sit in one window. Status: Built, untested by hand. Flag `kits.chemmat`.
+*Light theme: [kit-civil-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-light.png)*
 
-- Thermochemistry, equilibrium, acid-base, electrochemistry, and kinetics.
-- Solutions, with freezing and boiling points, osmotic pressure, and calorimetry.
-- Crystal structures and diffraction.
-- Diffusion, with doping and drive-in calculations.
-- Phase diagrams and atoms.
+### How every tool works
 
-## Thermodynamics and combustion
+- Type the inputs. A field with a unit has a unit list beside it, in SI and US units, and the answer follows the unit you pick.
+- Tables take one row per line, with numbers split by spaces or commas.
+- Under the answer are the results, the worked steps with their equations, any notes on assumptions, and a plot when the calculation has one.
+- Insert answer puts the answer on the page. More ways to insert adds the worked steps, the result table, the equation in LaTeX, the data table, or a picture of the plot.
+- When a method or data set comes from a public source, its name is shown under the result.
 
-Nine tools sit in one window, grouped by subject. Status: Built, untested by hand. Flag `kits.thermo`.
+### Structures and soils
 
-- Statistical thermodynamics.
-- Ideal gases and processes.
-- Steam and water, using the IAPWS-IF97 formulas.
-- Psychrometrics, for moist air.
-- R-134a refrigerant properties.
-- Combustion and thermal physics.
+- **Indeterminate structures and influence lines.** Solve a beam over many supports, with the table of each step. Find how a load moving along a beam or a truss changes one force. Get rough forces in a building frame under wind. Make a spectrum from an earthquake record.
+- **Soil properties, consolidation, and strength.** Work out how much water and air a soil holds. Sort it into its class. Find how fast water flows through it, how far it settles, and how strong it is.
+- **Earth pressure, foundations, and slopes.** Find the push of soil on a wall and check the wall. Find how much load a footing or a pile can carry. Check whether a slope will slide.
 
-## Mechanisms and dynamics
+### Water
 
-Eleven tools sit in one window. Status: Built, untested by hand. Flag `kits.mechdyn`.
+- **Hydrology and open channels.** Turn rain into runoff and a flood peak. Route a flood through a river or a pond. Find how often a flood comes. Size a channel, a weir, or a pipe loop.
+- **Groundwater and wells.** Find how water moves through the ground, how a well draws it down, and how far a spill spreads.
+- **Water quality and treatment.** Track the oxygen in a river below an outfall. Work out water hardness and how to soften it. Size the steps of a treatment plant.
 
-- Linkage analyzer, with position, velocity, and acceleration.
-- Cam designer.
-- Gears and gear trains.
-- Compliant mechanisms.
-- Particle and planar rigid-body dynamics.
-- 3D rigid bodies and rotations.
-- Vibrations and robotics tools.
+### Transportation
 
-## Dynamics and control
+- **Traffic, highways, surveying, and site planning.** Find how much traffic a road carries and how long queues grow. Time a signal. Lay out curves on a highway. Split trips among places and modes. Close a survey loop. Balance cut and fill. Check a lot against zoning limits.
 
-Tools sit in one window, "Dynamics and control". Status: Built, untested by hand. Flag `kits.control`.
+### Chemical processes
 
-- System models and responses, with transfer functions and physical models.
-- Root locus and Routh-Hurwitz.
-- Frequency response with Bode and Nyquist plots.
-- Compensator and PID design.
-- State-space design.
-- Probability, reliability, and stochastic processes.
-
-## Drafting and design
-
-The design window has these tabs. Status: Built, untested by hand. Flag `kits.design`.
-
-- Drafting sheet. It has lines, shapes, dimensions with tolerances, a scale, and a title block.
-- Orthographic views, with three views and an isometric view.
-- Tolerances and fits, with worst case, RSS, and Monte Carlo.
-- Machining calculations, such as turning and drilling.
-- Programming foundations for manufacturing.
-
-## More subject kits
-
-Fourteen more subject kits are in Beta 7. Each kit is one window with a tab per tool. Open a kit from Ctrl+K by its subject name. Status: every kit is **Built, untested by hand**.
-
-- Economics
-- Statistical inference
-- Statistical models
-- Psychology and behavior
-- Molecular biology
-- Life systems
-- Civil engineering
-- Physics
-- Modern physics
-- Signals
-- Earth science
-- Humanities
-- Reasoning
-- Music and studio
-
-## Related pages
-
-- [Math and study tools](Math-and-Study-Tools) for the study tools and the math solvers.
-- [Productivity and study tools](Productivity-and-Study-Tools) for timers and the calculator.
-- [Tables and charts](Tables-and-Charts) for the formula engine.
+- **Material balances and separations.** Balance the flows through mixers, splitters, and recycle loops. Add the heat of a reaction. Find boiling points of a mixture. Count the stages a column needs.
+- **Chemical and biological reactors.** Size a tank or tube reactor for a rate you type. Compare reactors in a row. Find the steady states of a hot reactor. Read a tracer test. Grow cells, and size an aeration tank.

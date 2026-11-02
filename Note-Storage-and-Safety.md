@@ -1,49 +1,76 @@
-# Where your notes are stored and how they stay safe
+# History, Trash, and storage
 
-Your notes are plain files that you can read, back up, and sync however you want. OpenNote is built to keep them safe, even when the unexpected happens. Everything except start-up is untested by hand in Beta 7, so check the [test checklist](Testing-the-beta) before you rely on backup and recovery features.
+OpenNote keeps every notebook as an ordinary folder in your notes folder. This guide covers page history, Trash, where your notes live, locked entries, and how to check a notebook.
 
-## Plain files you can access
+![The page history panel with earlier versions and the compare view of one of them](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-dark.png)
 
-Your notes live in a folder on your computer that you choose, usually `Documents\OpenNote\`. Inside, each notebook is a folder. Within each notebook, each section is a subfolder, and each page is a folder. Every page has a readable Markdown copy, so you can open it in any text editor or sync it to the cloud.
+*Light theme: [page-history-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-light.png)*
 
-Because your notes are plain files, you can back them up with any tool you trust, sync them with services like OneDrive or Dropbox, or copy them to a USB drive. You're never locked in.
+## Page history
 
-## Autosave and recovery
+OpenNote saves versions of a page while you work. Open a page's History panel to compare two versions or restore part of one.
 
-Every change is saved automatically, one second after you stop typing or drawing. If you close the app before that happens, your recent work is still kept in a journal and plays back the next time you open the page. If the app crashes or the power cuts off unexpectedly, the journal replays what was happening, and you lose at most a second of work.
+### How long history is kept
 
-## Your work is always safe
+Open Settings, then Editing, and choose how long history keeps versions: 30 days, 1 year, or forever. One year is the default. The choice applies at once. Versions older than the choice are removed page by page, each time a page is tidied after you close it. Named versions and the newest version of each page are always kept.
 
-The app saves in a way that can't leave your page half-written. It writes to a temporary file, checks that everything is there, then renames the file into place. If a crash happens during that process, your old page stays untouched until the next save finishes. Tests have crashed the core 1,000 times during saves, and every page came through unharmed.
+### Delete history
 
-## Trash and history
+To clear old versions, open the page's History panel and choose Delete history. The same command is in a section's or a notebook's menu and in the command palette, where it acts on the open page's section or notebook. Choose whether to keep the versions you named. The page itself is not changed.
 
-Deleted pages and notebooks go to Trash. They stay there for 30 days, then are removed. If you need an old version of a page, the app keeps a history you can restore from.
+## Trash
 
-## Backups
+Deleted pages, sections, and notebooks wait in Trash until you restore them.
 
-The app makes periodic backups of each notebook, separate from your main notes. They're kept locally and automatically cleaned up after a time. If something goes wrong, you can restore from a backup.
+- To bring one back, choose Restore.
+- To remove one for good, choose Delete forever on it, or Empty Trash to remove everything. Both ask first. Removing an item also removes its history, its search entries, and its recording transcripts. This cannot be undone.
+- A notebook in Trash keeps its folder on disk. Choose Delete folder on it to remove the folder. The folder goes to the Windows Recycle Bin, so you can still get it back from there until the Recycle Bin is emptied.
 
-## What stays on your computer
+## Where your notes live
 
-Your notes are your own. OpenNote doesn't sync them to a server or send them elsewhere unless you ask. The app works offline. When it checks for updates, it just reads a small file from GitHub—your notes aren't sent. See [Privacy and your data](Privacy-and-Your-Data) for the full story.
+Open Settings, then Storage, to see the notes folder. Choose Change notes folder to pick another one. You can move your notebooks there (OpenNote checks each copy before it removes the old one, and a cancel leaves everything where it was), or use the notebooks already in the folder you picked.
 
-## Editing from other apps
+When you rename a notebook, its folder is renamed to match. Turn off Rename folders with notebooks in Settings, then Storage, to keep folder names as they are.
 
-If you open a note file in another program, or sync it with another device, the app notices and brings those changes in safely without overwriting your own edits.
+## Edits from other apps, and files in the cloud
 
-## Sync between your computers (optional)
+If you edit a page's `page.md` in another program, OpenNote shows a notice on the page. Choose Bring in the text changes to see a preview and apply them as one change you can undo, or discard the copy. A page's menu has Open in another editor.
 
-Sync is off until you set it up in Settings > Sync. It is labeled Beta. Sync keeps your notebooks the same on two or more computers, and it works through a folder you choose or a WebDAV server.
+If your notes folder is in a cloud service that keeps some files online only, OpenNote tells you before opening a page whose files are not on this computer yet, and shows download progress or a warning.
 
-- Your notes are encrypted on your computer before they leave it. The storage sees only encrypted files.
-- Add a new computer with a one-time pairing code, which expires after 24 hours.
-- Save the recovery key somewhere safe. It is shown once.
-- Pause sync, or use Work offline, at any time. Sync does not run in safe mode.
-- Two edits to the same page keep both versions. The losing version goes to a conflicts folder.
+## Check a notebook
 
-## Where to read more
+Choose Check notebook in a notebook's menu, in the command palette, or in Settings, then Storage. It looks for damaged files, missing images and recordings, links that lead to a page or file that isn't there, and pages whose `page.md` doesn't match the page. Nothing changes until you pick a repair:
 
-- [Privacy and your data](Privacy-and-Your-Data) for how the app uses the network.
-- [Installing and updating](Installing-and-Updating) for backup and recovery options during app updates.
-- The [development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md) for the technical details.
+- Restore from page history puts back a damaged page from the newest version in its history that reads.
+- Restore from the newest backup puts back a damaged or missing file from your newest scheduled backup.
+- Write page.md again writes the page's readable copy afresh. If someone edited it in another app, that copy is kept aside first.
+- Open the page takes you to a page with a broken link, so you can fix the link.
+
+Each repair has Undo in the same window, until you close OpenNote. If OpenNote closed unexpectedly, the next start shows a short note with a Check notebook button.
+
+## Lock an entry
+
+For lab notebooks and records, Lock entry makes a page read-only and stamps it with the date, the time from this PC's clock, and this PC's name in OpenNote. Choose Lock entry in the command palette, or on the page itself when it uses the Lab notebook layout. OpenNote asks first.
+
+A locked page shows its stamp above the page. To change it again, choose Unlock entry, and say why. The reason is kept in page history as the name of the locked version, and that version is never removed when history is thinned.
+
+The lock only stops edits in OpenNote. It isn't tamper-proof: anyone with access to the files can change them, and the PC's clock can be wrong.
+
+## Protect a section with a password
+
+A protected section is encrypted in your notes folder. Its pages open only after you unlock it, with its password or with Windows Hello. To protect one, right-click the section and choose Protect with password. Pick a password of at least 8 characters. If you forget it, nobody can open the section, not even OpenNote.
+
+A locked section shows a closed lock and its title, but none of its pages. Choose it and select Unlock section. You can also turn on Unlock with Windows Hello for a section while it is unlocked. Pages of a protected section stay out of search, recent pages, readable copies (`page.md`), and page history. Their lines don't become flashcards or Upcoming items either.
+
+Protected sections lock again on their own:
+
+- When Windows locks or the PC sleeps, and when OpenNote closes.
+- After a time without use, which you set in Settings, then Storage, under Protected sections.
+- When you leave the section, unless you turn that off there.
+
+While a section is unlocked, OpenNote keeps its newest changes in memory and seals them when the page saves. If OpenNote or the PC crashes first, those changes are lost, and OpenNote can't warn you, so lock the section when you finish.
+
+Pages can't move into or out of a protected section, and they skip the Trash. Deleting one deletes it for good, after a warning. Recordings aren't available in protected sections yet. Remove protection writes the pages back as plain files.
+
+Backups made after you protect a section hold it encrypted. Backups made before still hold its pages in plain text. The drive may also keep old copies of the removed plain files for a while.

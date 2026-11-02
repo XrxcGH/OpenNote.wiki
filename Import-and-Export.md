@@ -1,60 +1,239 @@
 # Import and export
 
-Move your notes in and out of OpenNote. Beta 7 has import and export for Markdown, Office formats, Obsidian notebooks, and more. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Bring notes in from other apps and take them out again. Your notes stay in plain files either way.
 
-Your notes are never locked in. A page already keeps a readable `page.md` copy, and a whole notebook exports in one step.
+![The review after choosing a file: what comes over and what does not](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-dark.png)
 
-## Export
+*Light theme: [import-review-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-light.png)*
 
-Export a page, a section, or a whole notebook.
+## Contents
 
-| Format | Status |
-|---|---|
-| Markdown | Built. Also a readable copy on every save. |
-| HTML | Built. "Export as web page" writes one self-contained file, with ink as vector graphics. A notebook can export as linked pages. |
-| Word (`.docx`) | Built. Text, tables, images, ink, and more. |
-| PDF | Built. Matches the paginated view. See [Page views, printing, and PDF](Page-Views-Printing-and-PDF). |
-| Excel (`.xlsx`) and CSV | Built. From smart tables. |
-| PowerPoint (`.pptx`) | Built. One page per slide. |
-| PNG, SVG, and image | Built. Export a page or selection as an image. |
-| Anki and CSV | Built. For flashcard decks. |
-| LaTeX | Beta. Export a page or notebook from the Export dialog. Math, tables, footnotes, and ink become a `.tex` file or a PDF. The output is checked by a real TeX engine in CI. |
-| Audio file | Built. Export a recording as an audio file. |
-| Share as a file | Not yet. One file that opens in OpenNote, with structure, tags, properties, and optionally history.
-
-Each export gets a short report. Locked sections stay out unless you open them first.
+- [Import](#import)
+- [PDF files](#pdf-files)
+- [Clean up a scan](#clean-up-a-scan)
+- [Export](#export)
+- [Export as LaTeX](#export-as-latex)
+- [Open a Markdown or text file](#open-a-markdown-or-text-file)
+- [Share as a file](#share-as-a-file)
+- [Screenshots and copies](#screenshots-and-copies)
+- [Send to Google Drive or OneDrive](#send-to-google-drive-or-onedrive)
+- [Send to Dropbox, Box, or a WebDAV server](#send-to-dropbox-box-or-a-webdav-server)
+- [Google Docs, Sheets, and Slides](#google-docs-sheets-and-slides)
+- [OneNote through your Microsoft account](#onenote-through-your-microsoft-account)
+- [Share to OpenNote](#share-to-opennote)
+- [Not built yet](#not-built-yet)
 
 ## Import
 
-| Source | What comes over | Phase |
-|---|---|---|
-| Markdown folders | Obsidian and Joplin exports | 11 |
-| Evernote (`.enex`) | Notes and attachments | 11 |
-| OneNote, through the Microsoft Graph API | Page layout, ink, images, and attachments | 11 |
-| OneNote files on disk (`.onepkg`, `.one`) | No sign-in needed. Text, tables, images, files, tags, and ink where the format allows. | 11 |
-| Word, Excel, and PowerPoint files | `.docx`, `.odt`, `.xlsx`, `.csv`, and `.pptx`. Slides become pages you can write on. | 11 |
-| Notion, Google Keep, Bear, and Logseq | Notion Markdown and CSV, Keep exports from Takeout, Bear TextBundle files, and Logseq folders | 11 |
-| Windows Sticky Notes | Text, colors, and dates from this PC, with no account | 11 |
-| Calendar files (`.ics`) | Classes, exam dates, and due dates | 11 |
-| Goodnotes, Notability, and Samsung Notes | Notability keeps strokes, text, images, audio, and PDFs. Goodnotes and Samsung Notes bring over page order, text, and attachments, but not handwriting. Export a PDF from those apps to keep the ink. | 11 |
-| Anki decks and CSV | Flashcards with their images | 10 |
-| PDFs and scans | Highlight text on imported PDF pages, and clean up photos of pages | 11 |
+Press Ctrl+K and choose Import. First-time setup has the same step. Pick a source, then choose a file or folder.
 
-Each import lands in its own notebook, with a report for every page that says what came over, what was simplified, and what was skipped. Original created and modified dates are kept. "Undo this import" removes the whole import in one step.
+| Source | What you get |
+|---|---|
+| An Obsidian vault or a folder of Markdown | A notebook with its pages |
+| Word (`.docx`) and OpenDocument (`.odt`) | A page for each file |
+| Excel (`.xlsx`) | Table pages |
+| PowerPoint (`.pptx`) | One page for each slide, with the slide as a picture you can write on |
+| Older files: Word 97-2003 (`.doc`), Rich Text (`.rtf`), Excel 97-2003 (`.xls`), Excel binary (`.xlsb`), and OpenDocument spreadsheets (`.ods`) | A page for each document, and table pages for each workbook. Text, lists, tables, and links come over. Pictures in older Word files do not, so save those as `.docx` first. Files locked with a password must be unlocked in their own app first |
+| Email (`.eml`) | A page with its attachments |
+| Kindle clippings and a Readwise CSV file | Your highlights |
+| Windows Sticky Notes | Your notes and their pictures |
+| A Notion export | Its pages, with each database as a smart table |
+| OneNote files (`.one`, `.onepkg`, or a notebook folder) | Its sections and pages, with no sign-in |
 
-"Add note space" widens slides or PDF pages with a ruled or blank margin, or lays out 2 or 3 slides per page like a handout.
+Each slide is drawn from the file as a locked picture at the top of its page, so your ink stays where you wrote it. Charts, diagrams, videos, and some picture formats are not drawn, and the review lists them.
 
-## Open a single file
+A Notion database keeps its column types. Numbers, money, dates, checkboxes, and short lists of choices are read from the cells, and the review names each typed column. A column with one value that does not fit stays as text.
 
-"Open with OpenNote" on a Markdown or text file opens it as a page and saves back to the same file. The file isn't moved, copied, or renamed.
+OneNote files come over without a Microsoft account. Pick a section file (`.one`), a notebook package (`.onepkg`), or the notebook's folder. Each section becomes a section, and folders of sections become section groups. Subpages stay under their page.
 
-## Linked accounts
+Text, headings, lists, to-do tags, tables, pictures, and attached files come over. Other tags become page tags. Ink and other content that Microsoft does not describe in its published format are listed in the review. A password-protected section is skipped; unlock it in OneNote first. To make a package, in OneNote choose File, then Export, then OneNote Package.
 
-Planned for Phase 11, and optional. You can link a Google or Microsoft account. Sign-in uses the provider's own secure page, and tokens stay in Windows Credential Manager. The "Send to" menu converts a page to PDF, Word, or Google Docs and uploads it to a Drive or OneDrive folder you choose. Nothing uploads without an explicit action.
+Charts and clip art that Word and PowerPoint save as EMF or WMF pictures come over as sharp SVG pictures. If one is damaged, it becomes its description in brackets and the review counts it.
 
-Other planned connections include calendars, to-do apps, email, web clippers, and a local API. An app that connects through the local API gets its own permission, starts read-only on one notebook, and appears in an access log.
+Before anything is added, a review lists what comes over and what does not. Choose Save report to keep that list. Undo takes an import back.
 
-## Related pages
+## PDF files
 
-- [Privacy and your data](Privacy-and-Your-Data)
-- The full list is in the [feature specification](https://github.com/XrxcGH/OpenNote/blob/main/docs/FEATURES.md).
+Bring a PDF in to write on it. Each PDF page becomes a picture locked in place, so your ink and typed notes stay where you put them.
+
+- Choose Import PDF as pages on the Home tab, or press Ctrl+K and choose it, to add a page to the open section for each PDF page.
+- Choose Insert PDF on the Insert tab to put every PDF page into the open page, one below the other. Ctrl+Z takes them all back.
+- The words of each PDF page come with it, so search finds them.
+- Choose Add note space to put ruled or blank paper on the right of a PDF page or slide, below it, or both. It works on this page, a range of pages, or every page in the section.
+- Choose Make handouts to lay out PDF pages or slides 2 or 3 to a page, with lines beside each one. The handouts are new pages at the end of the section.
+
+Drag across the words of a PDF page to select them, and press Ctrl+C to copy them. To copy all the text of the PDF pages on a page, press Ctrl+K and choose Copy the text of PDF pages.
+
+To highlight, select words on a PDF page and press Ctrl+Shift+H (Ctrl+Alt+H with the OneNote shortcuts). Click a highlight to change its color, remove it, or choose Send to notes, which adds the words as a quote beside the page with a link back to the spot. Press Ctrl+K and choose PDF highlights to see every highlight of the PDF in this section by color and page, and to copy or save them as Markdown.
+
+In the dark theme, PDF pages and slides are dimmed so they are easier on the eyes, and the pictures in them keep their own colors. The Original switch at the top right of the page shows it as it is. Press Ctrl+K and choose Invert PDF pages in the dark theme to turn white pages dark instead. If you chose Always paper white for the page color in Settings, PDF pages stay as they are. Printing and export always use the PDF as it is.
+
+A PDF that is damaged or locked with a password is not opened, and nothing is added. OpenNote reads the PDF on this PC and sends it nowhere.
+
+## Clean up a scan
+
+Take a photo of a page, a whiteboard, or a slide, and OpenNote can tidy it.
+
+- Select the photo on a page, press Ctrl+K, and choose Clean up scan. OpenNote finds the edges of the page, straightens it, and evens out the lighting. Choose Color, Grayscale, or Black and white, and look at the preview before you choose Clean up.
+- If the edges are not quite right, choose Adjust the corners, and drag each corner onto a corner of the page. You can also select a corner and move it with the arrow keys, or with Shift and the arrow keys to move farther. The preview follows.
+- To scan several pages at once, choose Scan pages from photos on the Insert tab and pick the photos. Each one becomes a cleaned page, one below the other.
+- The original photo is kept. Ctrl+Z undoes the cleanup in one step, and Restore the original photo brings it back later.
+
+The cleanup runs on this PC. If the edges of the page are not clear, the whole photo is used.
+
+## Export
+
+Open Share, then Export, or press Ctrl+K and choose Export.
+
+![The Export dialog with a section and the Word document format chosen](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-dark.png)
+
+*Light theme: [export-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-light.png)*
+
+- Pages, sections, and whole notebooks export as Markdown, Word, or a single HTML file.
+- Tables export as `.xlsx` or `.csv`. Pages export as a PowerPoint file. [LaTeX](#export-as-latex) makes a `.tex` file.
+- Choose PDF files to export a section or a whole notebook as PDF. Each page is printed the same way as a page's own Export as PDF, into folders that follow your sections, with an `index.html` that links every file. A page that can't be printed is listed in the summary, and the rest still export. Cancel stops at once and keeps nothing.
+- A page's own Export and Print menu makes one PDF of that page. The first time you export a page's PDF, the Save window asks where. After that, the same dialog has an Update button that saves over that file without asking. The old file goes to the Recycle Bin first, and a Replaced notice with Undo puts it back. If the old file is on a network or removable drive, which has no Recycle Bin, OpenNote keeps a copy beside it as "Name (replaced).pdf" and tells you. Update remembers the file until you close OpenNote.
+- Include the page title is on by default for PDF and Print. It puts the page's title and date at the top of the first sheet, in the same fonts as the title on screen, so the text below it may move down to the next sheet. The preview in the Export as PDF and Print dialogs shows the page both ways the moment you turn it off or on, before anything is saved or printed. The same switch is in the PDF files export of a section or notebook, where each page starts with its title. OpenNote remembers your choice. Picture (PNG) export is unchanged.
+- Lasso an area to export just that part.
+
+## Export as LaTeX
+
+Open Share, then Export, and choose LaTeX. Or press Ctrl+K and choose Export as LaTeX. It is on in Beta builds.
+
+- A page, a section, or a notebook becomes a `.tex` file. When there are pictures, handwriting, or sources from the Citations window, you get a `.zip` instead. It holds the `.tex` file, an `images` folder, and `references.bib`. Upload the `.zip` to Overleaf as it is, or unzip it and compile it yourself.
+- Headings become `\section`, `\subsection`, and so on. A section or a notebook adds its own levels above the headings of each page.
+- Bold, italic, underline, strikethrough, highlight, color, size, subscripts, code, links, lists, checklists, quotes, callouts, tables, and rules all have a LaTeX form. Tables use the booktabs style, and a long table can run over a page break.
+- Footnotes work with `[^1]` in the text and `[^1]: The note.` on a line of its own. Each becomes a `\footnote`.
+- Equations keep their TeX. A display equation with `\label{key}` is numbered, and `$\eqref{key}$` becomes a reference to it, with the same numbers the page shows. Each page counts from 1.
+- A picture becomes a figure with its description as the caption, and its description is also kept in a comment in the file. Handwriting is one vector PDF in the `images` folder. PNG and JPEG pictures come over. Other picture types are listed in the summary as left out.
+- A citation block becomes `\cite{key}`, and a bibliography block becomes the bibliography. `references.bib` holds the sources the document cites or lists.
+- Options in the dialog set the paper size (Letter or A4), the margins, a title, author, and date block, and a table of contents. A preview shows the start of the `.tex` text, and it changes as you choose. The author you type stays on this device.
+
+Choose how characters are written. Any language keeps all text as it is and needs XeLaTeX or LuaLaTeX to compile. Latin letters only turns Greek letters and math signs into commands and replaces other characters with a question mark, so pdfLaTeX can compile it. The file starts with a comment that says how to compile it. When it cites sources, run BibTeX between the runs, or let `latexmk` do it.
+
+OpenNote only writes the files. It does not compile them, and nothing leaves your PC. Text from a page is always escaped, and an equation that would read a file or redefine a command is written as plain text instead and listed in the summary. Code is set line by line instead of in a `verbatim` block, so a page cannot end the block early.
+
+Not every part of a page has a LaTeX form. Merged table cells do not exist in OpenNote tables, so none are written. Pictures keep their whole area, because a crop is not written. Handwriting is one picture of the whole page, not placed beside the text.
+
+## Open a Markdown or text file
+
+Choose Open file on the Home tab, or press Ctrl+K and choose Open file. In Explorer, right-click a `.md` or `.txt` file and choose Open with, then OpenNote.
+
+- The file opens as a page in the Opened files notebook. It stays where it is, with its name.
+- What you type is saved back into the file a moment later. If another app changes the file, the page shows the new text.
+- If both change at once, your page is kept and saved over the file, and a note offers the file's version instead.
+- To open Markdown and text files in OpenNote by double-clicking, press Ctrl+K, and choose Make OpenNote the default app. Windows shows its Default apps page, where you choose OpenNote.
+
+## Share as a file
+
+Right-click a page, a section, or a notebook and choose Share as a file. You can also find it in the page's Export and Print menu, on the Home tab, or with Ctrl+K.
+
+- OpenNote saves one `.opennote` file. Anyone with OpenNote opens it with Import notes, or by opening the file, and gets a new notebook with its sections, tags, and pictures. Opening it never changes your own notes.
+- Type a password to lock the file. You type it twice, and anyone who opens the file needs it. OpenNote cannot recover a forgotten password.
+- Turn on Include page history to bring each page's earlier versions along. They open as pages of a "Page history" section, each titled with its page and the time it was saved.
+- Handwriting comes along as a picture of each page's ink.
+
+## Screenshots and copies
+
+Take a screenshot with Win+Shift+S and OpenNote offers to add it to the open page. You can send copies of pages to favorite folders, then choose Update the copy after you edit.
+
+## Send to Google Drive or OneDrive
+
+Connect Google or Microsoft in Settings, then Connectors. Press Ctrl+K and choose Send to Google Drive or Send to OneDrive. Choose what to send: what you selected with the lasso, this page, this section, or this notebook. Choose a file type (a PDF, a Word file, or on Google Drive a Google Doc), then walk to a folder and choose Send. Nothing is sent before that last button.
+
+OpenNote remembers which file a page, section, or notebook was sent as. After you change the page, choose Update the Drive or OneDrive copy in Ctrl+K, and OpenNote replaces the file. When you open a page that has changed since you sent it, OpenNote offers once to update the copy. It never updates by itself. A selection can be sent but not updated, because the selection is gone later.
+
+## Send to Dropbox, Box, or a WebDAV server
+
+Connect Dropbox or Box in Settings, then Connectors. For a WebDAV server (Nextcloud, ownCloud, a NAS), choose Connect on the WebDAV card and type the server's address, your user name, and a password (an app password is best). Then press Ctrl+K and choose Send to Dropbox, Send to Box, or Send to a WebDAV server. The steps are the same as for Google Drive: choose what to send, the file type, and the folder.
+
+A name that is already taken is never overwritten. The new file gets a number after its name. Update the copy replaces a file OpenNote sent earlier, and only that one.
+
+To keep every copy current, press Ctrl+K and choose Sync Dropbox, Box, and WebDAV copies. OpenNote sends again each page you changed since it was sent, and each section or notebook copy, over the file that is already there. It runs when you choose it. To have it done for you, choose Keep Dropbox, Box, and WebDAV copies up to date automatically. While OpenNote is open, a few minutes after start and then every 15 minutes, any copy whose page changed is sent again, quietly. Choose Stop keeping Dropbox, Box, and WebDAV copies up to date automatically to turn it off.
+
+iCloud has no sign-in that an app can use. Send a copy to the `iCloud Drive` folder on this PC instead, and iCloud for Windows uploads it.
+
+## Google Docs, Sheets, and Slides
+
+Connect Google in Settings, then Connectors. To bring a file in, press Ctrl+K and choose Import from Google Docs, Sheets, or Slides. Pick the kind of file and then the file. Google turns it into a Word, Excel, or PowerPoint file, and Import notes opens on it so you can see what comes over before anything is added. A Google Sheet becomes pages with tables, and Google Slides becomes a page for each slide that you can write on.
+
+To send a page the other way, choose Export to Google Docs, Export tables to Google Sheets, or Export to Google Slides. These are Send to Google Drive with the type already chosen. Google converts the file as it arrives, so it opens as a Google Doc, Sheet, or Slides file.
+
+## OneNote through your Microsoft account
+
+Connect Microsoft in Settings, then Connectors. Press Ctrl+K and choose Import OneNote notebooks from Microsoft. Choose one notebook or all of them. Each notebook becomes a notebook here, each section a section (sections inside section groups come over with the group's name in front), and each page a page, with subpages kept. Text, headings, lists, to-do boxes, tables, links, and pictures come over.
+
+Some things do not. Ink and handwriting are not given out by Microsoft. Attached files stay in OneNote, and their names are marked in the text. Tables come over as text tables. A page named Import report in the new notebook lists all of it, page by page.
+
+Run the import again at any time. It adds pages that are new and leaves the pages already here alone, because they may hold your own writing. Pages that changed in OneNote since are listed in the report. If you switch to another Microsoft account, its notebooks are kept apart from the first account's.
+
+## Share to OpenNote
+
+In another app, choose Share, then OpenNote. Text, a web link, a picture, or up to 10 files can come over, each file up to 15 MB.
+
+- When a page is open, what you shared goes onto that page, the same way a paste would.
+- When no page is open, or the open page is locked or read-only, OpenNote makes a new page in Quick notes in your first notebook.
+- Anything OpenNote can't take is left out, and the rest still comes over.
+
+Share to OpenNote is on in Beta builds. Windows only lists OpenNote in the Share window once the app has its package identity. A signed release gets it from its installer. A developer can try it with `packaging/msix/register-dev.ps1`. To save web pages, use the [web clipper](Integrations-and-Connectors).
+
+## Share as a file
+
+Share as a file is in the command palette. It opens the Export dialog in its share mode, which makes one `.opennote` file with an optional password and page history. Opening that file later brings it in as a new notebook.
+
+## Not built yet
+
+Ink in OneNote files does not come over yet.
+
+Import and export are built. Agents opened each dialog once. Nobody has tried a real import by hand. OneNote files were tested with files made to match Microsoft's published description, not yet with files OneNote saved.
+
+## Goodnotes, Notability, and Samsung Notes
+
+Bring notes over from the handwriting apps on a tablet or phone. There are two ways in: the app's own file, or a PDF that the app exports. The PDF always works and keeps every page as it looks. The app's own file keeps more of what you can still edit, where OpenNote can read it.
+
+![The Import notes dialog before a file is chosen, with the supported sources](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-dark.png)
+
+*Light theme: [import-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-light.png)*
+
+### Contents
+
+- [The dependable way: a PDF](#the-dependable-way-a-pdf)
+- [The app's own file](#the-apps-own-file)
+- [What comes over](#what-comes-over)
+- [If something is missing](#if-something-is-missing)
+
+### The dependable way: a PDF
+
+1. Export a PDF from the app:
+   - **Goodnotes**: open the notebook, choose Share, then Export, then PDF.
+   - **Notability**: open the note, choose Share, then PDF.
+   - **Samsung Notes**: open the note, choose Share, then PDF file.
+2. Copy the PDF to this computer.
+3. In OpenNote, open the section the pages should go in. Press Ctrl+K and choose Import PDF as pages, or choose Import notes and press **Import a PDF…**.
+
+Each PDF page becomes a page you can write and type on. The writing from the app is part of the picture, so it looks exactly as it did, but it is not strokes you can change.
+
+### The app's own file
+
+1. Send the file to this computer: a Goodnotes document (`.goodnotes`, or a backup of several in a folder or ZIP file), a Notability note (`.note`), or a Samsung Notes note (`.sdocx`).
+2. Press Ctrl+K and choose Import notes, then **Choose a file…** or **Choose a folder…**.
+3. Read the check. It lists what comes over and what does not, before anything is added.
+4. Press **Import**. Each file becomes a section in a new notebook. A folder of files keeps its folders in the section names. **Undo import** removes it all.
+
+This reader is new and starts in the Beta build. You can turn it off in Settings, under Experimental features (`interop.notesApps`).
+
+### What comes over
+
+| App           | Comes over                                                                                                                                                                                                                                           | Stays behind, and the report says so                                                                  |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Notability    | Handwriting as strokes you can change, with pen colors, widths, and pressure. Highlighter strokes stay highlighters. Typed text, pictures, recordings (as files you can play), and imported PDF files (as attachments). Erased writing is expected to stay erased; no real note has confirmed it yet. | Shapes, and where text boxes and pictures sat on the page: they come after the writing instead.       |
+| Goodnotes     | The pages in their order, with the pictures and PDF files each page uses.                                                                                                                                                                            | The handwriting and typed text, which Goodnotes keeps in a private format. Bookmarks and the outline. |
+| Samsung Notes | The pages in their order, with their pictures, recordings, and PDF files, and text the file keeps in a readable form.                                                                                                                                | The handwriting and shapes, which Samsung Notes keeps in a private format.                            |
+
+Everything stays on this computer. Nothing is sent anywhere.
+
+### If something is missing
+
+- **"Not imported: handwriting"**: export a PDF from the app and import that, as above. You can keep both: the PDF pages for how the notes looked, and the imported pages for the pictures and text.
+- **"It is not a ZIP package"**: the file was saved by an older or different version of the app. Export a PDF instead.
+- **A part was left out "to keep this computer safe"**: the file holds a part that expands far more than real notes do, or a name that points outside the file. The rest still imports.

@@ -1,30 +1,30 @@
-# Testing Beta 7
+# Testing Beta 8
 
-Agents started the Beta 7 exe and checked the changes in [Beta 7 checks](#beta-7-checks), at the end of this page. Everything below is untested by hand. Tick each step; when one fails, stop that section, report it (see "Reporting a failure"), and go on to the next section.
+Agents started the Beta 7 exe and checked the changes in [Beta 7 checks](#beta-7-checks) at the end of this page. [Beta 8 checks](#beta-8-checks) come after them and cover what Beta 8 changed. Everything below is untested by hand. Tick each step; when one fails, stop that section, report it (see "Reporting a failure"), and go on to the next section.
 
 ## Before you start: run with a throwaway profile and notes folder
 
-Your real notes stay safe if you do this every time you test beta 7:
+Your real notes stay safe if you do this every time you test beta 8:
 
 1. Make a test folder and copy the exe into it (setup's Start menu option moves the file it was started from):
 
    ```powershell
-   $t = "$env:TEMP\OpenNote-beta7-test"; New-Item -ItemType Directory -Force $t | Out-Null
+   $t = "$env:TEMP\OpenNote-beta8-test"; New-Item -ItemType Directory -Force $t | Out-Null
    Copy-Item "$HOME\Downloads\OpenNote_Windows64.exe" $t
    $env:OPENNOTE_PROFILE_DIR = $t; & "$t\OpenNote_Windows64.exe"
    ```
 
 2. Windows SmartScreen warns (the exe is unsigned): choose **More info**, then **Run anyway**.
 3. In setup, keep the proposed notes folder. With `OPENNOTE_PROFILE_DIR` set it is inside the test folder
-   (`...\OpenNote-beta7-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
-   `...\OpenNote-beta7-test\local` and `...\roaming`.
-4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta7-test`.
+   (`...\OpenNote-beta8-test\Documents\OpenNote`), never your real Documents. Settings, caches, and the log are in
+   `...\OpenNote-beta8-test\local` and `...\roaming`.
+4. To start again from nothing: quit OpenNote and delete `%TEMP%\OpenNote-beta8-test`.
 5. Always start the test copy from a PowerShell window where `$env:OPENNOTE_PROFILE_DIR` is set (step 1's last line).
 
 ## Reporting a failure
 
 - The log: `%LOCALAPPDATA%\OpenNote\logs\opennote.log` for a normal run; for the test profile it is
-  `%TEMP%\OpenNote-beta7-test\local\logs\opennote.log`. Attach it.
+  `%TEMP%\OpenNote-beta8-test\local\logs\opennote.log`. Attach it.
 - In the app: **Help > Send feedback** (or Ctrl+K, type "feedback"). It builds a file with the log and a self-check,
   with note titles removed; save it and attach it.
 - Say which step number failed, what you did, what you expected, and what happened. A screenshot helps.
@@ -315,7 +315,7 @@ Quality-of-life features (intel lane):
 
 The build ships with no client IDs, so Microsoft, Google, Slack, Dropbox, Box, and Vimeo say "Needs setup" until you
 add your own app registrations (`docs/CONNECTORS.md` says where to register and how: a `connectors.json` file in the
-data folder, which for the test profile is `%TEMP%\OpenNote-beta7-test\local`). Readwise, Canvas, and Moodle take a
+data folder, which for the test profile is `%TEMP%\OpenNote-beta8-test\local`). Readwise, Canvas, and Moodle take a
 personal token and work without setup.
 
 1. Settings (Ctrl+,) > **Connectors**: the page opens with a card per service; the six above say "Needs setup".
@@ -345,3 +345,18 @@ Agents ran these on the Beta 7 exe with simulated input and screenshots. Check e
 7. Study tools: Check my work, Practice exams, Import notes, Export as LaTeX, Tutor, and Sync settings each open from Ctrl+K. Leave Tutor off unless you are testing it.
 
 Known from the Beta 7 checks, so you can skip these: the Civil tool menu and the Thermodynamics "Known properties" menu clip their text, a hint line in the Civil kit touches its text box border, and the Thermodynamics tab strip shows "Combustion" twice. Carried over from Beta 6 and not rechecked: the Symbols panel runs past the left edge in the three-panel layout, and in tablet mode a new text box can appear over the page title.
+
+## Beta 8 checks
+
+Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and the neutral dark-gray theme. These checks cover what changed. Check each one by hand.
+
+1. Saved status: type in a page. The title bar says Saving, then Saved. It does not say Saved until the edit is written. Then end OpenNote in Task Manager, start it again, and check that what you typed is there.
+2. Dark theme: switch to Dark with Ctrl+Shift+D. Surfaces, borders, and text are a neutral charcoal gray. Nothing looks brown. The accents (moss, clay, candlelight) are still warm.
+3. Setup: start with a new profile. Setup has seven steps, and step 3 is Language and spelling with English (United States) chosen.
+4. Language: open Settings, then Language. American English is the default, even when Windows uses another language. Check that spell check, the dictionary, and read aloud follow your choice.
+5. Quick capture: it is off until you turn it on in Settings, then Windows and power. Turn it on, press the shortcut, type a note, and press Ctrl+Enter. The note lands in Quick notes.
+6. Title bar: back and forward, the page path, undo and redo, search, and the save status are there. Start a timer and check that a timer chip appears.
+7. Pictures: open [Screens](Screens) and compare a few pictures with your own window in the same theme.
+8. Mac and Linux: if you have one, follow [macOS and Linux](macOS-and-Linux) and report anything that differs.
+
+Report each failure as described in "Reporting a failure" above.

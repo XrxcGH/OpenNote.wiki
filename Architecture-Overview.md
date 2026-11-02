@@ -49,7 +49,7 @@ React interface (TypeScript)  <--- commands and events --->  Rust shell  --->  R
 - Saves are atomic: write a temporary file, flush it, then rename it.
 - The search index lives in the local app data folder. It is a cache that can be rebuilt at any time.
 
-The format is designed in Phase 3 and will be published in `docs/format/`.
+The format is specified in [docs/format](https://github.com/XrxcGH/OpenNote/tree/beta/docs/format).
 
 ## Why this stack
 

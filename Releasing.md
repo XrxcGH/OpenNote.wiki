@@ -2,7 +2,7 @@
 
 This page is for maintainers. It summarizes how a release works. The full guide, with every command, is [docs/RELEASING.md](https://github.com/XrxcGH/OpenNote/blob/main/docs/RELEASING.md). The reasons behind the process are in [section 9 of the development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md#9-distribution-and-updates).
 
-No release exists yet. Until the beta channel opens in Phase 13, releases are test builds, and some checklist items, such as code signing, can't pass yet.
+Beta builds are unsigned test builds. Code signing and the update key are the owner's, so the first signed release waits on them and on the beta period in Phase 13.
 
 ## The short version
 

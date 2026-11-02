@@ -1,44 +1,45 @@
-# Page views, printing, and PDF
+# Paper and page views
 
-Choose how your page looks and print or export it. Beta 7 has infinite and paginated page views, paper backgrounds, printing, PDF export, and slide presentations. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Choose how a page looks and how it prints. Everything here is in the View tab.
+
+![The View tab with panes, page layout, paper, background, and focus mode](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-dark.png)
+
+*Light theme: [tab-view-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-light.png)*
 
 ## Page views
 
-| Feature | Status |
+| View | What it is |
 |---|---|
-| Infinite canvas or paginated | Built. Switch each page between an endless canvas and sheets in Letter, A4, or custom sizes. |
-| Margins and page breaks | Built. Shows visible margins and where pages break. |
-| Manual page breaks | Built. Start a new sheet where you choose. |
-| Keep together | Built. Keeps an image or table on one sheet. |
-| Default paper size | Built. Set a size for each notebook. |
-| Sheet navigator | Built. A strip of sheet thumbnails and a "Go to sheet" command. Writing past the last sheet adds a new one. |
-| Paper and backgrounds | Built. Choose paper (blank, lined, grid, or dot) with backgrounds (white, warm, cream, sepia, or dark). |
-| Reading aids | Built. A line focus band, soft page tints, extra spacing, and a maximum line width. These change only the display. |
-| Page gallery | Built. A thumbnail of every page in a section. |
-| Slide presentation | Built. Split a page at its headings and show each part full screen. |
-| Laser pointer and fading ink | Built. Point to elements and watch ink fade for a presentation. |
-| Syllable counting | Built. Show syllables in text for reading instruction. |
+| Flow | A document that grows downward. |
+| Paginated | Sheets with page breaks, in Letter or A4. A strip of sheets at the side lets you jump. |
+| Canvas | An infinite page where text boxes and ink sit anywhere. |
 
-## Paper backgrounds
+Open View, then Page view, to switch. Each page remembers its own scroll, zoom, and view.
 
-Plain, ruled, grid, dot grid, isometric, and Cornell notes. More presets include lab notebook, music staff, planner, and storyboard. Ruled spacing comes in narrow (6 mm), college (7 mm), and wide (8.7 mm), and there are custom sizes. You can save and share your own templates.
+## Paper
 
-## Printing and PDF
+Open View, then Background, and pick Lined, Grid, or Dotted. Rule spacing has presets such as narrow, college, and wide, and you can set your own.
 
-- Print and PDF export match the paginated view exactly. Print preview shows what will print, with page breaks.
-- Ink stays as sharp vector graphics, so handwriting stays crisp at any zoom.
-- Exported PDFs carry structure tags for headings, lists, tables, reading order, alt text, and language, so screen readers can follow them.
-- Export runs in the background, so typing and drawing never stall.
+Text rests on the rules like handwriting. The bottoms of the letters touch the rule, and descenders hang below it. Body text takes one rule per line, and headings take whole rules.
 
-## Export a selection
+![Typed notes on lined paper, with the text sitting on the rules](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-dark.png)
 
-Lasso any area, then choose "Export selection" to save it as PDF, PNG, SVG, or `.docx`, or copy it as an image. Smart select grows the lasso to include whole strokes, text boxes, and images that it only partly touches. This also works on annotated images.
+*Light theme: [lined-paper-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-light.png)*
 
-## How close is the match?
+On lined, grid, and dot paper, a text box snaps to the rules when you make it, drag it, or resize it. The arrow keys nudge it one rule at a time.
 
-In Phase 1, exported pages matched the screen to within 1 pixel, once two layout rules were followed. Still to do: printing on paper and measuring it, and opening the PDFs in other viewers. See [Phase 1 spike results](Phase-1-Spike-Results) and the [PDF export decision record](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0006-pdf-export.md).
+## Layout presets
 
-## Related pages
+Presets include a lab notebook, a planner, and a storyboard. You can set a preset for one page or as the default for a notebook, and save your own layout to use again.
 
-- [Import and export](Import-and-Export) for other file types.
-- [Accessibility](Accessibility) for reading aids and accessible PDFs.
+## Show, present, and print
+
+- Press Ctrl+K and choose Present to show pages as slides. Arrow keys move. Escape ends.
+- While presenting as slides, press L for a laser pointer, P for ink that fades, M to put the tools away, and C to clear. Marks never change your page.
+- The gallery shows every page of a section as a card.
+- Reading aids include line focus, colors, syllable marks, and the immersive reader.
+- Press Ctrl+P, or choose Print from the page's Export menu or the command palette. The preview shows what prints, with page breaks. Pick the printer, the copies, one side or both, black and white, and whether to shrink the sheets to fit the paper. The Pages box prints only the sheets you list, such as 1-3, 5, and leaving it empty prints every sheet. The paper is the size set in the page layout, so change it there to print on another size. Once the printer has the job, it can't be called back from OpenNote. If the computer has no printer, Print saves a PDF, and then opens it.
+- Export a page as PDF from its Export menu. The PDF keeps the text selectable and adds bookmarks from your headings.
+- Lasso an area to export it as PDF, PNG, SVG, or Word, or copy it as an image.
+
+Page views and paper are built. Print and PDF on lined paper have been checked by tests and by reading the code, and nobody has sent one to a real printer by hand yet. The printer step is checked with a stand-in printer.

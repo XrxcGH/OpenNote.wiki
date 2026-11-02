@@ -1,36 +1,38 @@
 # Installing and updating
 
-The current test build is Beta 7 (version 0.1.0-beta.7). It is merged into main through [PR #101](https://github.com/XrxcGH/OpenNote/pull/101), and its checks passed before the merge. Its build is not on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) yet. The beta exe is unsigned and has no self-update. A public beta will start in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
+The current test build is Beta 8. It is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and the neutral dark-gray theme. The version files in the repository still read 0.1.0-beta.7 at the time of writing. Builds are published on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). The beta exe is unsigned and has no update key, so it does not update itself yet. A public beta opens in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
 
-## Running the beta
+OpenNote is one file, and it never needs administrator rights.
 
-The beta exe (`OpenNote_Windows64.exe`) is unsigned because code signing costs money and is reserved for the official releases. Windows will show a SmartScreen warning about an unknown publisher. To run it, click More info, then Run anyway.
+## Running the beta on Windows
 
-The beta also has macOS and Linux builds (`OpenNote_macOS.dmg` and `OpenNote_Linux.AppImage`). They are unsigned, and nobody has run them by hand yet. On macOS, update by installing the new dmg. On Linux, the AppImage can update itself.
+The beta exe is unsigned because code signing costs money and is reserved for the official releases. Windows shows a SmartScreen warning about an unknown publisher. To run it, click More info, then Run anyway.
 
-There is no installer and no self-update in the Windows beta. To keep your beta build up to date, download the latest release from [Releases](https://github.com/XrxcGH/OpenNote/releases) and replace your current exe. To run it at the same location (for example, `%LOCALAPPDATA%\Programs\OpenNote\`), you can quit the app and move the new exe there.
+Each release ships three Windows files: `OpenNote_Windows64.exe` for 64-bit PCs, `OpenNote_Windows32.exe` for 32-bit PCs, and `OpenNote_WindowsARM64.exe` for Arm PCs. Each release lists what OpenNote is made of and publishes a checksum for every file. Windows package manager (winget) files are made for every stable release.
 
-Your notes and settings are kept elsewhere and never affected by replacing the exe. See [Privacy and your data](Privacy-and-Your-Data) for the folders.
+The first time it starts, setup offers to move OpenNote into your own Programs folder (`%LOCALAPPDATA%\Programs\OpenNote`) and add it to the Start menu. After the move, OpenNote also shows in Windows Settings, then Apps, then Installed apps, with its version.
 
-## When updates arrive (Phase 14)
+To update the unsigned beta by hand, download the latest build from [Releases](https://github.com/XrxcGH/OpenNote/releases), quit the app, and replace your current exe.
 
-In the final release, OpenNote will check for a newer version at start-up and every six hours. If there is a newer version, the app downloads it quietly in the background. A "Update ready" notice appears. Choose "Restart to update", or just close the app.
+## Remove OpenNote
 
-In Settings, you will choose how updates behave:
+In Installed apps, choose the three dots next to OpenNote, then Uninstall. OpenNote asks first. It removes the app, its Start menu shortcut, the `opennote` command if you added it, and its Installed apps entry. Your notes folder is never touched, and your settings stay, so installing OpenNote again picks up where you left off. If OpenNote is open, close it first.
 
-- Install updates automatically (the default).
-- Ask first.
-- Check by hand.
+## macOS and Linux
 
-You can also skip a version, or join the beta channel.
+The beta has a Mac build (`OpenNote_macOS.dmg`) and a Linux build (`OpenNote_Linux.AppImage`). Both are unsigned. See [macOS and Linux](macOS-and-Linux) for the steps, the update behavior, and what works differently there.
 
-## Going back a version
+## When updates arrive
 
-In the final release, Settings will offer "Go back to the previous version" in one click. An older version opens newer files read-only instead of changing them, so going back is always safe.
+Once a signed release exists, OpenNote checks for updates in the background and installs them the way you chose in Settings, then Updates. A download that stops partway, because the PC slept or the network dropped, carries on from where it stopped the next time. On a metered network, such as a phone hotspot, automatic updates wait until you are on a network without a data limit. The update notice shows the release notes for the new version.
+
+Every update is checked against its signature before it is installed, whether it was downloaded in one go or in parts.
+
+Settings, then Updates, also holds the update channel and "going back to the last version". See [Settings](Settings-Connectors).
 
 ## Why updates never touch your notes
 
-The exe holds no personal data, so replacing it can't delete anyone's work. Your notes, settings, and search index all live in standard Windows folders outside the exe. Updates never apply while you have unsaved changes or an active recording.
+The exe holds no personal data, so replacing it can't delete anyone's work. Your notes, settings, and search index all live in folders outside the exe. See [Privacy and your data](Privacy-and-Your-Data) for the folders.
 
 ## Who can publish an update
 

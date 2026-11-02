@@ -1,51 +1,89 @@
-# Audio recording
+# Recording
 
-Record lectures and meetings with timestamps on your notes. Beta 7 has the core recording tools with microphone and system audio, timestamps on text and ink, playback with speed control, and trim and split. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Record a lecture or a meeting while you type or write. Your notes are stamped with the time, so you can tap one later and hear that moment.
 
-## How it works
+![The recording options under the Record button, with the microphone and the PC sound choice](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-dark.png)
 
-Press Record, and OpenNote captures your microphone. Optionally, it also captures what your PC plays, which helps with meetings and online lectures. A clear on-screen indicator shows whenever recording is on. Recording never starts by itself.
+*Light theme: [recording-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-light.png)*
 
-While you record, every stroke and text change gets a timestamp. Later, tap a word or a stroke to hear that moment. A highlight moves along the page during playback. A page can hold several recordings, and you can pause and resume.
+## Start and stop
 
-## What you can do
+1. Choose Record, or press Ctrl+K and choose Start recording. Allow the microphone if Windows asks.
+2. Open Options to pick a microphone. Turn on Also record sound from this PC to capture the other people in a meeting.
+3. Type or write your notes. Add a flag to mark a moment you want to find again.
+4. Pause, resume, or stop. A recording block appears on the page.
 
-| Feature | Status |
-|---|---|
-| Microphone and system audio | Built. Records both at the same time, as separate tracks. |
-| Timestamps | Built. Every stroke and text change made while recording is time-stamped. |
-| Tap to hear | Built. Tap any word or stroke to play from that moment. |
-| Pause and resume | Built. Several recordings per page. |
-| Playback speed | Built. 0.5x to 3x without changing pitch, skip silence, and 10-second skips. |
-| Recording level meter | Built. Shows the microphone input level. |
-| Trim, split, and remove parts | Built. Cut an "off the record" part from the audio. |
-| Screen snap | Built. A shortcut captures a slide or whiteboard onto the page, time-stamped. |
-| Audio and video files | Built. Drop an MP3, M4A, WAV, or MP4 file onto a page for the same player and notes. |
-| Voice enhancement | Built. Makes a quiet voice clearer. |
-| Recording storage list | Built. Compress a recording to save space, or remove its audio and keep the transcript. |
-| Transcript block | Built. Lists each line with its time; click to jump to that moment. |
-| Speakers and labels | Built. Rename a speaker once, and every line updates. |
-| Action items and chapters | Built. Pull out action items and chapters from a transcript. |
-| Meeting recap | Built. Copy a recap of the meeting with action items and key points. |
-| Transcripts and captions | Not yet built. The transcript block is ready, but the speech engine is not. See [On-device intelligence](On-Device-Intelligence). |
+OpenNote reminds you to tell everyone before you record a meeting. If the app stops while it records, it offers to recover the recording the next time you start.
 
-## Targets
+## Play it back
 
-- Timestamps stay within 100 ms of the audio after a 3-hour recording.
-- A crash never loses more than 1 second of audio.
-- Recording uses Opus files. Three hours of one track takes about 44 MB.
+Tap a stamped word or stroke and the recording plays from that moment. You can change the speed and skip back or forward.
 
-## Good to know
+## Tidy a recording
 
-- System audio records everything your PC plays, including notification sounds.
-- Windows sends no system audio while nothing plays, so OpenNote fills those gaps with silence to keep the tracks in step.
-- Recording uses the default microphone and speakers. Changing devices mid-recording, and Bluetooth headsets, still need testing.
-- Ask people before you record them, and check the rules where you live.
+| To do this                              | Do this                                                                                                       |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Cut dead air at the start or end        | Choose Trim.                                                                                                  |
+| Split a recording in two                | Choose Split in the More menu.                                                                                |
+| Remove a part you marked off the record | Remove it. The audio, the transcript, and the search index all lose it.                                       |
+| Make a quiet voice clearer              | Turn on Voice enhancement.                                                                                    |
+| Share the audio                         | Export the recording as an audio file.                                                                        |
+| Share the lesson as a video             | Choose Export as video in the More menu, or press Ctrl+K and choose Export the recording as a narrated video. |
+| Free up disk space                      | Open the recording storage list. Compress a recording, or remove its audio and keep the transcript.           |
 
-The decision and its measurements are in the [audio capture decision record](https://github.com/XrxcGH/OpenNote/blob/main/docs/adr/0007-audio-capture.md).
+Settings has a Recording section for the defaults.
 
-## Related pages
+### Export as video
 
-- [Privacy and your data](Privacy-and-Your-Data)
-- [Ink and drawing](Ink-and-Drawing)
-- [Keyboard shortcuts](Keyboard-Shortcuts)
+A narrated video shows the page and draws your ink again at the moments you drew it, with the recording's sound underneath. Pauses are left out. Choose where to save it, and OpenNote makes an MP4 file with the video and sound encoders that come with Windows. Making it takes about as long as the recording. If Windows has no encoder (some "N" editions), OpenNote says so and nothing is saved.
+
+### Upload to YouTube
+
+Connect Google in Settings, then Connectors. In the recording's More menu, or from Ctrl+K, choose Upload to YouTube. Pick Private or Unlisted, name the video, and choose Upload. OpenNote makes the video, sends it in pieces, and puts the link on your clipboard. It never makes a video public. You can do that in YouTube Studio. A video you upload with an app that Google has not yet reviewed may stay private whatever you choose.
+
+## Transcripts and recaps
+
+A transcript block lists each line with its time, and a click jumps to that moment. You can rename a speaker once, and every line updates. You can turn lines into notes, pull out action items and chapters, and copy a meeting recap.
+
+### Make a transcript on this device
+
+OpenNote turns speech into text with a Whisper speech model that runs on your computer. Nothing is sent anywhere.
+
+1. Open Settings, then On-device intelligence, and turn on Transcription.
+2. Under Models, download a speech model. Each one shows its size before it downloads. The base English model is the one most people want.
+3. On a recording, open More and choose Make a transcript.
+
+The transcript is made in the background, one recording at a time, and a note shows how far along it is. Choose Stop on that note to stop it. A long recording takes a few minutes.
+
+- The notebook's custom vocabulary is given to the model first, and its spellings are fixed in the result. See [on-device intelligence](On-Device-Intelligence).
+- If you used Enhance voice, you can choose to make the transcript from the original or the enhanced voice, in the recording's More menu.
+- The 64-bit download reads speech with whisper.cpp, which is several times faster than the built-in reader the other downloads use. Both read the same model files and run on the processor. A build made with Vulkan support can use the graphics card for whole recordings, and falls back to the processor if it cannot. NPU chips are not used.
+- The audio is read from the page's own files. No copy is made.
+
+### A transcript of every recording
+
+To get a transcript and summary without asking each time, open Settings, then Recording, and turn on Make a transcript and summary of every recording. It is off until you turn it on.
+
+When a recording stops, or you drop an audio file on a page, its transcript is made in the background and placed after the recording, with a short summary at the top. It shows in the activity panel, where you can pause or stop it. A recording that already has a transcript keeps it.
+
+## Videos, podcasts, and live embeds
+
+Paste a YouTube or Vimeo link, a podcast episode, or a Desmos, GeoGebra, Figma, Miro, or Lucidchart link into an empty text box, or press Ctrl+K and choose Insert video, podcast, or embed from link. The page keeps a card with the title and a saved picture. Nothing loads from the site until you press Play or Show the live view, so a page opens fast and works offline.
+
+With a YouTube or Vimeo video playing, the notes you type are time-stamped to the playhead, the same way they are during a recording. Hold Alt and click a note to jump back to its moment. Only these sites can be shown on a page. Any other link stays a normal link.
+
+### Video files
+
+Drag an MP4 or webm file onto a page, paste one, or press Ctrl+K and choose Insert video file. The video becomes a block that plays right on the page. It is stored with the page, so it plays offline, goes with the page when you export it, and loads nothing from the internet. Files over 200 MB and other formats are refused, with a message that says why.
+
+Click the video or Tab to it, then use the keyboard: Space or K plays and pauses, Left and Right skip 5 seconds (hold Shift for 10), Up and Down change the volume, M mutes, C turns captions on and off, and F opens full screen. Choose Add captions on the block to attach a WebVTT (.vtt) file. The YouTube and Vimeo players above work from the keyboard through their own controls once you press Play.
+
+### Captions as a transcript
+
+Connect Google (for YouTube) or Vimeo in Settings, then Connectors. Open the page with the video, press Ctrl+K, and choose Add captions as a transcript. The captions are kept on the video's card, and a line in the transcript jumps the player to its time. YouTube lets only the owner of a video read its captions, so for other people's videos OpenNote says so and nothing is added.
+
+Recording is built. Agents started a recording once and it worked. Nobody has tried the rest by hand.
+
+### Live captions
+
+To see the words while a recording runs, open Settings, then Recording, and turn on Show live captions while recording. A strip shows the last few phrases, and the one being said appears a little rough until the speaker pauses. The strip uses your Windows caption size, font, and colors, and sits at the bottom or the top of the window, as you choose. If this computer cannot keep up, the strip says it is running behind. The captions disappear when the recording stops, and the transcript is made as usual.

@@ -2,6 +2,18 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 1, 2026: Beta 8 and real pictures
+
+Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray. The full list is in [Release notes for Beta 8](Release-Notes-Beta-8).
+
+- Saved: the title bar says Saved only after an edit is written, and says Saving until then ([PR #107](https://github.com/XrxcGH/OpenNote/pull/107)).
+- Dark theme: surfaces, text, and borders are a neutral charcoal gray, not brown ([PR #109](https://github.com/XrxcGH/OpenNote/pull/109)).
+- American English is the default for spelling, the dictionary, read aloud, and recognition. Setup has a Language and spelling step.
+- The Mac and Linux builds are closer to Windows. Tool windows no longer cover each other.
+- Documentation: every major page has a real screenshot in both themes, the wiki has a [Feature list](Feature-List) and a [Screens](Screens) page, and each tool family has its own page.
+
+Use [Testing the beta](Testing-the-beta), which has a Beta 8 section at the end.
+
 ## Oct 31, 2026: Beta 7 is merged into main
 
 [PR #101](https://github.com/XrxcGH/OpenNote/pull/101) merges the beta branch into main with a merge commit. Beta 7 (version 0.1.0-beta.7) is now the build on main. It brings together the Beta 6 fixes, the ink fixes, the layout fixes, the study tools, and the engineering and subject tool kits.

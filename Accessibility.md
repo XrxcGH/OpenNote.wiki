@@ -1,6 +1,6 @@
 # Accessibility
 
-Status: planned, as a goal for every feature. Each feature must pass accessibility checks before it ships. A full audit comes in Phase 13. No release exists yet, so none of this can be tried in a download today. See [Roadmap and status](Roadmap-and-Status).
+Status: built in the Beta 8 test build. Automated accessibility checks run on every pull request that changes the interface, and an NVDA run on Windows records what the screen reader says. A hand test with Narrator and NVDA has not been done yet. See [Roadmap and status](Roadmap-and-Status).
 
 OpenNote aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at the conformance level that most accessibility laws require (AA). Body text goes further and meets the highest level (AAA) of contrast, 7:1.
 
@@ -16,7 +16,7 @@ OpenNote aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at the
 | Motor | Touch targets are large enough, left-handed mode is available, and no action needs a timed or multi-finger gesture. |
 | Reading | Settings for letter spacing and line spacing, and a dyslexia-friendly font. Plain language throughout. |
 
-## Planned accessibility features
+## Accessibility features
 
 | Feature | What it does | Phase |
 |---|---|---|
@@ -30,7 +30,7 @@ OpenNote aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at the
 | Accessible charts | A text summary, arrow-key stepping through data points, and "Show as table" | 7 |
 | Math that screen readers speak | MathML behind every equation, for speech and braille | 10 |
 | Live captions and dictation | Captions while recording, and typing by voice | 12 |
-| Accessibility checker | Lists problems on a page or section, each with a fix, such as missing alt text or low contrast | 13 |
+| [Accessibility checker](Accessibility-Checker) | Lists problems on a page or section, each with a fix, such as missing alt text or low contrast | 13 |
 | Full audit | A test with Narrator, NVDA, and keyboard only | 13 |
 
 ## How it is tested
@@ -42,7 +42,7 @@ OpenNote aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at the
 
 ## Tell us what is missing
 
-If something doesn't work for you once builds exist, [open an issue](https://github.com/XrxcGH/OpenNote/issues). The [brand and interface guide](https://github.com/XrxcGH/OpenNote/blob/main/docs/BRAND.md) holds the full accessibility rules.
+If something doesn't work for you, [open an issue](https://github.com/XrxcGH/OpenNote/issues). The [brand and interface guide](https://github.com/XrxcGH/OpenNote/blob/main/docs/BRAND.md) holds the full accessibility rules.
 
 ## Related pages
 

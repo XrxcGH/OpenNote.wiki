@@ -1,16 +1,16 @@
 # FAQ
 
-Status: no release exists yet, so these answers describe the plan. See [Roadmap and status](Roadmap-and-Status) for what is done.
+Answers for the Beta 8 test build. See [Roadmap and status](Roadmap-and-Status) for what is done.
 
 ## Basics
 
 ### What is OpenNote?
 
-An open-source note-taking app for Windows that combines writing, drawing, and recording in one notebook. See [Home](Home).
+An open-source note-taking app that combines writing, drawing, and recording in one notebook. See [Home](Home) and the [Feature list](Feature-List).
 
 ### Can I use it today?
 
-Not as a finished release. Phases 0 to 4 are done, and Phases 5 to 12 are built and in beta testing. Beta 7 is a test build, merged into main, but its build is not on the Releases page yet. A public beta opens in Phase 13, and version 1.0.0 is planned for Phase 14.
+It is in beta testing. Phases 0 to 4 are done, and Phases 5 to 14 are built and wait for hand tests on the `beta` branch. Beta 8 is the current test build. The beta files are unsigned, and most features have not been tried by hand. See [Installing and updating](Installing-and-Updating) and [Release notes for Beta 8](Release-Notes-Beta-8).
 
 ### Is it free?
 
@@ -18,47 +18,59 @@ Yes. OpenNote is open source under the [Apache License 2.0](https://github.com/X
 
 ### Which systems does it run on?
 
-Windows 10 (version 22H2) and Windows 11 come first, as 64-bit, 32-bit, and Arm64 builds. macOS, Linux, iOS, and Android follow the Windows release.
+Windows 10 (version 22H2) and Windows 11, as 64-bit, 32-bit, and Arm builds. There are also a Mac build (dmg) and a Linux build (AppImage). iOS and Android follow. See [macOS and Linux](macOS-and-Linux).
 
 ### Do I need an account?
 
-No. OpenNote works without one, and offline. Linking a Google or Microsoft account is optional. See [Privacy and your data](Privacy-and-Your-Data).
+No. OpenNote works without one, and offline. Signing in to other services is optional. See [Integrations and connectors](Integrations-and-Connectors) and [Privacy and your data](Privacy-and-Your-Data).
+
+### What language does it use?
+
+American English by default, even when Windows uses another language. One setting sets spell check, the dictionary, read aloud, and recognition. See [Language and spelling](Language-and-Spelling).
 
 ## Your notes
 
 ### Where are my notes stored?
 
-In plain folders on your PC, by default in `Documents\OpenNote\`. Each page also keeps a readable `page.md` copy, so your notes stay useful without OpenNote.
+In plain folders on your computer, in a notes folder you choose in setup. See [Note storage and safety](Note-Storage-and-Safety).
 
-### Can I bring notes from OneNote, Evernote, or Obsidian?
+### Can I bring notes from OneNote, Evernote, Goodnotes, or Obsidian?
 
-That is planned for Phase 11. See [Import and export](Import-and-Export).
+Yes. See [Import and export](Import-and-Export) for what each import brings across.
 
 ### Will an update ever delete my notes?
 
-No. Updates are designed never to touch your notes. The exe holds only the program, and your notes live elsewhere. Updates also wait for unsaved changes and recordings, and back up files before upgrading them. See [Installing and updating](Installing-and-Updating).
+No. The program holds no personal data, and your notes live in your notes folder. See [Installing and updating](Installing-and-Updating).
 
 ### Does it sync across devices?
 
-Not in the first Windows release. Folder-based sync comes first after that, then an optional self-hosted server. You will be able to keep your notes folder inside a service such as OneDrive or Dropbox, and OpenNote will explain what that means. See [Notebooks, sections, and pages](Notebooks-Sections-and-Pages).
+Yes, as a beta feature. Sync is optional and end-to-end encrypted, through a folder or a WebDAV server you already have. There is no OpenNote server. See [Sync](Sync).
+
+### Does it work offline?
+
+Yes. Settings, then Privacy, has a Work offline switch that blocks every network use. See [Privacy and your data](Privacy-and-Your-Data).
 
 ## Features
 
 ### Can I write with a pen?
 
-Yes. Ink is a core feature, planned for Phase 5. Phase 1 measured pen speed, and a check with a real pen is still to do. See [Ink and drawing](Ink-and-Drawing).
+Yes. See [Ink and drawing](Ink-and-Drawing) and [My handwriting](My-Handwriting).
 
 ### Can it record a lecture or meeting?
 
-That is planned for Phase 9. It records the microphone and, optionally, system audio, and ties your notes to the sound. See [Audio recording](Audio-Recording).
+Yes. It records the microphone and, optionally, the PC's sound, and ties your notes to the audio. See [Audio recording](Audio-Recording).
 
 ### Does it use AI?
 
-Only on your device, and only if you turn it on. Features such as transcription and handwriting recognition run locally, and nothing leaves the PC. See [On-device intelligence](On-Device-Intelligence).
+Only on your device, and only if you turn it on. See [On-device intelligence](On-Device-Intelligence). Every smart feature runs on the device unless you give it your own key for a cloud service.
+
+### What tools does it have for homework?
+
+Math solvers, a grapher, Check my work, a tutor, practice exams, flashcards, and subject kits for engineering, science, statistics, economics, and the humanities. See the [Feature list](Feature-List).
 
 ### Will it run on my phone or tablet?
 
-Android and iOS apps come after the Windows release. The layout is designed to work from phones to wide monitors.
+Android and iOS apps are still to come. The compact layout is designed for narrow windows. See [The title bar and workspace](Title-Bar-and-Workspace).
 
 ## Getting involved
 

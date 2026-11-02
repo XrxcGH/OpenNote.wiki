@@ -1,60 +1,60 @@
 # On-device intelligence
 
-Use AI that runs on your PC—no account, no cloud, no cost. Beta 7 has the infrastructure, model downloads with consent, and smart features ready. Everything except start-up is untested by hand, so check the [test checklist](Testing-the-beta) before you rely on a feature.
+Some features read pictures, hear speech, or write for you. In OpenNote they run on your computer. Each one is off until you turn it on.
 
-On-device intelligence means features that read your images, handwriting, and speech, and that run on your own PC. Nothing leaves the device. The features are free, private, and work offline. They also stay off until you turn them on.
+![On-device intelligence in Settings, with every feature off and each marked as running on this device](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-dark.png)
 
-## First-run choice
+*Light theme: [settings-intelligence-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-light.png)*
 
-First-time setup has a step for these features, instead of leaving everything off. It offers three choices.
+## Turn features on
 
-| Choice | What it does |
-|---|---|
-| Recommended | Turns on text in pictures (OCR), handwriting recognition, and other features running on this device |
-| Custom | Lets you pick each feature |
-| Not now | Keeps everything off. You can turn it on later in Settings. |
+First-time setup has a step for this, and Not now is a fine answer.
 
-The step shows the download size of each model and says that nothing leaves the device. Models download only after you agree.
+![The setup step for on-device intelligence, with Not now selected](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-dark.png)
+
+*Light theme: [setup-intelligence-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-light.png)*
+
+Later, open Settings, then On-device intelligence. Each feature shows what it does. A feature that needs a model asks before it downloads one, and tells you its size.
+
+## Models
+
+Settings, then On-device intelligence, then Models lists everything that can be downloaded, with its size:
+
+- Speech models, for transcripts, dictation, and live captions.
+- A language model for Ask and the writing tools. A small one is fast and light. A balanced one writes better and needs more memory. If you downloaded both, choose which one to use.
+- A meaning model, so Find by meaning reads what pages mean and not only their words. Turning it on rebuilds the index of your pages once.
+- Translation packs, one for each pair of languages.
+
+Nothing downloads until you press Download, and every file is checked against a checksum before it is kept. A stopped download resumes. Work offline and safe mode block downloads. Remove deletes the file, and the feature goes back to what it did before: rules for the writing tools, quotes for Ask, words for search. The language model runs only while you use Ask or a writing tool, and its memory goes back to your computer after a couple of minutes.
 
 ## What you can do
 
-| Feature | Status |
+| Feature | How to use it |
 |---|---|
-| Text in pictures (OCR) | Built. Makes text in images and PDFs searchable, and lets you select text inside an image or scan. |
-| Handwriting recognition | Built. Makes handwriting searchable and turns it into typed text. The "Writing pen" does this as you write. |
-| Read aloud | Built. Reads a page or selection with Windows voices, highlighting each word. No model download. |
-| Summaries | Built. A one-paragraph summary for each recording and page. |
-| Custom vocabulary | Built. Improve recognition for names and terms specific to your notes. |
-| Background work panel | Built. Monitor model downloads and background processing. |
-| Transcription | Not yet. Turns recordings into text. The infrastructure is built but the speech engine is not. |
-| Dictation | Not yet. A Dictate button types spoken words at the cursor. |
-| Live captions | Not yet. Shows speech as text while a recording runs. |
-| Chapters | Not yet. Splits a recording into titled topics with jump points. |
-| Find by meaning | Not yet. Matches pages about the same idea even when the words differ. |
-| Ask your notes | Built. Find information in your notes by asking a question. |
-| Writing tools | Built. Grammar and style suggestions. |
-| Handwriting extras | Built. Improve handwriting recognition accuracy. |
-| Background OCR | Built. Scan images in the background for text. |
-| Related pages | Built. Find pages similar to the current one. |
-| Ask your notes | Answers a question from your own pages and links the pages it used, so you can check | 12 |
-| Writing tools | Proofread, Rewrite, Shorten, Make a list, or Tidy structure, shown as a suggestion you accept or reject | 12 |
-| Translate | Translates a selection, a page, or a transcript and puts it beside the original | 12 |
-| Reflow and tidy handwriting | Rewraps, straightens, and evens out handwriting | 12 |
+| Text in pictures | Right-click a picture and choose Copy text from image. Turn on Search text in pictures to find the words with search. Once a picture or a scanned PDF page has been read, drag across its words to select just the ones you want, then press Ctrl+C. |
+| Search in handwriting and transcripts | With Search text in pictures and handwriting on, search finds words in your ink and in recordings' transcripts. Opening a result in handwriting marks the matching words for a few seconds. Pages in locked sections are never read. |
+| Read aloud | Select text, press Ctrl+K, and choose Read aloud. |
+| Summaries | Ask for a summary of a page. |
+| Handwriting to text | Lasso your writing and choose Convert to text. Tidy handwriting straightens it and evens the spacing. |
+| Search by meaning | Search finds pages by what they mean. A Related pages list shows pages like this one. |
+| Ask your notes | Press Ctrl+K and choose Ask. The answer lists the pages it used. With a language model downloaded it writes the answer in its own words, and without one it quotes your pages. |
+| Writing tools | Select text, then proofread, rewrite, shorten, make a list, or tidy it. With a language model downloaded the suggestions are written by the model, and without one they come from rules. Nothing changes until you accept. |
+| Transcription | Download a speech model, then choose Make a transcript on a recording. See [recording](Audio-Recording). |
+| Custom vocabulary | Add names and course terms for each notebook. |
+| Translate | Choose Translate in the command list to translate the selection, the page, or a transcript. The translation is added below the original, and Undo takes it away. It needs a language pack for the pair of languages, which downloads once after you see its size and press Download. Code, math, and links are kept as they were. |
+| Dictation | Click in a text block, then press Ctrl+Alt+V or the Dictate button. Your words are typed at the cursor. Say "period", "comma", "new line", "new paragraph", or "undo that". A bar stays on screen while the microphone is on; Escape or Stop turns it off. The sound is read on this device and never kept. |
+| Live captions | In Settings, then Recording, turn on Show live captions while recording. Words appear on a strip as people speak and go away when the recording ends. They use your Windows caption size, font, and colors. |
 
-Answers can be wrong, so "Ask your notes" shows the links it used. Suggestions never replace text until you accept them.
+Work that runs in the background shows in an activity panel. You can stop it there.
 
-## Controls
+## What to know
 
-An activity panel lists queued work in plain words, such as reading text in images or transcribing. You can pause it, run it only when the PC is idle or plugged in, or cap how much of the processor it uses. Each feature can also run only on request.
+- Nothing leaves your computer.
+- Windows language packs and voices must be installed for text recognition and read aloud.
+- Turning a feature off stops its work at once.
 
-Heavy work runs in the background and never blocks drawing or typing. The tests include one that proves no data is sent over the network.
+## What a build may not have
 
-## Models and downloads
+The 64-bit Windows download carries the full set of engines: whisper.cpp for fast speech to text, ONNX Runtime for translation and the meaning model, and llama.cpp for the language model. The 32-bit and ARM64 downloads read speech with the built-in reader, which is slower, and cannot translate or run a language model on this device. Where a model is not available, the screen says so. See the [feature list](https://github.com/XrxcGH/OpenNote/blob/beta/docs/FEATURES.md).
 
-Speech and handwriting models are optional downloads, stored in `%LOCALAPPDATA%\OpenNote\models\`. The app shows each size first. Language packs for translation download only when you choose them. Other platforms will use their own engines behind the same interface.
-
-## Related pages
-
-- [Audio recording](Audio-Recording)
-- [Privacy and your data](Privacy-and-Your-Data)
-- [Ink and drawing](Ink-and-Drawing)
+On-device intelligence is built. Agents checked it with tests and by opening its settings. Nobody has tried it by hand.

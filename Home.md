@@ -2,48 +2,76 @@
 
 Welcome to the OpenNote wiki.
 
-OpenNote is an open-source note-taking app for Windows. It brings writing, drawing, and recording together in one notebook, for professional and personal use. Windows comes first. macOS, Linux, iOS, and Android follow.
+OpenNote is an open-source note-taking app. It brings writing, drawing, and recording together in one notebook, for professional and personal use. Windows comes first. macOS and Linux builds exist too, and iOS and Android follow.
+
+![OpenNote Beta 8 in the dark theme, with notebooks, pages, and a page of typed notes](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-dark.png)
+
+*The dark theme is a neutral charcoal gray. [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-light.png). More pictures are on the [Screens](Screens) page.*
 
 ## Who it's for
 
 OpenNote is for people who take notes by typing, writing with a pen, or recording a lecture or meeting. That includes students and professionals, and people switching from OneNote, Goodnotes, Obsidian, and similar apps.
 
-Your notes stay in plain folders on your own computer. OpenNote needs no account, and it works offline.
+Your notes stay in plain folders on your own computer. OpenNote needs no account, and it works offline. It uses American English by default.
 
 ## Where things stand
 
-OpenNote is in early development. Phases 0 to 4 are complete. Phases 5 to 12 are built and in beta testing—you can try them in beta 7, which is merged into main. Phase 13 and 14 are built but waiting on the beta testing period and code signing. See [Roadmap and status](Roadmap-and-Status) for the full picture.
+OpenNote is in beta testing. The current build is Beta 8. Phases 0 to 4 are done and merged. Phases 5 to 14 are built and wait together on the `beta` branch for their hand tests. Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray instead of brown. See [Release notes for Beta 8](Release-Notes-Beta-8) and [Roadmap and status](Roadmap-and-Status).
 
-To test the beta, follow the [Getting started](Getting-Started) guide. Beta 7 is merged into main, but its build is not on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) yet, so read [Installing and updating](Installing-and-Updating) first. The beta exe is unsigned, so Windows will warn you; choose More info, then Run anyway. Everything except start-up is untested by hand, so use the [test checklist](Testing-the-beta) to find known issues.
+To try it, follow [Getting started](Getting-Started) and [Installing and updating](Installing-and-Updating). The beta exe is unsigned, so Windows will warn you; choose More info, then Run anyway. Most features have not been tried by hand yet, so use the [test checklist](Testing-the-beta) to report what you find.
 
 ## Find your way
 
-### User guide
+### Start here
 
-For people who take notes. Start with [Getting started](Getting-Started).
+- [Getting started](Getting-Started), [Installing and updating](Installing-and-Updating), and [macOS and Linux](macOS-and-Linux)
+- [Feature list](Feature-List): every tool, action, and feature, grouped by category, with one sentence each
+- [Screens](Screens): a picture of every major page, in dark and light
+- [Keyboard shortcuts](Keyboard-Shortcuts)
 
-- [Getting started](Getting-Started) and [Installing and updating](Installing-and-Updating)
-- [Notebooks, sections, and pages](Notebooks-Sections-and-Pages), [Typed notes](Typed-Notes), and [Ink and drawing](Ink-and-Drawing)
-- [Audio recording](Audio-Recording), [Math and study tools](Math-and-Study-Tools), and [Productivity and study tools](Productivity-and-Study-Tools)
-- [Tables and charts](Tables-and-Charts), [Search and links](Search-and-Links), and [Page views, printing, and PDF](Page-Views-Printing-and-PDF)
-- [Import and export](Import-and-Export) and [On-device intelligence](On-Device-Intelligence)
-- [Settings and Connectors](Settings-Connectors), [Keyboard shortcuts](Keyboard-Shortcuts), and [Accessibility](Accessibility)
-- [Privacy and your data](Privacy-and-Your-Data), [Troubleshooting](Troubleshooting), and [FAQ](FAQ)
+### Write and draw
+
+- [Typed notes](Typed-Notes), [Tables and charts](Tables-and-Charts), [Code cells](Code-Cells), and [Document structure](Document-Structure)
+- [Ink and drawing](Ink-and-Drawing) and [My handwriting](My-Handwriting)
+- [Language and spelling](Language-and-Spelling)
+
+### Tool families
+
+- Math and homework: [Math and study tools](Math-and-Study-Tools), [Math solvers and graphs](Math-Solvers-and-Graphs), [Homework tools](Homework-Tools), and [Study tools](Productivity-and-Study-Tools)
+- Engineering and science: [Subject tool kits](Subject-Tool-Kits), [Engineering tools](Engineering-Tools), [Science kits](Science-Kits), and [Signals and sound](Signals-and-Sound)
+- Data and society: [Statistics and models](Statistics-and-Models), [Psychology and behavior](Psychology-and-Behavior), [Economics and finance](Economics-and-Finance), and [Humanities and languages](Humanities-and-Languages)
+- Arts: [Music, script, and studio](Music-Script-and-Studio)
+
+### Organize and find
+
+- [Notebooks, sections, and pages](Notebooks-Sections-and-Pages) and [The title bar and workspace](Title-Bar-and-Workspace)
+- [Search and links](Search-and-Links) and [Page views, printing, and PDF](Page-Views-Printing-and-PDF)
+
+### Record and bring in
+
+- [Audio recording](Audio-Recording), [Import and export](Import-and-Export), and [On-device intelligence](On-Device-Intelligence)
+- [Sync](Sync), [Integrations and connectors](Integrations-and-Connectors), and [The local API and the opennote command](Local-API-and-Command-Line)
+
+### Settings, safety, and help
+
+- [Settings](Settings-Connectors), [Note storage and safety](Note-Storage-and-Safety), and [Privacy and your data](Privacy-and-Your-Data)
+- [Accessibility](Accessibility) and [Accessibility checker](Accessibility-Checker)
+- [Troubleshooting](Troubleshooting) and [FAQ](FAQ)
 
 ### Updates
 
-Where the project is and what changed. Start with [Roadmap and status](Roadmap-and-Status).
-
-- [Roadmap and status](Roadmap-and-Status)
-- [Development updates](Development-Updates)
+- [Roadmap and status](Roadmap-and-Status), [Release notes for Beta 8](Release-Notes-Beta-8), and [Development updates](Development-Updates)
+- [Testing the beta](Testing-the-beta)
 
 ### Developers
 
-For people who build OpenNote. Start with [Developer guide](Developer-Guide).
-
 - [Developer guide](Developer-Guide), [Architecture overview](Architecture-Overview), and [Repository map](Repository-Map)
 - [Development process](Development-Process), [Testing and quality](Testing-and-Quality), and [Releasing](Releasing)
-- [Design decisions](Design-Decisions) and [Phase 1 spike results](Phase-1-Spike-Results)
+- [Design decisions](Design-Decisions)
+
+### History
+
+- [Phase 1 spike results](Phase-1-Spike-Results) and [Settings and appearance](Settings-and-Appearance), a retired page
 
 ## Links
 
