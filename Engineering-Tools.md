@@ -15,7 +15,7 @@ These tools are new in Beta, so check the answers against your own work while yo
 
 *Light theme: [kit-civil-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-light.png)*
 
-![The beam deflection tool of the solid mechanics kit, with its supports and loads](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
+![The beam deflection tool of the solid mechanics kit: the supports and loads of a simply supported beam, its results and reactions, and its deflection curve](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
 
 *Light theme: [engineering-beam-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png)*
 

@@ -125,9 +125,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *Typed notes on lined paper, with the text sitting on the rules.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-light.png)
 
-![A smart table with a formula cell and the bar chart made from it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-dark.png)
+![A smart table with its formula cell selected, showing =B2*0.6, and the bar chart made from it with its summary in words.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-dark.png)
 
-*A smart table with a formula cell and the bar chart made from it.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-light.png)
+*A smart table with its formula cell selected, showing =B2*0.6, and the bar chart made from it with its summary in words.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-light.png)
 
 ![A mind map on a page, with a main idea and branches added under and beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-mind-map-dark.png)
 
@@ -363,9 +363,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Aerospace kit on its standard atmosphere tab, with the values at one altitude.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-aerospace-light.png)
 
-![The beam deflection tool of the solid mechanics kit, with its supports and loads.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
+![The beam deflection tool of the solid mechanics kit: the supports and loads of a simply supported beam, its results and reactions, and its deflection curve.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
 
-*The beam deflection tool of the solid mechanics kit, with its supports and loads.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png)
+*The beam deflection tool of the solid mechanics kit: the supports and loads of a simply supported beam, its results and reactions, and its deflection curve.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png)
 
 ![The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-dark.png)
 
@@ -379,9 +379,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Dynamics and control kit drawing a Bode plot for a transfer function.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-light.png)
 
-![The circuit simulator of the Circuits and energy kit, showing the AC sweep of an RC low-pass filter with its magnitude and phase plots.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
+![The circuit simulator of the Circuits and energy kit, showing the netlist of an RC low-pass filter with its AC sweep results, the -3 dB frequency, and the magnitude and phase plots (1280 by 1560).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
 
-*The circuit simulator of the Circuits and energy kit, showing the AC sweep of an RC low-pass filter with its magnitude and phase plots.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)
+*The circuit simulator of the Circuits and energy kit, showing the netlist of an RC low-pass filter with its AC sweep results, the -3 dB frequency, and the magnitude and phase plots (1280 by 1560).* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)
 
 ![The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-dark.png)
 
@@ -469,9 +469,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Music, script, camera, and studio kit on its music theory tab.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-light.png)
 
-![A short melody on a staff, shown as a selected image on a page with its Crop image, Alt text, and Copy text bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png)
+![The Score tab of the music kit: a short melody engraved on a staff, with its results and the Play button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png)
 
-*A short melody on a staff, shown as a selected image on a page with its Crop image, Alt text, and Copy text bar.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png)
+*The Score tab of the music kit: a short melody engraved on a staff, with its results and the Play button.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png)
 
 ## Connectors and sync
 
