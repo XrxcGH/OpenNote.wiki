@@ -209,9 +209,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The linked pages pane, listing the page that links here.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/backlinks-light.png)
 
-![The tagged lines pane, listing to-do and important lines with the page each is on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-dark.png)
+![The tagged lines pane, listing each tagged line with the page it is on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-dark.png)
 
-*The tagged lines pane, listing to-do and important lines with the page each is on.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-light.png)
+*The tagged lines pane, listing each tagged line with the page it is on.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-light.png)
 
 ![The graph view, with pages as dots and their links as lines.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-view-dark.png)
 
