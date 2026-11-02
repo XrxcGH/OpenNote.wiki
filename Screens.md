@@ -1,6 +1,6 @@
 # Screens
 
-Real pictures of OpenNote Beta 8 in the dark and the light theme. There are 132 pictures in 16 groups. Each one is a screenshot of the web build that the interface tests use. It runs the same interface on a fake host, so a few details differ from a Windows install. Each picture below is the dark theme, with a link to the light one.
+Real pictures of OpenNote Beta 8 in the dark and the light theme. There are 133 pictures in 16 groups. Each one is a screenshot of the web build that the interface tests use. It runs the same interface on a fake host, so a few details differ from a Windows install. Each picture below is the dark theme, with a link to the light one.
 
 The list of pictures is `docs/tools/screens.json` in the [repository](https://github.com/XrxcGH/OpenNote/tree/beta/docs/screens). For what each feature does, see the [Feature list](Feature-List).
 
@@ -59,9 +59,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *Notebooks, pages, and a page of typed notes with a heading, a list, and a page link.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-light.png)
 
-![The empty state: no notebooks yet, and the desk by the window beside the page card.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-dark.png)
+![The empty state: no notebooks yet, and an open book and candle on the page card.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-dark.png)
 
-*The empty state: no notebooks yet, and the desk by the window beside the page card.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-light.png)
+*The empty state: no notebooks yet, and an open book and candle on the page card.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-light.png)
 
 ![The Home screen with recent pages, pinned pages, and what is coming up.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/home-screen-dark.png)
 
@@ -83,9 +83,9 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *Focus mode, with the panes and the command bar hidden around the page.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/focus-mode-light.png)
 
-![The Quick note window, a small window for jotting a note into a chosen section.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-dark.png)
+![The Quick note window, which saves a note in Quick notes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-dark.png)
 
-*The Quick note window, a small window for jotting a note into a chosen section.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-light.png)
+*The Quick note window, which saves a note in Quick notes.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-light.png)
 
 ![The Home tab with the recording control and the formatting bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-dark.png)
 
@@ -413,13 +413,17 @@ The list of pictures is `docs/tools/screens.json` in the [repository](https://gi
 
 *The Modern physics and astronomy kit on its quantum wells and barriers tab.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-modern-physics-light.png)
 
-![The chemistry calculators of the Chemistry and materials kit, with a balanced equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
+![The Chemistry calculators window balancing an equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
 
-*The chemistry calculators of the Chemistry and materials kit, with a balanced equation.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png)
+*The Chemistry calculators window balancing an equation.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png)
 
-![The chemical structure drawer of the Chemistry and materials kit, with a drawn molecule.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-dark.png)
+![The Chemical structures window drawing aspirin from SMILES.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-dark.png)
 
-*The chemical structure drawer of the Chemistry and materials kit, with a drawn molecule.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-light.png)
+*The Chemical structures window drawing aspirin from SMILES.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-light.png)
+
+![The Chemistry and materials kit on its chemical equilibrium tab, solving an ICE table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-dark.png)
+
+*The Chemistry and materials kit on its chemical equilibrium tab, solving an ICE table.* [Light theme](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-light.png)
 
 ![The Earth sciences kit on its atmospheric thermodynamics and soundings tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-dark.png)
 

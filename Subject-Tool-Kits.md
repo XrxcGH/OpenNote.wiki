@@ -6,6 +6,10 @@ Thirteen tool windows work engineering, science, math, earth science, and reason
 
 *Light theme: [kit-physics-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-physics-light.png)*
 
+![The Chemistry and materials kit on its chemical equilibrium tab, solving an ICE table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-dark.png)
+
+*Light theme: [kit-chemmat-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-light.png)*
+
 ![The Earth sciences kit on its atmospheric thermodynamics and soundings tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-dark.png)
 
 *Light theme: [kit-earth-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-light.png)*

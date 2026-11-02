@@ -2,7 +2,7 @@
 
 Balance equations, solve chemistry problems with steps, draw structures, and look up steam, gas, and material properties. Everything works offline and keeps your work on this computer.
 
-![The chemistry calculators of the Chemistry and materials kit, with a balanced equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
+![The Chemistry calculators window balancing an equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
 
 *Light theme: [kit-chemistry-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png)*
 
@@ -14,9 +14,9 @@ Balance equations, solve chemistry problems with steps, draw structures, and loo
 
 *Light theme: [kit-biology-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-biology-light.png)*
 
-![The chemistry calculators of the Chemistry and materials kit, with a balanced equation](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
+![The Chemical structures window drawing aspirin from SMILES.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-dark.png)
 
-*Light theme: [kit-chemistry-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png)*
+*Light theme: [kit-chemistry-structure-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-light.png)*
 
 Open any of these from the Insert tab (Math group). The shortcuts are Ctrl+Alt+Y for the calculators, Ctrl+Alt+Z for the structure drawer, and Ctrl+Alt+U for the tables. You can also use the command palette (Ctrl+K) and search for the chemistry calculators, the chemical structure drawer, or the steam, gas, and materials tables. Each opens in a small window that you can move, pin, and pop out.
 

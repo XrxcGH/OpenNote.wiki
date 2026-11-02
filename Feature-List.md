@@ -2,7 +2,7 @@
 
 Every tool, action, and feature in OpenNote, grouped by category, with one sentence each. The repository's [FEATURES.md](https://github.com/XrxcGH/OpenNote/blob/beta/docs/FEATURES.md) says what has been tested by hand and which flag turns each one on. The [Screens](Screens) page shows every major page in the dark and light themes.
 
-The app registers 778 commands and 47 tool windows. 24 of the windows are subject and engineering kits. The command palette (Ctrl+K) runs every command not marked as left out of it. Some commands need a feature flag, which FEATURES.md names. The keys shown are the defaults of the standard shortcut set.
+The app registers 848 commands and 47 tool windows. 24 of the windows are subject and engineering kits. The count includes the ink commands, which register when a page first shows its ink, and the on-device intelligence commands, which register once start-up is done. The command palette (Ctrl+K) runs every command not marked as left out of it. Some commands need a feature flag, which FEATURES.md names. The keys shown are the defaults of the standard shortcut set.
 
 ## Where to read how it works
 
@@ -180,45 +180,45 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**slash-menu.** The slash menu after typing a slash on an empty line, listing the blocks to insert. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/slash-menu-dark.png))
+**slash-menu.** The slash menu after typing a slash on an empty line, listing the blocks to insert. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/slash-menu-light.png))
 
-![The slash menu after typing a slash on an empty line, listing the blocks to insert.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/slash-menu-light.png)
+![The slash menu after typing a slash on an empty line, listing the blocks to insert.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/slash-menu-dark.png)
 
-**formatting-bar.** The formatting bar over a selected sentence, with bold, italic, color, and link. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-dark.png))
+**formatting-bar.** The formatting bar over a selected sentence, with bold, italic, color, and link. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-light.png))
 
-![The formatting bar over a selected sentence, with bold, italic, color, and link.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-light.png)
+![The formatting bar over a selected sentence, with bold, italic, color, and link.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/formatting-bar-dark.png)
 
-**block-callouts.** Note, tip, and warning callouts on a page, each with its own color and icon. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-dark.png))
+**block-callouts.** Note, tip, and warning callouts on a page, each with its own color and icon. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-light.png))
 
-![Note, tip, and warning callouts on a page, each with its own color and icon.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-light.png)
+![Note, tip, and warning callouts on a page, each with its own color and icon.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-callouts-dark.png)
 
-**block-code.** A code block with Python highlighting, its language label, and the copy button. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png))
+**block-code.** A code block with Python highlighting, its language label, and the copy button. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-light.png))
 
-![A code block with Python highlighting, its language label, and the copy button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-light.png)
+![A code block with Python highlighting, its language label, and the copy button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png)
 
-**lined-paper.** Typed notes on lined paper, with the text sitting on the rules. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-dark.png))
+**lined-paper.** Typed notes on lined paper, with the text sitting on the rules. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-light.png))
 
-![Typed notes on lined paper, with the text sitting on the rules.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-light.png)
+![Typed notes on lined paper, with the text sitting on the rules.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/lined-paper-dark.png)
 
-**insert-mind-map.** A mind map on a page, with a main idea and branches added under and beside it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-mind-map-dark.png))
+**insert-mind-map.** A mind map on a page, with a main idea and branches added under and beside it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-mind-map-light.png))
 
-![A mind map on a page, with a main idea and branches added under and beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-mind-map-light.png)
+![A mind map on a page, with a main idea and branches added under and beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-mind-map-dark.png)
 
-**insert-diagram.** A flowchart written as text, drawn below its source. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-diagram-dark.png))
+**insert-diagram.** A flowchart written as text, drawn below its source. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-diagram-light.png))
 
-![A flowchart written as text, drawn below its source.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-diagram-light.png)
+![A flowchart written as text, drawn below its source.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/insert-diagram-dark.png)
 
-**code-cell.** A Python code cell that has run, with its output below the code. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/code-cell-dark.png))
+**code-cell.** A Python code cell that has run, with its output below the code. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/code-cell-light.png))
 
-![A Python code cell that has run, with its output below the code.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/code-cell-light.png)
+![A Python code cell that has run, with its output below the code.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/code-cell-dark.png)
 
-**page-templates.** The new page chooser with the Problem set, Cornell notes, and Lab report templates. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-templates-dark.png))
+**page-templates.** The new page chooser with the Problem set, Cornell notes, and Lab report templates. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-templates-light.png))
 
-![The new page chooser with the Problem set, Cornell notes, and Lab report templates.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-templates-light.png)
+![The new page chooser with the Problem set, Cornell notes, and Lab report templates.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-templates-dark.png)
 
-**page-history.** The page history panel with earlier versions and the compare view of one of them. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-dark.png))
+**page-history.** The page history panel with earlier versions and the compare view of one of them. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-light.png))
 
-![The page history panel with earlier versions and the compare view of one of them.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-light.png)
+![The page history panel with earlier versions and the compare view of one of them.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-history-dark.png)
 
 ## Tables and charts
 
@@ -302,9 +302,9 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**table-chart.** A smart table with a formula cell and the bar chart made from it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-dark.png))
+**table-chart.** A smart table with a formula cell and the bar chart made from it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-light.png))
 
-![A smart table with a formula cell and the bar chart made from it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-light.png)
+![A smart table with a formula cell and the bar chart made from it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/table-chart-dark.png)
 
 ## Drawing and ink
 
@@ -367,51 +367,110 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 - **Snap to paper lines.** On ruled, grid, and dot paper, lines, shapes, and shape handles snap to the lines the paper draws.
 - **Links on handwriting.** Lasso handwriting and choose "Make link" to link it to a page, a heading, a web address, or a moment in a recording.
 
+### Commands
+
+| Command | What it does | Default keys |
+| --- | --- | --- |
+| Write in my handwriting | Writes the selected text as ink in your own handwriting. |  |
+| Type as handwriting | Turns on typing that appears as your handwriting. |  |
+| Canvas lock | Stops the page from scrolling or zooming while you write. | Ctrl+Alt+Shift+L |
+| Pen hover circle | Shows a circle at the pen tip while the pen hovers above the screen. |  |
+| Describe drawing | Adds a text description to a drawing, or marks it as decoration. |  |
+| Insert space | Opens or closes space on the page and moves everything below it. |  |
+| Ruler | Shows a ruler that straight ink follows. |  |
+| Protractor | Shows a protractor for measuring and drawing angles. |  |
+| Snap to grid | Snaps ink to a grid on plain paper. |  |
+| Snap to paper lines | Snaps ink to the lines of ruled, grid, or dot paper. |  |
+| Measure | Measures lengths and angles on the page. | Ctrl+Alt+Shift+R |
+| Compass | Draws circles and arcs with a compass. | Ctrl+Alt+Shift+C |
+| Measure the selected line | Shows the length of the selected line. |  |
+| Units: automatic | Shows ruler units that follow your region. |  |
+| Units: centimeters | Shows ruler units in centimeters. |  |
+| Units: inches | Shows ruler units in inches. |  |
+| Convert to table | Turns a hand-drawn grid into a table. |  |
+| Add text to shape | Adds text inside the selected shape. |  |
+| Make curve | Turns the selected stroke into a curve you can edit by its points. |  |
+| Add curve point | Adds a point to the selected curve. |  |
+| Remove curve point | Removes the selected point from a curve. |  |
+| Smooth point | Makes the selected curve point smooth. |  |
+| Corner point | Makes the selected curve point a corner. |  |
+| Replay ink | Plays the ink back stroke by stroke, with the recording when there is one. |  |
+| Strike through words to delete them | Turns on deleting typed words by striking through them with the pen. |  |
+| Draw a line between words to add a space | Turns on adding a space by drawing a line between words. |  |
+| Draw a long line between words to split the paragraph | Turns on splitting a paragraph by drawing a long line between words. |  |
+| Circle words to select them | Turns on selecting typed words by circling them. |  |
+| Write in a gap between words to insert text | Turns on inserting text by writing in a gap between words. |  |
+| Writing pen | Picks the writing pen, which turns handwriting into typed text as you write. |  |
+| Show written ink | Shows the ink that the writing pen faded after it typed the words. |  |
+| Convert to text | Turns the selected handwriting into typed text beside it. |  |
+| Straighten | Straightens the lines of the selected handwriting. |  |
+| Even spacing | Evens out the space between the selected words. |  |
+| Zoom writing box | Opens a large writing strip whose ink lands small on the page. | Ctrl+Alt+Shift+Z |
+| Anchor to text | Ties the selected ink to the text under it, so it moves with the words. |  |
+| Detach from text | Frees the selected ink from the text it was tied to. |  |
+| Ink drawn on text follows the words | Turns on tying ink drawn on text to the words it touches. |  |
+| Group | Groups the selected ink and objects so they move together. | Ctrl+G |
+| Ungroup | Breaks the selected group apart. | Ctrl+Shift+G |
+| Make link | Makes the selected handwriting a link to a page, a heading, a web address, or a recording. |  |
+| Remove link | Removes the link from the selected handwriting. |  |
+| Links on this page | Lists the links on handwriting on this page. |  |
+| Layers | Opens the ink layers, which you can hide, lock, rename, and reorder. |  |
+| Scribble to erase | Turns on erasing ink by scribbling over it. |  |
+| Circle and tap to select | Turns on selecting ink by circling it and tapping. |  |
+| Two-finger double tap to undo | Turns on undo with a two-finger double tap. |  |
+| Three-finger double tap to redo | Turns on redo with a three-finger double tap. |  |
+| Select and type | Picks the tool for selecting and typing. |  |
+| Pen | Picks the pen. |  |
+| Stroke eraser | Picks the eraser that removes whole strokes. |  |
+| Partial eraser | Picks the eraser that removes only the part of a stroke it touches. |  |
+| Lasso select | Picks the lasso, which selects ink by drawing around it. |  |
+| Ink to shape | Turns on snapping a held stroke into a clean shape. |  |
+
 ### Pictures
 
-**ink-pens.** Ink on a page: a highlighter, three pens, and a pencil sketch (1600 by 900). ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pens-dark.png))
+**ink-pens.** Ink on a page: a highlighter, three pens, and a pencil sketch (1600 by 900). ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pens-light.png))
 
-![Ink on a page: a highlighter, three pens, and a pencil sketch (1600 by 900).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pens-light.png)
+![Ink on a page: a highlighter, three pens, and a pencil sketch (1600 by 900).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pens-dark.png)
 
-**ink-pen-types.** Lines drawn with the fountain pen, brush, calligraphy pen, dashed pen, and dotted pen. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pen-types-dark.png))
+**ink-pen-types.** Lines drawn with the fountain pen, brush, calligraphy pen, dashed pen, and dotted pen. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pen-types-light.png))
 
-![Lines drawn with the fountain pen, brush, calligraphy pen, dashed pen, and dotted pen.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pen-types-light.png)
+![Lines drawn with the fountain pen, brush, calligraphy pen, dashed pen, and dotted pen.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-pen-types-dark.png)
 
-**ink-eraser.** The eraser options open on the Draw tab, with the stroke and partial erasers. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-eraser-dark.png))
+**ink-eraser.** The eraser options open on the Draw tab, with the stroke and partial erasers. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-eraser-light.png))
 
-![The eraser options open on the Draw tab, with the stroke and partial erasers.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-eraser-light.png)
+![The eraser options open on the Draw tab, with the stroke and partial erasers.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-eraser-dark.png)
 
-**ink-lasso.** Strokes chosen with the lasso, with the selection frame and the selection bar. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-lasso-dark.png))
+**ink-lasso.** Strokes chosen with the lasso, with the selection frame and the selection bar. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-lasso-light.png))
 
-![Strokes chosen with the lasso, with the selection frame and the selection bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-lasso-light.png)
+![Strokes chosen with the lasso, with the selection frame and the selection bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-lasso-dark.png)
 
-**ink-shapes.** Hand-drawn shapes snapped to a clean line, arrow, rectangle, and circle, with the Shapes menu open. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-shapes-dark.png))
+**ink-shapes.** Hand-drawn shapes snapped to a clean line, arrow, rectangle, and circle, with the Shapes menu open. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-shapes-light.png))
 
-![Hand-drawn shapes snapped to a clean line, arrow, rectangle, and circle, with the Shapes menu open.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-shapes-light.png)
+![Hand-drawn shapes snapped to a clean line, arrow, rectangle, and circle, with the Shapes menu open.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-shapes-dark.png)
 
-**ink-ruler.** The ruler and the protractor on a page, with a straight line drawn along the ruler. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-ruler-dark.png))
+**ink-ruler.** The ruler and the protractor on a page, with a straight line drawn along the ruler. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-ruler-light.png))
 
-![The ruler and the protractor on a page, with a straight line drawn along the ruler.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-ruler-light.png)
+![The ruler and the protractor on a page, with a straight line drawn along the ruler.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-ruler-dark.png)
 
-**ink-layers.** The Layers window with three layers, each with Make active, Hide, Lock, Move, Export, and Delete. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-layers-dark.png))
+**ink-layers.** The Layers window with three layers, each with Make active, Hide, Lock, Move, Export, and Delete. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-layers-light.png))
 
-![The Layers window with three layers, each with Make active, Hide, Lock, Move, Export, and Delete.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-layers-light.png)
+![The Layers window with three layers, each with Make active, Hide, Lock, Move, Export, and Delete.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-layers-dark.png)
 
-**ink-groups.** Two pen strokes lassoed and grouped, with the Ungroup button on the selection bar. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-groups-dark.png))
+**ink-groups.** Two pen strokes lassoed and grouped, with the Ungroup button on the selection bar. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-groups-light.png))
 
-![Two pen strokes lassoed and grouped, with the Ungroup button on the selection bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-groups-light.png)
+![Two pen strokes lassoed and grouped, with the Ungroup button on the selection bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-groups-dark.png)
 
-**ink-links.** The list of links on a page after a lassoed stroke was linked to a web address. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-links-dark.png))
+**ink-links.** The list of links on a page after a lassoed stroke was linked to a web address. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-links-light.png))
 
-![The list of links on a page after a lassoed stroke was linked to a web address.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-links-light.png)
+![The list of links on a page after a lassoed stroke was linked to a web address.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/ink-links-dark.png)
 
-**settings-pen.** Pen and touch: the writing hand, drawing with a finger, steady pen, and the pressure curve. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-pen-dark.png))
+**settings-pen.** Pen and touch: the writing hand, drawing with a finger, steady pen, and the pressure curve. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-pen-light.png))
 
-![Pen and touch: the writing hand, drawing with a finger, steady pen, and the pressure curve.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-pen-light.png)
+![Pen and touch: the writing hand, drawing with a finger, steady pen, and the pressure curve.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-pen-dark.png)
 
-**settings-my-handwriting.** My handwriting: calibration and the symbols written in your own hand. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-my-handwriting-dark.png))
+**settings-my-handwriting.** My handwriting: calibration and the symbols written in your own hand. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-my-handwriting-light.png))
 
-![My handwriting: calibration and the symbols written in your own hand.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-my-handwriting-light.png)
+![My handwriting: calibration and the symbols written in your own hand.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-my-handwriting-dark.png)
 
 ## Page views and printing
 
@@ -496,13 +555,13 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**canvas-view.** The canvas view, with pages and notes as cards joined by arrows. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/canvas-view-dark.png))
+**canvas-view.** The canvas view, with pages and notes as cards joined by arrows. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/canvas-view-light.png))
 
-![The canvas view, with pages and notes as cards joined by arrows.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/canvas-view-light.png)
+![The canvas view, with pages and notes as cards joined by arrows.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/canvas-view-dark.png)
 
-**print-preview.** The print preview of a page, with the paper size and margins beside it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/print-preview-dark.png))
+**print-preview.** The print preview of a page, with the paper size and margins beside it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/print-preview-light.png))
 
-![The print preview of a page, with the paper size and margins beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/print-preview-light.png)
+![The print preview of a page, with the paper size and margins beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/print-preview-dark.png)
 
 ## Notebooks and navigation
 
@@ -658,69 +717,69 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**workspace.** Notebooks, pages, and a page of typed notes with a heading, a list, and a page link. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-dark.png))
+**workspace.** Notebooks, pages, and a page of typed notes with a heading, a list, and a page link. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-light.png))
 
-![Notebooks, pages, and a page of typed notes with a heading, a list, and a page link.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-light.png)
+![Notebooks, pages, and a page of typed notes with a heading, a list, and a page link.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-dark.png)
 
-**workspace-empty.** The empty state: no notebooks yet, and the desk by the window beside the page card. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-dark.png))
+**workspace-empty.** The empty state: no notebooks yet, and an open book and candle on the page card. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-light.png))
 
-![The empty state: no notebooks yet, and the desk by the window beside the page card.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-light.png)
+![The empty state: no notebooks yet, and an open book and candle on the page card.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/workspace-empty-dark.png)
 
-**home-screen.** The Home screen with recent pages, pinned pages, and what is coming up. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/home-screen-dark.png))
+**home-screen.** The Home screen with recent pages, pinned pages, and what is coming up. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/home-screen-light.png))
 
-![The Home screen with recent pages, pinned pages, and what is coming up.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/home-screen-light.png)
+![The Home screen with recent pages, pinned pages, and what is coming up.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/home-screen-dark.png)
 
-**title-bar-states.** The title bar with back and forward, the page path, the save status, and a running timer chip. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/title-bar-states-dark.png))
+**title-bar-states.** The title bar with back and forward, the page path, the save status, and a running timer chip. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/title-bar-states-light.png))
 
-![The title bar with back and forward, the page path, the save status, and a running timer chip.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/title-bar-states-light.png)
+![The title bar with back and forward, the page path, the save status, and a running timer chip.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/title-bar-states-dark.png)
 
-**page-tabs.** Three pages open as tabs in the strip above the page. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-tabs-dark.png))
+**page-tabs.** Three pages open as tabs in the strip above the page. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-tabs-light.png))
 
-![Three pages open as tabs in the strip above the page.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-tabs-light.png)
+![Three pages open as tabs in the strip above the page.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/page-tabs-dark.png)
 
-**compact-layout.** The compact layout of a narrow window, with the app bar and one pane at a time. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/compact-layout-dark.png))
+**compact-layout.** The compact layout of a narrow window, with the app bar and one pane at a time. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/compact-layout-light.png))
 
-![The compact layout of a narrow window, with the app bar and one pane at a time.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/compact-layout-light.png)
+![The compact layout of a narrow window, with the app bar and one pane at a time.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/compact-layout-dark.png)
 
-**focus-mode.** Focus mode, with the panes and the command bar hidden around the page. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/focus-mode-dark.png))
+**focus-mode.** Focus mode, with the panes and the command bar hidden around the page. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/focus-mode-light.png))
 
-![Focus mode, with the panes and the command bar hidden around the page.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/focus-mode-light.png)
+![Focus mode, with the panes and the command bar hidden around the page.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/focus-mode-dark.png)
 
-**quick-capture.** The Quick note window, a small window for jotting a note into a chosen section. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-dark.png))
+**quick-capture.** The Quick note window, which saves a note in Quick notes. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-light.png))
 
-![The Quick note window, a small window for jotting a note into a chosen section.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-light.png)
+![The Quick note window, which saves a note in Quick notes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quick-capture-dark.png)
 
-**tab-home.** The Home tab with the recording control and the formatting bar. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-dark.png))
+**tab-home.** The Home tab with the recording control and the formatting bar. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-light.png))
 
-![The Home tab with the recording control and the formatting bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-light.png)
+![The Home tab with the recording control and the formatting bar.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-home-dark.png)
 
-**tab-insert.** The Insert tab: link, code block, callout, divider, template, file, equation, and table. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-dark.png))
+**tab-insert.** The Insert tab: link, code block, callout, divider, template, file, equation, and table. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-light.png))
 
-![The Insert tab: link, code block, callout, divider, template, file, equation, and table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-light.png)
+![The Insert tab: link, code block, callout, divider, template, file, equation, and table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-insert-dark.png)
 
-**tab-draw.** The Draw tab: the tools, the pen slots, color, and width (1600 by 900). ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-draw-dark.png))
+**tab-draw.** The Draw tab: the tools, the pen slots, color, and width (1600 by 900). ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-draw-light.png))
 
-![The Draw tab: the tools, the pen slots, color, and width (1600 by 900).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-draw-light.png)
+![The Draw tab: the tools, the pen slots, color, and width (1600 by 900).](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-draw-dark.png)
 
-**tab-view.** The View tab: panes, page layout, paper, background, and focus mode. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-dark.png))
+**tab-view.** The View tab: panes, page layout, paper, background, and focus mode. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-light.png))
 
-![The View tab: panes, page layout, paper, background, and focus mode.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-light.png)
+![The View tab: panes, page layout, paper, background, and focus mode.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tab-view-dark.png)
 
-**collections.** A live collection of pages shown as a board, grouped by status. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/collections-dark.png))
+**collections.** A live collection of pages shown as a board, grouped by status. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/collections-light.png))
 
-![A live collection of pages shown as a board, grouped by status.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/collections-light.png)
+![A live collection of pages shown as a board, grouped by status.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/collections-dark.png)
 
-**daily-calendar.** The daily notes calendar, with today marked and buttons for the day, week, month, and year notes. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/daily-calendar-dark.png))
+**daily-calendar.** The daily notes calendar, with today marked and buttons for the day, week, month, and year notes. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/daily-calendar-light.png))
 
-![The daily notes calendar, with today marked and buttons for the day, week, month, and year notes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/daily-calendar-light.png)
+![The daily notes calendar, with today marked and buttons for the day, week, month, and year notes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/daily-calendar-dark.png)
 
-**trash.** Trash with two deleted pages and a Restore button for each. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/trash-dark.png))
+**trash.** Trash with two deleted pages and a Restore button for each. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/trash-light.png))
 
-![Trash with two deleted pages and a Restore button for each.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/trash-light.png)
+![Trash with two deleted pages and a Restore button for each.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/trash-dark.png)
 
-**palette.** The command palette over a page, with pages and commands. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/palette-dark.png))
+**palette.** The command palette over a page, with pages and commands. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/palette-light.png))
 
-![The command palette over a page, with pages and commands.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/palette-light.png)
+![The command palette over a page, with pages and commands.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/palette-dark.png)
 
 ## Search and links
 
@@ -795,25 +854,27 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**search.** The search panel with a result, the matched word in bold, and a preview. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/search-dark.png))
+**search.** The search panel with a result, the matched word in bold, and a preview. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/search-light.png))
 
-![The search panel with a result, the matched word in bold, and a preview.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/search-light.png)
+![The search panel with a result, the matched word in bold, and a preview.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/search-dark.png)
 
-**find-replace.** Find and replace on the page, with every match highlighted. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/find-replace-dark.png))
+**find-replace.** Find and replace on the page, with every match highlighted. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/find-replace-light.png))
 
-![Find and replace on the page, with every match highlighted.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/find-replace-light.png)
+![Find and replace on the page, with every match highlighted.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/find-replace-dark.png)
 
-**backlinks.** The linked pages pane, listing the page that links here. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/backlinks-dark.png))
+**backlinks.** The linked pages pane, listing the page that links here. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/backlinks-light.png))
 
-![The linked pages pane, listing the page that links here.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/backlinks-light.png)
+![The linked pages pane, listing the page that links here.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/backlinks-dark.png)
 
-**tags-pane.** The tagged lines pane, listing to-do and important lines with the page each is on. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-dark.png))
+<!-- checks-disable-next-line grammar: "to-do and important lines" is one phrase, not a list -->
+**tags-pane.** The tagged lines pane, listing to-do and important lines with the page each is on. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-light.png))
 
-![The tagged lines pane, listing to-do and important lines with the page each is on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-light.png)
+<!-- checks-disable-next-line grammar: "to-do and important lines" is one phrase, not a list -->
+![The tagged lines pane, listing to-do and important lines with the page each is on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tags-pane-dark.png)
 
-**graph-view.** The graph view, with pages as dots and their links as lines. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-view-dark.png))
+**graph-view.** The graph view, with pages as dots and their links as lines. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-view-light.png))
 
-![The graph view, with pages as dots and their links as lines.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-view-light.png)
+![The graph view, with pages as dots and their links as lines.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-view-dark.png)
 
 ## Audio and transcription
 
@@ -887,21 +948,21 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 ### Pictures
 
-**recording.** The recording options under the Record button. Nothing is recording. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-dark.png))
+**recording.** The recording options under the Record button. Nothing is recording. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-light.png))
 
-![The recording options under the Record button. Nothing is recording.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-light.png)
+![The recording options under the Record button. Nothing is recording.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-dark.png)
 
-**recording-block.** A recording block on a page, with its player, speed, and time-stamped notes beside it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-dark.png))
+**recording-block.** A recording block on a page, with its player, speed, and time-stamped notes beside it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-light.png))
 
-![A recording block on a page, with its player, speed, and time-stamped notes beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-light.png)
+![A recording block on a page, with its player, speed, and time-stamped notes beside it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/recording-block-dark.png)
 
-**transcript-block.** A transcript block with speaker names and time stamps under its recording. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/transcript-block-dark.png))
+**transcript-block.** A transcript block with speaker names and time stamps under its recording. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/transcript-block-light.png))
 
-![A transcript block with speaker names and time stamps under its recording.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/transcript-block-light.png)
+![A transcript block with speaker names and time stamps under its recording.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/transcript-block-dark.png)
 
-**settings-recording.** Recording: live captions, a transcript of every recording, formats, and the consent reminder. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-recording-dark.png))
+**settings-recording.** Recording: live captions, a transcript of every recording, formats, and the consent reminder. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-recording-light.png))
 
-![Recording: live captions, a transcript of every recording, formats, and the consent reminder.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-recording-light.png)
+![Recording: live captions, a transcript of every recording, formats, and the consent reminder.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-recording-dark.png)
 
 ## Math and homework
 
@@ -931,9 +992,9 @@ The app registers 778 commands and 47 tool windows. 24 of the windows are subjec
 
 A calculator window with seven tabs.
 
-**tool-calculator.** The scientific calculator after a unit conversion, with the answer and its Copy and Insert buttons. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-calculator-dark.png))
+**tool-calculator.** The scientific calculator after a unit conversion, with the answer and its Copy and Insert buttons. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-calculator-light.png))
 
-![The scientific calculator after a unit conversion, with the answer and its Copy and Insert buttons.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-calculator-light.png)
+![The scientific calculator after a unit conversion, with the answer and its Copy and Insert buttons.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-calculator-dark.png)
 
 Open it with the command "Open calculator".
 
@@ -969,9 +1030,9 @@ Open it with the command "Insert LaTeX" (Ctrl+Alt+X).
 
 One window with a tab for each solver, and each solver shows its worked steps.
 
-**solvers-integrals.** The Math solvers window on its integrals tab, with the worked steps. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-integrals-dark.png))
+**solvers-integrals.** The Math solvers window on its integrals tab, with the worked steps. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-integrals-light.png))
 
-![The Math solvers window on its integrals tab, with the worked steps.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-integrals-light.png)
+![The Math solvers window on its integrals tab, with the worked steps.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-integrals-dark.png)
 
 Open it with the command "Open Math solvers" (Ctrl+Alt+Shift+M).
 
@@ -1027,9 +1088,9 @@ Open it with the command "Open the symbol palette" (Ctrl+Alt+Shift+S).
 
 Converts length, area, volume, mass, temperature, speed, time, pressure, energy, power, angle, data size, force, frequency, density, torque, fuel economy (including liters per 100 km), electric current, voltage, and resistance.
 
-**unit-converter.** The unit converter with a length converted from meters to feet. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/unit-converter-dark.png))
+**unit-converter.** The unit converter with a length converted from meters to feet. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/unit-converter-light.png))
 
-![The unit converter with a length converted from meters to feet.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/unit-converter-light.png)
+![The unit converter with a length converted from meters to feet.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/unit-converter-dark.png)
 
 Open it with the command "Open the unit converter".
 
@@ -1063,41 +1124,41 @@ Open it with the command "Open vector tools".
 
 ### Pictures
 
-**study-tutor.** The Tutor panel giving the first of four hints on a worked line, without the answer. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-tutor-dark.png))
+**study-tutor.** The Tutor panel giving the first of four hints on a worked line, without the answer. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-tutor-light.png))
 
-![The Tutor panel giving the first of four hints on a worked line, without the answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-tutor-light.png)
+![The Tutor panel giving the first of four hints on a worked line, without the answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-tutor-dark.png)
 
-**step-checker.** Check my work on three lines of working, with the wrong line marked and the reason. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/step-checker-dark.png))
+**step-checker.** Check my work on three lines of working, with the wrong line marked and the reason. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/step-checker-light.png))
 
-![Check my work on three lines of working, with the wrong line marked and the reason.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/step-checker-light.png)
+![Check my work on three lines of working, with the wrong line marked and the reason.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/step-checker-dark.png)
 
-**math-graph.** An inline equation in a sentence and a graph block with its function. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-graph-dark.png))
+**math-graph.** An inline equation in a sentence and a graph block with its function. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-graph-light.png))
 
-![An inline equation in a sentence and a graph block with its function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-graph-light.png)
+![An inline equation in a sentence and a graph block with its function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-graph-dark.png)
 
-**calc-graphing.** The graphing calculator with two functions drawn, and a value read off the graph near where they cross. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-dark.png))
+**calc-graphing.** The graphing calculator with two functions drawn, and a value read off the graph near where they cross. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-light.png))
 
-![The graphing calculator with two functions drawn, and a value read off the graph near where they cross.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-light.png)
+![The graphing calculator with two functions drawn, and a value read off the graph near where they cross.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-dark.png)
 
-**calc-graphing-3d.** The 3D graphing calculator with a surface plotted from one function. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-3d-dark.png))
+**calc-graphing-3d.** The 3D graphing calculator with a surface plotted from one function. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-3d-light.png))
 
-![The 3D graphing calculator with a surface plotted from one function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-3d-light.png)
+![The 3D graphing calculator with a surface plotted from one function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/calc-graphing-3d-dark.png)
 
-**subject-statistics.** The Statistics tab of the calculator after summarizing six numbers. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/subject-statistics-dark.png))
+**subject-statistics.** The Statistics tab of the calculator after summarizing six numbers. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/subject-statistics-light.png))
 
-![The Statistics tab of the calculator after summarizing six numbers.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/subject-statistics-light.png)
+![The Statistics tab of the calculator after summarizing six numbers.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/subject-statistics-dark.png)
 
-**solvers-equations.** The Math solvers window on its differential equations tab, with the solution and its steps. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-equations-dark.png))
+**solvers-equations.** The Math solvers window on its differential equations tab, with the solution and its steps. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-equations-light.png))
 
-![The Math solvers window on its differential equations tab, with the solution and its steps.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-equations-light.png)
+![The Math solvers window on its differential equations tab, with the solution and its steps.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/solvers-equations-dark.png)
 
-**math-actions.** The math actions on an equation: a solved equation on the page, and the worked steps of a derivative inserted below an equation. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-actions-dark.png))
+**math-actions.** The math actions on an equation: a solved equation on the page, and the worked steps of a derivative inserted below an equation. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-actions-light.png))
 
-![The math actions on an equation: a solved equation on the page, and the worked steps of a derivative inserted below an equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-actions-light.png)
+![The math actions on an equation: a solved equation on the page, and the worked steps of a derivative inserted below an equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/math-actions-dark.png)
 
-**graph-3d.** A 3D graph block on a page, with a surface and its axes. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-3d-dark.png))
+**graph-3d.** A 3D graph block on a page, with a surface and its axes. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-3d-light.png))
 
-![A 3D graph block on a page, with a surface and its axes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-3d-light.png)
+![A 3D graph block on a page, with a surface and its axes.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/graph-3d-dark.png)
 
 ## Engineering kits
 
@@ -1116,9 +1177,9 @@ Open it with the command "Open vector tools".
 
 Standard atmosphere, compressible flow, nozzles, rocket nozzles, finite wings, performance and stability, potential flow, dynamic modes, jet engine cycles, and airfoils.
 
-**kit-aerospace.** The Aerospace kit on its standard atmosphere tab, with the values at one altitude. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-aerospace-dark.png))
+**kit-aerospace.** The Aerospace kit on its standard atmosphere tab, with the values at one altitude. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-aerospace-light.png))
 
-![The Aerospace kit on its standard atmosphere tab, with the values at one altitude.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-aerospace-light.png)
+![The Aerospace kit on its standard atmosphere tab, with the values at one altitude.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-aerospace-dark.png)
 
 Open it with the command "Open the aerospace tools".
 
@@ -1139,9 +1200,9 @@ Commands (10):
 
 Transients, a circuit simulator (DC, AC sweep, transient), op-amps and filters, semiconductors, instruments, AC power, power flow, data fitting, and energy.
 
-**kit-circuits.** The circuit simulator of the Circuits and energy kit, with a small circuit and its results. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png))
+**kit-circuits.** The circuit simulator of the Circuits and energy kit, with a small circuit and its results. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png))
 
-![The circuit simulator of the Circuits and energy kit, with a small circuit and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-light.png)
+![The circuit simulator of the Circuits and energy kit, with a small circuit and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-circuits-dark.png)
 
 Open it with the command "Open the circuits and energy tools".
 
@@ -1161,9 +1222,9 @@ Commands (9):
 
 Works structures, soils, foundations, water, transportation, material balances, and reactors.
 
-**kit-civil.** The Civil and chemical engineering kit on its hydrology and open channels tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-dark.png))
+**kit-civil.** The Civil and chemical engineering kit on its hydrology and open channels tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-light.png))
 
-![The Civil and chemical engineering kit on its hydrology and open channels tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-light.png)
+![The Civil and chemical engineering kit on its hydrology and open channels tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-civil-dark.png)
 
 Open it with the command "Civil and chemical engineering".
 
@@ -1187,9 +1248,9 @@ Also in this window:
 
 Tolerances and fits, machining, forming and joining, micro and nano fabrication, number representation, programming references, orthographic views, a memory tracer, and a drafting sheet.
 
-**kit-design.** The drafting sheet of the Design kit, with a title block. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-dark.png))
+**kit-design.** The drafting sheet of the Design kit, with a title block. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-light.png))
 
-![The drafting sheet of the Design kit, with a title block.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-light.png)
+![The drafting sheet of the Design kit, with a title block.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-dark.png)
 
 Open it with the command "Open the design tools".
 
@@ -1212,9 +1273,9 @@ Commands (12):
 
 System models, root locus, Bode and Nyquist, compensators and PID, state space, digital control, probability, Markov chains and queues, reliability, and Kalman filtering.
 
-**kit-control.** The Dynamics and control kit drawing a Bode plot for a transfer function. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-dark.png))
+**kit-control.** The Dynamics and control kit drawing a Bode plot for a transfer function. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-light.png))
 
-![The Dynamics and control kit drawing a Bode plot for a transfer function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-light.png)
+![The Dynamics and control kit drawing a Bode plot for a transfer function.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-control-dark.png)
 
 Open it with the command "Open the dynamics and control tools".
 
@@ -1235,9 +1296,9 @@ Commands (10):
 
 Series, complex analysis, systems of ODEs, Fourier series and boundary value problems, numerical methods, a matrix console, a linear algebra workbench, and vector calculus.
 
-**kit-engineering-math.** The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-dark.png))
+**kit-engineering-math.** The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-light.png))
 
-![The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-light.png)
+![The linear algebra workbench of the Engineering mathematics kit, with a matrix and its results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-engineering-math-dark.png)
 
 Open it with the command "Open the engineering mathematics tools".
 
@@ -1256,9 +1317,9 @@ Commands (8):
 
 Fluid statics and Bernoulli, pipe flow and pumps, dimensional analysis, viscous and external flow, conduction, fins, transient conduction, convection, heat exchangers, radiation, and water and air properties.
 
-**kit-fluid-heat.** The Fluid mechanics and heat transfer kit on its pipe flow and pumps tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-fluid-heat-dark.png))
+**kit-fluid-heat.** The Fluid mechanics and heat transfer kit on its pipe flow and pumps tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-fluid-heat-light.png))
 
-![The Fluid mechanics and heat transfer kit on its pipe flow and pumps tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-fluid-heat-light.png)
+![The Fluid mechanics and heat transfer kit on its pipe flow and pumps tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-fluid-heat-dark.png)
 
 Open it with the command "Open the fluid mechanics and heat transfer tools".
 
@@ -1281,9 +1342,9 @@ Commands (12):
 
 Linkages, cams, gears, compliant mechanisms, rigid-body dynamics, Lagrangian mechanics, 3D rotations, vibration, and robot arms.
 
-**kit-mechanisms.** The linkage analyzer of the Mechanisms and dynamics kit, with a four-bar linkage. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-mechanisms-dark.png))
+**kit-mechanisms.** The linkage analyzer of the Mechanisms and dynamics kit, with a four-bar linkage. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-mechanisms-light.png))
 
-![The linkage analyzer of the Mechanisms and dynamics kit, with a four-bar linkage.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-mechanisms-light.png)
+![The linkage analyzer of the Mechanisms and dynamics kit, with a four-bar linkage.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-mechanisms-dark.png)
 
 Open it with the command "Open the mechanisms and dynamics kit".
 
@@ -1305,9 +1366,9 @@ Commands (11):
 
 Works spectra, filters, sampling, body signals, sound, images, medical imaging, coding, and RF lines.
 
-**kit-signals.** The spectrum analyzer of the Signals and sound kit, with a signal and its spectrum. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-signals-dark.png))
+**kit-signals.** The spectrum analyzer of the Signals and sound kit, with a signal and its spectrum. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-signals-light.png))
 
-![The spectrum analyzer of the Signals and sound kit, with a signal and its spectrum.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-signals-light.png)
+![The spectrum analyzer of the Signals and sound kit, with a signal and its spectrum.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-signals-dark.png)
 
 Open it with the command "Open signals and sound tools".
 
@@ -1327,9 +1388,9 @@ Commands (9):
 
 Columns, stress and strain, sections, members, deflection, pressure vessels, thin-walled structures, composite laminates, tissues and joints, fatigue and machine elements, and a finite element workbench.
 
-**kit-solids-fem.** The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-dark.png))
+**kit-solids-fem.** The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-light.png))
 
-![The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-light.png)
+![The finite element workbench of the Solid mechanics kit, with a meshed part and its stresses.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-solids-fem-dark.png)
 
 Open it with the command "Open the solid mechanics tools".
 
@@ -1351,9 +1412,9 @@ Commands (11):
 
 Statistical thermodynamics, ideal gases, steam (IAPWS-IF97), psychrometrics, R-134a, steady-flow devices, cycles, real gases and mixtures, and combustion.
 
-**kit-thermo.** The Thermodynamics kit finding a state of water from two properties. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-dark.png))
+**kit-thermo.** The Thermodynamics kit finding a state of water from two properties. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-light.png))
 
-![The Thermodynamics kit finding a state of water from two properties.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-light.png)
+![The Thermodynamics kit finding a state of water from two properties.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-dark.png)
 
 Open it with the command "Open the thermodynamics kit".
 
@@ -1380,17 +1441,17 @@ Commands (9):
 
 ### Pictures
 
-**kit-thermo-cycles.** The Thermodynamics kit working a Rankine cycle, with its diagram and results. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-cycles-dark.png))
+**kit-thermo-cycles.** The Thermodynamics kit working a Rankine cycle, with its diagram and results. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-cycles-light.png))
 
-![The Thermodynamics kit working a Rankine cycle, with its diagram and results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-cycles-light.png)
+![The Thermodynamics kit working a Rankine cycle, with its diagram and results.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-thermo-cycles-dark.png)
 
-**engineering-beam.** The beam deflection tool of the solid mechanics kit, with its supports and loads. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png))
+**engineering-beam.** The beam deflection tool of the solid mechanics kit, with its supports and loads. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png))
 
-![The beam deflection tool of the solid mechanics kit, with its supports and loads.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-light.png)
+![The beam deflection tool of the solid mechanics kit, with its supports and loads.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/engineering-beam-dark.png)
 
-**kit-design-code.** The memory and pointer tracer of the Design kit, stepping through a short program. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-code-dark.png))
+**kit-design-code.** The memory and pointer tracer of the Design kit, stepping through a short program. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-code-light.png))
 
-![The memory and pointer tracer of the Design kit, stepping through a short program.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-code-light.png)
+![The memory and pointer tracer of the Design kit, stepping through a short program.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-design-code-dark.png)
 
 ## Subject and catalog kits
 
@@ -1417,9 +1478,9 @@ Commands (9):
 
 Works with sequences, cloning, proteins, alignments, trees, crosses, population genetics, and pedigrees.
 
-**kit-biology.** The Biology tools kit on its DNA and RNA sequences tab, with a sequence and its details. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-biology-dark.png))
+**kit-biology.** The Biology tools kit on its DNA and RNA sequences tab, with a sequence and its details. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-biology-light.png))
 
-![The Biology tools kit on its DNA and RNA sequences tab, with a sequence and its details.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-biology-light.png)
+![The Biology tools kit on its DNA and RNA sequences tab, with a sequence and its details.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-biology-dark.png)
 
 Open it with the command "Open the biology tools".
 
@@ -1438,9 +1499,9 @@ Commands (8):
 
 Type SMILES text or choose a starting structure, and see a skeletal formula with its formula and molar mass.
 
-**kit-chemistry-structure.** The chemical structure drawer of the Chemistry and materials kit, with a drawn molecule. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-dark.png))
+**kit-chemistry-structure.** The Chemical structures window drawing aspirin from SMILES. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-light.png))
 
-![The chemical structure drawer of the Chemistry and materials kit, with a drawn molecule.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-light.png)
+![The Chemical structures window drawing aspirin from SMILES.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-structure-dark.png)
 
 Open it with the command "Open the chemical structure drawer" (Ctrl+Alt+Z).
 
@@ -1448,9 +1509,9 @@ Open it with the command "Open the chemical structure drawer" (Ctrl+Alt+Z).
 
 Thermochemistry, equilibrium, acids and bases, electrochemistry, kinetics, solutions, crystals and diffraction, defects and diffusion, phase diagrams, and atoms and bonding.
 
-**kit-chemistry.** The chemistry calculators of the Chemistry and materials kit, with a balanced equation. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png))
+**kit-chemmat.** The Chemistry and materials kit on its chemical equilibrium tab, solving an ICE table. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-light.png))
 
-![The chemistry calculators of the Chemistry and materials kit, with a balanced equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png)
+![The Chemistry and materials kit on its chemical equilibrium tab, solving an ICE table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemmat-dark.png)
 
 Open it with the command "Open Chemistry and materials".
 
@@ -1471,15 +1532,19 @@ Commands (10):
 
 One window with six tabs: balancing, molar mass, stoichiometry, gas laws, solutions, and titration.
 
+**kit-chemistry.** The Chemistry calculators window balancing an equation. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-light.png))
+
+![The Chemistry calculators window balancing an equation.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-chemistry-dark.png)
+
 Open it with the command "Open the chemistry calculators" (Ctrl+Alt+Y).
 
 #### Earth sciences
 
 Nine tools for the atmosphere, climate, dating, structural geology, stratigraphy, air quality, seismology, geophysics, and the ocean.
 
-**kit-earth.** The Earth sciences kit on its atmospheric thermodynamics and soundings tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-dark.png))
+**kit-earth.** The Earth sciences kit on its atmospheric thermodynamics and soundings tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-light.png))
 
-![The Earth sciences kit on its atmospheric thermodynamics and soundings tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-light.png)
+![The Earth sciences kit on its atmospheric thermodynamics and soundings tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-earth-dark.png)
 
 Open it with the command "Open the earth sciences kit".
 
@@ -1499,9 +1564,9 @@ Commands (9):
 
 One window with 87 calculators in eight subjects (money over time, markets, firms, consumer choice, macroeconomics, measurement, accounting, investments).
 
-**kit-economics.** The Economics and finance kit on its markets and welfare tab, with supply and demand curves. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-economics-dark.png))
+**kit-economics.** The Economics and finance kit on its markets and welfare tab, with supply and demand curves. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-economics-light.png))
 
-![The Economics and finance kit on its markets and welfare tab, with supply and demand curves.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-economics-light.png)
+![The Economics and finance kit on its markets and welfare tab, with supply and demand curves.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-economics-dark.png)
 
 Open it with the command "Open economics and finance tools".
 
@@ -1520,9 +1585,9 @@ Tabs (8):
 
 Builds note frames, maps, timelines, calendars, scripts, linguistic structures, text analyses, and keys.
 
-**kit-humanities.** The map maker of the History, places, languages, and texts kit. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-humanities-dark.png))
+**kit-humanities.** The map maker of the History, places, languages, and texts kit. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-humanities-light.png))
 
-![The map maker of the History, places, languages, and texts kit.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-humanities-light.png)
+![The map maker of the History, places, languages, and texts kit.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-humanities-dark.png)
 
 Open it with the command "Open the history, places, languages, and texts kit".
 
@@ -1542,9 +1607,9 @@ Commands (9):
 
 Works physiology, neurons, drugs, curve fits, bench math, populations, models, and field sampling.
 
-**kit-life-science.** The Life science kit on its population dynamics tab, with a population curve. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-life-science-dark.png))
+**kit-life-science.** The Life science kit on its population dynamics tab, with a population curve. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-life-science-light.png))
 
-![The Life science kit on its population dynamics tab, with a population curve.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-life-science-light.png)
+![The Life science kit on its population dynamics tab, with a population curve.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-life-science-dark.png)
 
 Open it with the command "Open life science tools".
 
@@ -1564,9 +1629,9 @@ Commands (9):
 
 Works quantum wells, spin, atoms, molecules, solids, plasmas, stars, the sky, and cosmology.
 
-**kit-modern-physics.** The Modern physics and astronomy kit on its quantum wells and barriers tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-modern-physics-dark.png))
+**kit-modern-physics.** The Modern physics and astronomy kit on its quantum wells and barriers tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-modern-physics-light.png))
 
-![The Modern physics and astronomy kit on its quantum wells and barriers tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-modern-physics-light.png)
+![The Modern physics and astronomy kit on its quantum wells and barriers tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-modern-physics-dark.png)
 
 Open it with the command "Open the modern physics and astronomy tools".
 
@@ -1586,9 +1651,9 @@ Commands (9):
 
 Writes scores and works music theory, ear training, tuning, scripts, camera math, and studio math.
 
-**kit-music.** The Music, script, camera, and studio kit on its music theory tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-dark.png))
+**kit-music.** The Music, script, camera, and studio kit on its music theory tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-light.png))
 
-![The Music, script, camera, and studio kit on its music theory tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-light.png)
+![The Music, script, camera, and studio kit on its music theory tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-dark.png)
 
 Open it with the command "Open the music, script, camera, and studio tools".
 
@@ -1607,9 +1672,9 @@ Commands (8):
 
 Waves and sound, relativity, wave and geometric optics, nuclear science, spacecraft sizing, fields, and orbits and maneuvers.
 
-**kit-physics.** The Physics kit on its electric and magnetic fields tab, with field lines around two charges. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-physics-dark.png))
+**kit-physics.** The Physics kit on its electric and magnetic fields tab, with field lines around two charges. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-physics-light.png))
 
-![The Physics kit on its electric and magnetic fields tab, with field lines around two charges.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-physics-light.png)
+![The Physics kit on its electric and magnetic fields tab, with field lines around two charges.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-physics-dark.png)
 
 Open it with the command "Open physics tools".
 
@@ -1635,9 +1700,9 @@ Open it with the command "Open the steam, gas, and materials tables" (Ctrl+Alt+U
 
 Works signal detection, psychophysics, learning, choice, response times, observation, agreement, and scales.
 
-**kit-psychology.** The Psychology and behavior kit on its signal detection tab. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-psychology-dark.png))
+**kit-psychology.** The Psychology and behavior kit on its signal detection tab. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-psychology-light.png))
 
-![The Psychology and behavior kit on its signal detection tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-psychology-light.png)
+![The Psychology and behavior kit on its signal detection tab.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-psychology-dark.png)
 
 Open it with the command "Open the psychology and behavior tools".
 
@@ -1657,9 +1722,9 @@ Commands (9):
 
 Logic, automata, numbers and groups, digital logic, computer systems, algorithms, optimization, and games and voting, with worked steps.
 
-**kit-reasoning.** The logic workbench of the Reasoning kit, with a truth table. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-reasoning-dark.png))
+**kit-reasoning.** The logic workbench of the Reasoning kit, with a truth table. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-reasoning-light.png))
 
-![The logic workbench of the Reasoning kit, with a truth table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-reasoning-light.png)
+![The logic workbench of the Reasoning kit, with a truth table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-reasoning-dark.png)
 
 Open it with the command "Open the reasoning kit".
 
@@ -1678,9 +1743,9 @@ Commands (8):
 
 Fits regression, causal, survival, time-series, multivariate, machine learning, and spatial models.
 
-**kit-stat-models.** The Statistical models kit fitting a linear regression, with its fit statistics and coefficients. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-stat-models-dark.png))
+**kit-stat-models.** The Statistical models kit fitting a linear regression, with its fit statistics and coefficients. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-stat-models-light.png))
 
-![The Statistical models kit fitting a linear regression, with its fit statistics and coefficients.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-stat-models-light.png)
+![The Statistical models kit fitting a linear regression, with its fit statistics and coefficients.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-stat-models-dark.png)
 
 Open it with the command "Open the statistical models tools".
 
@@ -1703,9 +1768,9 @@ Also in this window:
 
 Describes data and runs tests, epidemiology, power, resampling, Bayesian updating, and sampling.
 
-**kit-statistics.** The Statistics kit describing a column of data, with its summary table. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-statistics-dark.png))
+**kit-statistics.** The Statistics kit describing a column of data, with its summary table. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-statistics-light.png))
 
-![The Statistics kit describing a column of data, with its summary table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-statistics-light.png)
+![The Statistics kit describing a column of data, with its summary table.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-statistics-dark.png)
 
 Open it with the command "Open the statistics kit".
 
@@ -1725,9 +1790,9 @@ Commands (11):
 
 ### Pictures
 
-**kit-music-score.** A score block on a page, with a short melody on the staff. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png))
+**kit-music-score.** A score block on a page, with a short melody on the staff. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png))
 
-![A score block on a page, with a short melody on the staff.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-light.png)
+![A score block on a page, with a short melody on the staff.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/kit-music-score-dark.png)
 
 ## Study tools
 
@@ -1759,9 +1824,9 @@ Commands (11):
 
 Keeps a list of sources for each notebook.
 
-**citations.** The Citations window with two sources and the bibliography style. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/citations-dark.png))
+**citations.** The Citations window with two sources and the bibliography style. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/citations-light.png))
 
-![The Citations window with two sources and the bibliography style.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/citations-light.png)
+![The Citations window with two sources and the bibliography style.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/citations-dark.png)
 
 Open it with the command "Open citations".
 
@@ -1769,9 +1834,9 @@ Open it with the command "Open citations".
 
 Select a word and press a shortcut, or type in the tool window, to see meanings, synonyms, and examples.
 
-**dictionary.** The dictionary window with a word's definitions and related words. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/dictionary-dark.png))
+**dictionary.** The dictionary window with a word's definitions and related words. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/dictionary-light.png))
 
-![The dictionary window with a word's definitions and related words.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/dictionary-light.png)
+![The dictionary window with a word's definitions and related words.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/dictionary-dark.png)
 
 Open it with the command "Open the dictionary".
 
@@ -1783,9 +1848,9 @@ Commands (1):
 
 Reviews the cards of your decks on a spaced-repetition schedule, and imports and exports decks.
 
-**flashcard-review.** A flashcard under review, with its answer shown and the buttons to rate it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/flashcard-review-dark.png))
+**flashcard-review.** A flashcard under review, with its answer shown and the buttons to rate it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/flashcard-review-light.png))
 
-![A flashcard under review, with its answer shown and the buttons to rate it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/flashcard-review-light.png)
+![A flashcard under review, with its answer shown and the buttons to rate it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/flashcard-review-dark.png)
 
 Open it with the command "Open flashcards".
 
@@ -1793,9 +1858,9 @@ Open it with the command "Open flashcards".
 
 Makes an exam-style paper from a page, a section, or a notebook, with several kinds of questions, marks, and an optional timer.
 
-**practice-exam.** A practice exam made from a page, with its questions ready to answer. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-dark.png))
+**practice-exam.** A practice exam made from a page, with its questions ready to answer. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-light.png))
 
-![A practice exam made from a page, with its questions ready to answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-light.png)
+![A practice exam made from a page, with its questions ready to answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-dark.png)
 
 Open it with the command "Open practice exams".
 
@@ -1803,9 +1868,9 @@ Open it with the command "Open practice exams".
 
 A periodic table you can move through with the keys, with a card of facts for each element to insert on the page.
 
-**reference-tables.** The reference tables window with a table of standard values. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/reference-tables-dark.png))
+**reference-tables.** The reference tables window with a table of standard values. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/reference-tables-light.png))
 
-![The reference tables window with a table of standard values.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/reference-tables-light.png)
+![The reference tables window with a table of standard values.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/reference-tables-dark.png)
 
 Open it with the command "Open the reference tables".
 
@@ -1813,9 +1878,9 @@ Open it with the command "Open the reference tables".
 
 Three kinds: a countdown, a stopwatch with laps, and a focus timer with work and break lengths the person sets, such as 25 and 5 minutes.
 
-**tool-timer.** The timers window with a countdown running. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-timer-dark.png))
+**tool-timer.** The timers window with a countdown running. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-timer-light.png))
 
-![The timers window with a countdown running.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-timer-light.png)
+![The timers window with a countdown running.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-timer-dark.png)
 
 Open it with the command "Open timers".
 
@@ -1823,9 +1888,9 @@ Open it with the command "Open timers".
 
 Any checkbox or tagged line can have a due date, typed in plain words such as "Fri 5 PM", "tomorrow", or "Dec 3".
 
-**tool-upcoming.** The Upcoming window for tasks and due dates. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-upcoming-dark.png))
+**tool-upcoming.** The Upcoming window for tasks and due dates. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-upcoming-light.png))
 
-![The Upcoming window for tasks and due dates.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-upcoming-light.png)
+![The Upcoming window for tasks and due dates.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/tool-upcoming-dark.png)
 
 Open it with the command "Open upcoming".
 
@@ -1855,17 +1920,17 @@ Open it with the command "Open upcoming".
 
 ### Pictures
 
-**study-flashcards.** The Flashcards window, with cards made from three typed lines. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-flashcards-dark.png))
+**study-flashcards.** The Flashcards window, with cards made from three typed lines. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-flashcards-light.png))
 
-![The Flashcards window, with cards made from three typed lines.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-flashcards-light.png)
+![The Flashcards window, with cards made from three typed lines.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/study-flashcards-dark.png)
 
-**quiz-block.** A quiz block on a page, with one answer chosen and its feedback. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quiz-block-dark.png))
+**quiz-block.** A quiz block on a page, with one answer chosen and its feedback. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quiz-block-light.png))
 
-![A quiz block on a page, with one answer chosen and its feedback.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quiz-block-light.png)
+![A quiz block on a page, with one answer chosen and its feedback.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/quiz-block-dark.png)
 
-**practice-exam-results.** The marked results of a practice exam, with the score and each question's answer. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-results-dark.png))
+**practice-exam-results.** The marked results of a practice exam, with the score and each question's answer. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-results-light.png))
 
-![The marked results of a practice exam, with the score and each question's answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-results-light.png)
+![The marked results of a practice exam, with the score and each question's answer.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/practice-exam-results-dark.png)
 
 ## On-device intelligence
 
@@ -1891,27 +1956,48 @@ Open it with the command "Open upcoming".
 - **Action items and chapters.** After transcription, "Find action items" lists tasks and decisions.
 - **Translate on this device.** Translates a selection, a page, or a transcript into another language and puts the translation beside or below the original, never over it.
 
+### Commands
+
+| Command | What it does | Default keys |
+| --- | --- | --- |
+| Copy text from image | Copies the text in the selected image, read on this device. |  |
+| Summarize this page | Writes a short summary of the page on this device. |  |
+| Convert handwriting to text | Turns the selected handwriting into typed text and keeps the ink. |  |
+| Dictate | Types what you say into the page, transcribed on this device. | Ctrl+Alt+V |
+| Convert handwriting to math | Turns handwritten math into a typed equation. |  |
+| Translate | Translates what is on the page and adds the translation below it. |  |
+| Edit custom vocabulary | Edits the names and terms that the transcriber should prefer. |  |
+| Show background work | Shows what OpenNote is doing in the background, in plain words. |  |
+| Find by meaning | Finds pages by what they mean, not only by the words in them. |  |
+| Show related pages | Lists the pages that are about the same things as this one. |  |
+| Ask your notes | Answers a question from your own notes and shows where each answer comes from. |  |
+| Proofread | Suggests fixes for spelling and grammar in the selected text. |  |
+| Rewrite in plain words | Suggests the selected text in plainer words. |  |
+| Shorten | Suggests a shorter version of the selected text. |  |
+| Make a list | Suggests the selected text as a list. |  |
+| Tidy structure | Suggests headings and paragraphs for the selected text. |  |
+
 ### Pictures
 
-**setup-intelligence.** Step 4: on-device intelligence, with Not now selected. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-dark.png))
+**setup-intelligence.** Step 4: on-device intelligence, with Not now selected. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-light.png))
 
-![Step 4: on-device intelligence, with Not now selected.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-light.png)
+![Step 4: on-device intelligence, with Not now selected.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-intelligence-dark.png)
 
-**writing-tools.** The writing tools on a selected paragraph, with a suggested change to accept or reject. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/writing-tools-dark.png))
+**writing-tools.** The writing tools on a selected paragraph, with a suggested change to accept or reject. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/writing-tools-light.png))
 
-![The writing tools on a selected paragraph, with a suggested change to accept or reject.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/writing-tools-light.png)
+![The writing tools on a selected paragraph, with a suggested change to accept or reject.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/writing-tools-dark.png)
 
-**speech-model.** The speech model in Settings, with its size shown before anything is downloaded. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/speech-model-dark.png))
+**speech-model.** The speech model in Settings, with its size shown before anything is downloaded. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/speech-model-light.png))
 
-![The speech model in Settings, with its size shown before anything is downloaded.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/speech-model-light.png)
+![The speech model in Settings, with its size shown before anything is downloaded.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/speech-model-dark.png)
 
-**translate.** The Translate window, with the language pack and its size shown before anything is downloaded. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/translate-dark.png))
+**translate.** The Translate window, with the language pack and its size shown before anything is downloaded. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/translate-light.png))
 
-![The Translate window, with the language pack and its size shown before anything is downloaded.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/translate-light.png)
+![The Translate window, with the language pack and its size shown before anything is downloaded.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/translate-dark.png)
 
-**settings-intelligence.** On-device intelligence: every feature off, each marked as running on this device. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-dark.png))
+**settings-intelligence.** On-device intelligence: every feature off, each marked as running on this device. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-light.png))
 
-![On-device intelligence: every feature off, each marked as running on this device.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-light.png)
+![On-device intelligence: every feature off, each marked as running on this device.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-intelligence-dark.png)
 
 ## Import and export
 
@@ -1972,21 +2058,21 @@ Open it with the command "Open upcoming".
 
 ### Pictures
 
-**import.** The Import notes dialog before a file is chosen, with the supported sources. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-dark.png))
+**import.** The Import notes dialog before a file is chosen, with the supported sources. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-light.png))
 
-![The Import notes dialog before a file is chosen, with the supported sources.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-light.png)
+![The Import notes dialog before a file is chosen, with the supported sources.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-dark.png)
 
-**import-review.** The review after choosing a file: what comes over and what does not. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-dark.png))
+**import-review.** The review after choosing a file: what comes over and what does not. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-light.png))
 
-![The review after choosing a file: what comes over and what does not.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-light.png)
+![The review after choosing a file: what comes over and what does not.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/import-review-dark.png)
 
-**export.** The Export dialog with a section and the Word document format chosen. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-dark.png))
+**export.** The Export dialog with a section and the Word document format chosen. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-light.png))
 
-![The Export dialog with a section and the Word document format chosen.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-light.png)
+![The Export dialog with a section and the Word document format chosen.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/export-dark.png)
 
-**pdf-import.** A PDF inserted as locked page pictures to write on. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/pdf-import-dark.png))
+**pdf-import.** A PDF inserted as locked page pictures to write on. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/pdf-import-light.png))
 
-![A PDF inserted as locked page pictures to write on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/pdf-import-light.png)
+![A PDF inserted as locked page pictures to write on.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/pdf-import-dark.png)
 
 ## Sync and connectors
 
@@ -2071,17 +2157,17 @@ Open it with the command "Open upcoming".
 
 ### Pictures
 
-**sync-settings.** Settings, then Sync: step 1 of 4, choosing where sync keeps its encrypted data. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/sync-settings-dark.png))
+**sync-settings.** Settings, then Sync: step 1 of 4, choosing where sync keeps its encrypted data. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/sync-settings-light.png))
 
-![Settings, then Sync: step 1 of 4, choosing where sync keeps its encrypted data.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/sync-settings-light.png)
+![Settings, then Sync: step 1 of 4, choosing where sync keeps its encrypted data.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/sync-settings-dark.png)
 
-**connector-prompt.** A connector card after Connect, stopped at the sign-in step with nothing sent yet. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/connector-prompt-dark.png))
+**connector-prompt.** A connector card after Connect, stopped at the sign-in step with nothing sent yet. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/connector-prompt-light.png))
 
-![A connector card after Connect, stopped at the sign-in step with nothing sent yet.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/connector-prompt-light.png)
+![A connector card after Connect, stopped at the sign-in step with nothing sent yet.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/connector-prompt-dark.png)
 
-**settings-connectors.** Connectors: accounts that some features use, each saying "Needs setup". ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-connectors-dark.png))
+**settings-connectors.** Connectors: accounts that some features use, each saying "Needs setup". ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-connectors-light.png))
 
-![Connectors: accounts that some features use, each saying "Needs setup".](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-connectors-light.png)
+![Connectors: accounts that some features use, each saying "Needs setup".](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-connectors-dark.png)
 
 ## Protection and privacy
 
@@ -2121,17 +2207,17 @@ Open it with the command "Open upcoming".
 
 ### Pictures
 
-**protected-section.** A password-protected section after it locks, with the Unlock section button. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/protected-section-dark.png))
+**protected-section.** A password-protected section after it locks, with the Unlock section button. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/protected-section-light.png))
 
-![A password-protected section after it locks, with the Unlock section button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/protected-section-light.png)
+![A password-protected section after it locks, with the Unlock section button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/protected-section-dark.png)
 
-**settings-privacy.** Privacy: work offline and a plain list of every network use. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-privacy-dark.png))
+**settings-privacy.** Privacy: work offline and a plain list of every network use. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-privacy-light.png))
 
-![Privacy: work offline and a plain list of every network use.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-privacy-light.png)
+![Privacy: work offline and a plain list of every network use.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-privacy-dark.png)
 
-**settings-app-permissions.** App permissions: the local API and the apps allowed to use it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-app-permissions-dark.png))
+**settings-app-permissions.** App permissions: the local API and the apps allowed to use it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-app-permissions-light.png))
 
-![App permissions: the local API and the apps allowed to use it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-app-permissions-light.png)
+![App permissions: the local API and the apps allowed to use it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-app-permissions-dark.png)
 
 ## Settings and accessibility
 
@@ -2208,73 +2294,73 @@ Open it with the command "Open upcoming".
 
 ### Pictures
 
-**setup-welcome.** Step 1 of 7: the welcome desk by the window. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-welcome-dark.png))
+**setup-welcome.** Step 1 of 7: the welcome desk by the window. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-welcome-light.png))
 
-![Step 1 of 7: the welcome desk by the window.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-welcome-light.png)
+![Step 1 of 7: the welcome desk by the window.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-welcome-dark.png)
 
-**setup-look.** Step 2: the Light, Dark, and Match Windows preview cards. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-dark.png))
+**setup-look.** Step 2: the Light, Dark, and Match Windows preview cards. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-light.png))
 
-![Step 2: the Light, Dark, and Match Windows preview cards.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-light.png)
+![Step 2: the Light, Dark, and Match Windows preview cards.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-look-dark.png)
 
-**setup-language.** Step 3: the language and spelling choice, with American English as the default. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-language-dark.png))
+**setup-language.** Step 3: the language and spelling choice, with American English as the default. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-language-light.png))
 
-![Step 3: the language and spelling choice, with American English as the default.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-language-light.png)
+![Step 3: the language and spelling choice, with American English as the default.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-language-dark.png)
 
-**setup-keys-and-pen.** Step 5: the shortcut set and the pen top button. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-keys-and-pen-dark.png))
+**setup-keys-and-pen.** Step 5: the shortcut set and the pen top button. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-keys-and-pen-light.png))
 
-![Step 5: the shortcut set and the pen top button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-keys-and-pen-light.png)
+![Step 5: the shortcut set and the pen top button.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-keys-and-pen-dark.png)
 
-**setup-storage.** Step 6: the notes folder and the first notebook. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-storage-dark.png))
+**setup-storage.** Step 6: the notes folder and the first notebook. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-storage-light.png))
 
-![Step 6: the notes folder and the first notebook.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-storage-light.png)
+![Step 6: the notes folder and the first notebook.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-storage-dark.png)
 
-**setup-import.** Step 7: bringing in notes from another app. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-import-dark.png))
+**setup-import.** Step 7: bringing in notes from another app. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-import-light.png))
 
-![Step 7: bringing in notes from another app.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-import-light.png)
+![Step 7: bringing in notes from another app.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-import-dark.png)
 
-**settings-general.** General: the notes folder and start-up. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-general-dark.png))
+**settings-general.** General: the notes folder and start-up. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-general-light.png))
 
-![General: the notes folder and start-up.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-general-light.png)
+![General: the notes folder and start-up.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-general-dark.png)
 
-**settings-appearance.** Appearance: theme cards, page color, text size, and interface size. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-dark.png))
+**settings-appearance.** Appearance: theme cards, page color, text size, and interface size. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-light.png))
 
-![Appearance: theme cards, page color, text size, and interface size.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-light.png)
+![Appearance: theme cards, page color, text size, and interface size.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-dark.png)
 
-**settings-language.** Language: the language and spelling choices, with American English as the default. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-language-dark.png))
+**settings-language.** Language: the language and spelling choices, with American English as the default. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-language-light.png))
 
-![Language: the language and spelling choices, with American English as the default.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-language-light.png)
+![Language: the language and spelling choices, with American English as the default.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-language-dark.png)
 
-**settings-editing.** Editing: Markdown shortcuts, the slash menu, and AutoCorrect. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-editing-dark.png))
+**settings-editing.** Editing: Markdown shortcuts, the slash menu, and AutoCorrect. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-editing-light.png))
 
-![Editing: Markdown shortcuts, the slash menu, and AutoCorrect.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-editing-light.png)
+![Editing: Markdown shortcuts, the slash menu, and AutoCorrect.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-editing-dark.png)
 
-**settings-storage.** Storage and backups: backups and the notebooks that cannot be found. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-storage-dark.png))
+**settings-storage.** Storage and backups: backups and the notebooks that cannot be found. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-storage-light.png))
 
-![Storage and backups: backups and the notebooks that cannot be found.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-storage-light.png)
+![Storage and backups: backups and the notebooks that cannot be found.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-storage-dark.png)
 
-**settings-updates.** Updates: the update channel, checking for updates, and going back to the last version. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-updates-dark.png))
+**settings-updates.** Updates: the update channel, checking for updates, and going back to the last version. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-updates-light.png))
 
-![Updates: the update channel, checking for updates, and going back to the last version.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-updates-light.png)
+![Updates: the update channel, checking for updates, and going back to the last version.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-updates-dark.png)
 
-**settings-windows.** Windows and power: quick capture and its shortcut. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-windows-dark.png))
+**settings-windows.** Windows and power: quick capture and its shortcut. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-windows-light.png))
 
-![Windows and power: quick capture and its shortcut.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-windows-light.png)
+![Windows and power: quick capture and its shortcut.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-windows-dark.png)
 
-**settings-help.** Help: this copy of OpenNote and the ways to get help. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-help-dark.png))
+**settings-help.** Help: this copy of OpenNote and the ways to get help. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-help-light.png))
 
-![Help: this copy of OpenNote and the ways to get help.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-help-light.png)
+![Help: this copy of OpenNote and the ways to get help.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-help-dark.png)
 
-**settings-shortcuts.** Shortcuts: the two sets and the list of commands to change. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-shortcuts-dark.png))
+**settings-shortcuts.** Shortcuts: the two sets and the list of commands to change. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-shortcuts-light.png))
 
-![Shortcuts: the two sets and the list of commands to change.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-shortcuts-light.png)
+![Shortcuts: the two sets and the list of commands to change.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-shortcuts-dark.png)
 
-**settings-about.** About: version, channel, license, and the window drawing. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-about-dark.png))
+**settings-about.** About: version, channel, license, and the window drawing. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-about-light.png))
 
-![About: version, channel, license, and the window drawing.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-about-light.png)
+![About: version, channel, license, and the window drawing.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-about-dark.png)
 
-**accessibility-checker.** The accessibility checker's report on a page, with each problem and how to fix it. ([dark](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/accessibility-checker-dark.png))
+**accessibility-checker.** The accessibility checker's report on a page, with each problem and how to fix it. ([light](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/accessibility-checker-light.png))
 
-![The accessibility checker's report on a page, with each problem and how to fix it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/accessibility-checker-light.png)
+![The accessibility checker's report on a page, with each problem and how to fix it.](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/accessibility-checker-dark.png)
 
 ## Platforms
 
