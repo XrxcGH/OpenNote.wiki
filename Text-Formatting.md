@@ -54,6 +54,18 @@ Behind the `text.ruler` flag. Turn it on from the View tab.
 - Keyboard: arrow keys move a marker by 1/16 inch. Delete removes a tab stop.
 - Right-to-left paragraphs show a mirrored ruler.
 
+## Comments and suggestions
+
+Behind the `text.review` flag, which is off in this build.
+
+- **Comments.** Select text, or put the caret on a word, then press Comment in the Insert tab. The Comments pane lists every comment. Reply, resolve, reopen, or delete one there. Previous and Next comment move through the page in reading order.
+- **Suggesting.** Turn on Track changes (Ctrl+Shift+E). Typed text shows as an insertion, and deleted text stays as a deletion, until someone accepts or rejects it.
+- **Accept or reject.** In the Review tab, accept or reject one change, all changes, or all changes by one author.
+- **Markup.** Simple shows a quiet bar at each insertion. All shows every change. No markup hides them.
+- **Compare.** Compare shows formatting changes, such as bold added to a word.
+
+Not tracked yet: paragraph splits and joins, paragraph formatting in suggestions, table cells, and code blocks.
+
 ## Known limits
 
 - The Home bar is one row. Narrow windows move some buttons to More.

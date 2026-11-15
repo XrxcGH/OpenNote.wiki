@@ -30,8 +30,26 @@ Each run starts in a sandbox of its own, on this device, and works offline.
 - A function that calls itself without end stops with a stack overflow error.
 - Nothing is kept from one run to the next. The page saves the code, not the output.
 
+## Code studio runtimes
+
+The code studio has runtimes for more than one engine. Each one runs in the same sandbox as a cell.
+
+- **Quick Python** is MicroPython, as above.
+- **Full Python** is CPython 3.14 (Pyodide), with the standard library. It loads from the app's own pack, not from the internet. Its code cannot reach JavaScript or the app. Imports and project files work inside the project folder only.
+- **JavaScript and TypeScript** run in QuickJS. TypeScript types are removed before the run. A project can mix `.js` and `.ts` files and import between them. Modules come from the project folder only, and bare package names are not available.
+- **Tests.** JavaScript and TypeScript runs can use a Jest-style `describe`, `it`, and `expect`. Each test shows as pass, fail, or error, with the line of the failing check.
+- **Random numbers** can take a seed, so a run gives the same numbers each time.
+
+## Editor help
+
+The code editor checks your code as you type, and offers help without a model.
+
+- **Errors and warnings.** Brackets that do not match, and a Python header with no colon, are marked at once. Python, JavaScript, TypeScript, C, C++, Lua, and other languages get checks for names that are not defined, unused names, and some common mistakes.
+- **Completion.** Type a few letters, or press Alt+\ to ask for the list. The list has names from the scope you are in, members after a dot, keywords, snippets, and words in the file. Recent picks rank higher.
+- **Ghost text.** A gray line shows the likely next line, for example a repeated pattern, a counted loop, or a `__main__` guard. Press Ctrl+Tab to accept it. Keep typing to ignore it.
+
 ## In exports and other apps
 
 A code cell exports as a code block with its language, in Markdown, PDF, and web page exports. Search finds the code.
 
-Code cells are built and have been checked by automated tests only.
+Code studio runtimes and editor help are built and have been checked by automated tests. Full Python and the JavaScript runtimes have not yet been tried by hand in the built app.

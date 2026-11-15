@@ -2,6 +2,14 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 14, 2026: Code studio runtimes, comments, and suggestions
+
+Code cells get more engines. Quick Python is MicroPython. Full Python is CPython 3.14 from the app's pack. JavaScript and TypeScript run in QuickJS, with modules inside the project folder. Each run stays in its own sandbox with no network. Code cells also get error marks as you type, completion without a model, and ghost text. The full list is in [Code cells](Code-Cells).
+
+Text gets comments, suggestions, and markup views. They are behind the Review flag, which is still off. The steps are in [Text formatting](Text-Formatting).
+
+The train merge is [PR #210](https://github.com/XrxcGH/OpenNote/pull/210). The new engines and review tools are checked by automated tests. Nobody has tried them by hand in the built app yet.
+
 ## Nov 14, 2026: Word-level text tools
 
 Text editing now has the common Word tools: a Home tab with font, paragraph, style, and find groups; a Format pane with every text and paragraph field; language and spelling per range; a ruler with indent and tab markers; and right-to-left paragraphs. The Format pane, language, and ruler are behind flags that are still off. The full list is in [Text formatting](Text-Formatting).
