@@ -18,6 +18,7 @@
 - [Code cells](Code-Cells)
 - [Document structure](Document-Structure)
 - [Language and spelling](Language-and-Spelling)
+- [Text formatting](Text-Formatting)
 
 ### Tool families
 

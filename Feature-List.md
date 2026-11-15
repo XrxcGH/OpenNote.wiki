@@ -6,7 +6,7 @@ The app registers 880 commands and 47 tool windows. 24 of the windows are subjec
 
 ## Where to read how it works
 
-- Write: [Typed notes](Typed-Notes), [Tables and charts](Tables-and-Charts), [Code cells](Code-Cells), [Document structure](Document-Structure), [Language and spelling](Language-and-Spelling), [Math and study tools](Math-and-Study-Tools).
+- Write: [Typed notes](Typed-Notes), [Tables and charts](Tables-and-Charts), [Code cells](Code-Cells), [Document structure](Document-Structure), [Language and spelling](Language-and-Spelling), [Text formatting](Text-Formatting), [Math and study tools](Math-and-Study-Tools).
 - Draw: [Ink and drawing](Ink-and-Drawing), [My handwriting](My-Handwriting), [Page views, printing, and PDF](Page-Views-Printing-and-PDF).
 - Tool families: [Math solvers and graphs](Math-Solvers-and-Graphs), [Homework tools](Homework-Tools), [Study tools](Productivity-and-Study-Tools), [Subject tool kits](Subject-Tool-Kits), [Engineering tools](Engineering-Tools), [Science kits](Science-Kits), [Statistics and models](Statistics-and-Models), [Psychology and behavior](Psychology-and-Behavior), [Economics and finance](Economics-and-Finance), [Humanities and languages](Humanities-and-Languages), [Music, script, and studio](Music-Script-and-Studio), [Signals and sound](Signals-and-Sound).
 - Organize and find: [Notebooks, sections, and pages](Notebooks-Sections-and-Pages), [The title bar and workspace](Title-Bar-and-Workspace), [Search and links](Search-and-Links).

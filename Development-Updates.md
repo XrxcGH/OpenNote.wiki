@@ -2,6 +2,10 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 14, 2026: Word-level text tools
+
+Text editing now has the common Word tools: a Home tab with font, paragraph, style, and find groups; a Format pane with every text and paragraph field; language and spelling per range; a ruler with indent and tab markers; and right-to-left paragraphs. The Format pane, language, and ruler are behind flags that are still off. The full list is in [Text formatting](Text-Formatting).
+
 ## Nov 1, 2026: Beta 8 and real pictures
 
 Beta 8 is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray. The full list is in [Release notes for Beta 8](Release-Notes-Beta-8).
