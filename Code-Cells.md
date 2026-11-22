@@ -53,3 +53,24 @@ The code editor checks your code as you type, and offers help without a model.
 A code cell exports as a code block with its language, in Markdown, PDF, and web page exports. Search finds the code.
 
 Code studio runtimes and editor help are built and have been checked by automated tests. Full Python and the JavaScript runtimes have not yet been tried by hand in the built app.
+
+## C and C++
+
+C and C++ run through a compiler pack in the app. Each program is compiled to WebAssembly and runs in the same sandbox as the other cells.
+
+- C uses the C17 standard. C++ uses C++20 with the standard library.
+- Compile steps show in the console, followed by the program output.
+- Compile errors show as marks on the matching line.
+- C++ is built without exceptions. A `throw` or `try` gives a compile error.
+- A program reads only its project folder. It cannot reach other files on your computer or the network.
+
+## Code studio window
+
+The code studio is a tool window with a full project editor. Open it from the Tools menu, or with the Code studio command in Ctrl+K.
+
+- Toolbar: pick a project, a language, and a runtime. Run, Stop, Restart, and Run tests are here. Snippets and examples start a new project.
+- Files: a file tree, or a tab strip when the window is narrow. Changed files show a dirty mark.
+- Bottom panel: Console, Problems, Tests, and Files. The console takes input and shows colors from the program. Click a file and line to open it.
+- Problems are grouped by file, with counts. The status bar shows the line, the column, the runtime, and the completion engine.
+- Pop out: a studio in its own window edits the same project as the main window.
+- Settings: indents per language, suggestions, the time and memory limits, and compiler flags for C and C++.

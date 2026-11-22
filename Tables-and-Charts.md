@@ -59,3 +59,12 @@ A number can have a unit, such as 12.5 kg. When all the numbers in a column shar
 ## Saved views
 
 In the Data menu under a table, choose Saved views, then Save filters and sort as a view. Pick a view later to see the same rows in the same order. Each table keeps its own views.
+
+## Financial functions
+
+Tables have 55 financial functions. They cover time value of money, depreciation, bonds, Treasury bills, and odd first and last coupon periods. Examples are PV, FV, PMT, NPV, IRR, XIRR, PRICE, YIELD, and DDB.
+
+- Day-count bases 0 to 4 are supported, as in the common spreadsheet apps.
+- Rate functions such as IRR, RATE, and XIRR start from the guess you give. If the first try fails, the app scans for a root near that guess.
+- The finance code loads when you first use one of these functions. Until it loads, the cell shows #BUSY! and then the answer.
+- A few results can differ from the reference apps in the last digits. For example, ODDLPRICE follows the documented formula.

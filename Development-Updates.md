@@ -2,6 +2,14 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 22, 2026: Finance functions, C and C++, and the code studio window
+
+Tables get 55 financial functions, from PV and PMT to bonds, depreciation, and Treasury bills. They load when first used, so the start-up time does not change. The list is in [Tables and charts](Tables-and-Charts).
+
+Code cells run C17 and C++20 programs. Compile steps and errors show in the console and on the line. The C++ build has no exceptions. The details are in [Code cells](Code-Cells).
+
+The code studio is a tool window with a project tree, a console, a problems list, and settings. It can pop out into its own window. Nobody has tried the new tools by hand in the built app yet.
+
 ## Nov 14, 2026: Code studio runtimes, comments, and suggestions
 
 Code cells get more engines. Quick Python is MicroPython. Full Python is CPython 3.14 from the app's pack. JavaScript and TypeScript run in QuickJS, with modules inside the project folder. Each run stays in its own sandbox with no network. Code cells also get error marks as you type, completion without a model, and ghost text. The full list is in [Code cells](Code-Cells).
