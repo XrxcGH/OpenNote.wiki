@@ -2,6 +2,18 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 23, 2026: Code fixes, a tests panel, and code cell upgrades
+
+Code cells get quick fixes and short explanations for common errors. Press Ctrl+. on a line with a problem. The details are in [Code cells](Code-Cells#quick-fixes-and-explanations).
+
+A Tests panel finds the tests in your code and runs them one at a time, all, or only the failed ones. It works for Python, JavaScript, TypeScript, C, and C++. See [Code cells](Code-Cells#tests-panel).
+
+Code cells can open in the code studio as a project. See [Code cells](Code-Cells#open-a-code-cell-in-the-code-studio).
+
+The Find bar can search by bold and italic formatting. See [Text formatting](Text-Formatting#find-with-format).
+
+Nobody has tried the new tools by hand in the built app yet.
+
 ## Nov 22, 2026: Finance functions, C and C++, and the code studio window
 
 Tables get 55 financial functions, from PV and PMT to bonds, depreciation, and Treasury bills. They load when first used, so the start-up time does not change. The list is in [Tables and charts](Tables-and-Charts).

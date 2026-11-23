@@ -74,3 +74,22 @@ The code studio is a tool window with a full project editor. Open it from the To
 - Problems are grouped by file, with counts. The status bar shows the line, the column, the runtime, and the completion engine.
 - Pop out: a studio in its own window edits the same project as the main window.
 - Settings: indents per language, suggestions, the time and memory limits, and compiler flags for C and C++.
+
+## Quick fixes and explanations
+
+When a line has a problem, the problems list offers quick fixes. Press Ctrl+. on the line to open them, or Alt+Enter in the Docs key set. Quick fixes cover typos with a "did you mean" hint, missing imports, unclosed brackets, indent, a missing colon or semicolon, `=` used for `==`, and "fix all" for the file.
+
+The Explain action gives a short plain-language note for a line. It covers Python, JavaScript, C, SQLite, and Lua errors.
+
+## Tests panel
+
+The Tests panel finds the tests in your code and lists them by class or describe block. Run all, Run one, or Run failed. Each result shows a text status with its icon, plus the file and line of a failed check.
+
+- Python runs `unittest` tests and `test_*.py` files in the full runtime.
+- JavaScript and TypeScript use the test API of the runtime.
+- C and C++ read failed `assert` calls.
+- Add or edit a case with the case editor. A case can compare exact text, trimmed text, tokens, numbers within a tolerance, unordered lines, or a pattern.
+
+## Open a code cell in the code studio
+
+When the code studio is on, a code cell has an Open in code studio button. The command is "Open code block in Code studio". It asks first, then moves the cell into a project file with the same text and language, and opens the studio on it.

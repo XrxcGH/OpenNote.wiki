@@ -72,3 +72,7 @@ Not tracked yet: paragraph splits and joins, paragraph formatting in suggestions
 - The styles gallery does not preview the style in the page.
 - The ruler does not move markers for right-to-left text beyond mirroring.
 - The default tab interval set in the Format pane is stored on this device.
+
+## Find with format
+
+The Find bar can search for formatting as well as text. Choose Bold or Italic as the criterion, and the bar shows only the matches with that format. It says "No matches" when nothing fits. The Language menu and right-to-left paragraphs are also checked with keyboard and screen readers.
