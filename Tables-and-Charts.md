@@ -18,6 +18,20 @@ A smart table holds typed columns, formulas, and several views of the same rows.
 
 Add a calculated column and type a formula, such as `=Price * Qty`. The column fills in for every row and stays up to date as you edit.
 
+## Spreadsheet editing
+
+- **Fill handle.** Drag the small square at the corner of a selection to fill. Numbers continue as a line or a growth. Dates move by day, weekday, month, or year. Month and weekday names repeat in a cycle. Formulas shift with the fill. Hold Ctrl to copy. After a drop, choose Copy cells, Fill series, Fill formatting only, or Fill without formatting.
+- **Row and column edges.** Double-click an edge to fit the row or column to its text. On a touch screen, double-tap the edge.
+- **Borders.** Use Draw border and Erase border to draw on the grid lines.
+- **Format Cells.** Press Ctrl+1. The dialog has Number, Alignment, Font, Border, and Fill tabs, with a live preview. The Number tab has 12 categories and a custom code field. A broken code shows where the error is.
+- **Named cell styles.** Use 16 built-in styles, such as Heading, Total, Input, Output, Good, Bad, and Accent 1 to 6. Make your own from a selected cell. Changing a style updates every cell that uses it. One Undo reverts the change.
+- **Format painter.** Copy the format of one cell and paint it onto others.
+- **Copy and paste.** Copied cells keep their formats, formulas, and merges. Pasting from Excel or Google Sheets keeps formulas and number formats where it can. A spreadsheet pasted on a page becomes a table.
+- **Export to Excel.** The `.xlsx` file keeps formulas, cached values, number formats, fonts, fills, borders, column widths, row heights, freeze panes, hidden rows and columns, merges, validation, conditional formats, and notes.
+- **Large tables.** A table with more than 2,000 rows draws only the rows on screen. Scrolling stays smooth, and find and screen readers still reach every row.
+
+Nobody has tried these tools by hand in the built app yet.
+
 ## Views
 
 A table can show its rows as a board, a calendar, a gallery, or a timeline. The rows do not change. Only the view does.

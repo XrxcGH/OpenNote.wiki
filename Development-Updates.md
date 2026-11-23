@@ -2,6 +2,12 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 23, 2026: Spreadsheet editing in tables
+
+Tables get a fill handle, row and column fit, border drawing, a Format Cells dialog (Ctrl+1), named cell styles, and a format painter. Copy and paste keep formats and formulas from Excel and Google Sheets. Excel export keeps formulas, styles, and layout. Tables with more than 2,000 rows draw only the rows on screen. The details are in [Tables and charts](Tables-and-Charts#spreadsheet-editing).
+
+Nobody has tried the new tools by hand in the built app yet.
+
 ## Nov 23, 2026: Code fixes, a tests panel, and code cell upgrades
 
 Code cells get quick fixes and short explanations for common errors. Press Ctrl+. on a line with a problem. The details are in [Code cells](Code-Cells#quick-fixes-and-explanations).
