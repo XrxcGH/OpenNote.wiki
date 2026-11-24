@@ -93,3 +93,9 @@ The Tests panel finds the tests in your code and lists them by class or describe
 ## Open a code cell in the code studio
 
 When the code studio is on, a code cell has an Open in code studio button. The command is "Open code block in Code studio". It asks first, then moves the cell into a project file with the same text and language, and opens the studio on it.
+
+## Recent fixes
+
+- Changing the language renames the main file to the new extension.
+- Scripts can use `setTimeout`, `setInterval`, and `console.table`. Timers run in virtual time and count toward the time limit.
+- A run uses the time limit set in Settings, and a missing pack shows a clear message.

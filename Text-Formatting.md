@@ -76,3 +76,9 @@ Not tracked yet: paragraph splits and joins, paragraph formatting in suggestions
 ## Find with format
 
 The Find bar can search for formatting as well as text. Choose Bold or Italic as the criterion, and the bar shows only the matches with that format. It says "No matches" when nothing fits. The Language menu and right-to-left paragraphs are also checked with keyboard and screen readers.
+
+## Recent fixes
+
+- A typed tag with an escaped hash is renamed with the rest of the tags.
+- Ctrl+E is one undo step. Redo keeps its place after undo.
+- The reading font has a true italic face.

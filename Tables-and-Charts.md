@@ -82,3 +82,8 @@ Tables have 55 financial functions. They cover time value of money, depreciation
 - Rate functions such as IRR, RATE, and XIRR start from the guess you give. If the first try fails, the app scans for a root near that guess.
 - The finance code loads when you first use one of these functions. Until it loads, the cell shows #BUSY! and then the answer.
 - A few results can differ from the reference apps in the last digits. For example, ODDLPRICE follows the documented formula.
+
+## Recent fixes
+
+- New tables are saved in the current sheet format.
+- A formula cell that shows a result selects its cell on one click. Double-click or F2 starts editing.

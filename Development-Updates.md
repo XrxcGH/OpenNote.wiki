@@ -2,6 +2,20 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 24, 2026: Fixes from the walk-through
+
+A full walk of the beta found bugs in every area. Fixes for the most visible ones are now in beta.
+
+- Writing: a typed tag with an escaped hash renames correctly. Ctrl+E is one undo step, and redo keeps its place after undo. Typing near the right edge of the page keeps the caret box on the page. The reading font has a real italic.
+- Tables: new tables use the current sheet format. Formula results select the cell on one click. Double-click and F2 still edit.
+- Code studio: the language change renames the main file. Scripts can use timers and `console.table`. Code cells show the time limit from Settings and a clear message when a pack is missing.
+- Audio: trim silence keeps quiet speech in a noisy room. A split takes one undo, not three.
+- Sync and packs: two profiles of one user keep their own device keys. The page can load Pyodide from its pack.
+- Layout and touch: many targets are at least the touch size. Focus rings and the ruler handles are no longer clipped. Toasts no longer cover a focused line in the transcript.
+- Tools: the fluid heat tool reads two-number lines. The fields in the signal tools accept several lines. The step check reads more clearly.
+
+Some reports were not reproduced, and some fixes were not measured in the built app. Those are listed in the lane notes, not here. Nobody has tried these fixes by hand in the built app yet.
+
 ## Nov 23, 2026: Spreadsheet editing in tables
 
 Tables get a fill handle, row and column fit, border drawing, a Format Cells dialog (Ctrl+1), named cell styles, and a format painter. Copy and paste keep formats and formulas from Excel and Google Sheets. Excel export keeps formulas, styles, and layout. Tables with more than 2,000 rows draw only the rows on screen. The details are in [Tables and charts](Tables-and-Charts#spreadsheet-editing).
