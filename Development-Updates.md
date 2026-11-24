@@ -2,6 +2,20 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 24, 2026: Second round of walk-through fixes
+
+The second round of fixes is now in beta. It covers ink, saving, the shell, tools, code, and math.
+
+- Ink: the Shapes menu opens next to its button. Ink no longer draws when you tap a toolbar or menu. Ink stays on its table cell as rows move. Lasso selections can rotate 90 degrees, and Ctrl+C and Ctrl+V copy ink.
+- Saving: an outside edit that keeps the same revision is kept as a conflict copy, not overwritten. A damaged page opens again from its newest saved version. A page that is not saving says why.
+- Notes folder: notebooks in a missing folder show as missing. Notebooks that a sync brings in show up without a restart.
+- Audio: removing a recording part clears its undo, so saves no longer fail. Flags follow the track timeline.
+- Shell: settings and forms fit narrow windows. Search keeps your place. Open tabs come back at start. Settings only show features that are on.
+- Tools: the calculator reads degrees and shows statistics for pairs. Imported spreadsheets keep alignment and dates. Exported spreadsheets write dates and percents as typed values.
+- Code and math: code studio gets completions. A line such as x=-4, x=1 reads as two answers. Code cells report failed runs after the time limit.
+
+Some reports were not reproduced. Some fixes were not checked by hand in the built app yet.
+
 ## Nov 24, 2026: Fixes from the walk-through
 
 A full walk of the beta found bugs in every area. Fixes for the most visible ones are now in beta.

@@ -74,3 +74,10 @@ While a section is unlocked, OpenNote keeps its newest changes in memory and sea
 Pages can't move into or out of a protected section, and they skip the Trash. Deleting one deletes it for good, after a warning. Recordings aren't available in protected sections yet. Remove protection writes the pages back as plain files.
 
 Backups made after you protect a section hold it encrypted. Backups made before still hold its pages in plain text. The drive may also keep old copies of the removed plain files for a while.
+
+## Recent changes
+
+- A damaged page can be restored from its newest saved version.
+- An outside edit that keeps the same revision is kept as a conflict copy.
+- Notebooks whose folder is missing are marked as missing in the notebook list.
+- The page says why it is not saving, and how to fix it.

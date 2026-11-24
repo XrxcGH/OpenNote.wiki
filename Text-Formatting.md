@@ -82,3 +82,10 @@ The Find bar can search for formatting as well as text. Choose Bold or Italic as
 - A typed tag with an escaped hash is renamed with the rest of the tags.
 - Ctrl+E is one undo step. Redo keeps its place after undo.
 - The reading font has a true italic face.
+
+## Recent changes
+
+- Ctrl+Shift+A applies all caps in text fields.
+- The find bar fits narrow windows and does not overlap its buttons.
+- Code blocks keep their copy and language buttons above the code.
+- Deleting every text block on an empty page keeps one empty text block.

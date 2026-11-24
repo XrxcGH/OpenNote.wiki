@@ -156,3 +156,10 @@ Choose **Layers** in the command list to keep ink apart. Each layer has a name, 
 ## Writing in text fields with the pen
 
 In Settings, Pen and touch, turn on **Write in text fields with the pen**. Then touching the search box, a rename field, or a table cell with the pen opens the handwriting panel of Windows, and what you write there is typed into the field. The panel is Windows' own. If it doesn't appear, check that the handwriting panel is turned on in Windows settings under Bluetooth & devices, Pen & Windows Ink. Fingers and the mouse work as before.
+
+## Recent changes
+
+- Shapes and Convert to text work from the More menu and from a lasso selection.
+- Lasso selections rotate 90 degrees from the selection bar.
+- Ctrl+C and Ctrl+V copy ink strokes within OpenNote.
+- Ink does not draw on toolbars, menus, or dialogs.

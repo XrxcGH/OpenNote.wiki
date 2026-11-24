@@ -111,3 +111,10 @@ Each tab keeps its history on this device, with Copy and Insert. Open a tab stra
 Export a page as PDF and its equations, graphs, and charts print as sharp shapes and text, not as pictures. A smart table's charts follow the table.
 
 Math, the grapher, 3D graphs, the calculator's modes, live solving, and diagrams are built and have been checked by automated tests only. Turning handwritten math into an equation is built, but it reads fractions, roots, exponents, integrals, and matrices from how the strokes are laid out, so write each part clearly apart from the next.
+
+## Recent changes
+
+- The calculator reads deg, degree, and degrees as the degree sign.
+- Two-number pairs show labeled x and y statistics.
+- A line such as x=-4, x=1 reads as two answers, not a system.
+- Simplify and Solve name the part of a problem that is not finished.

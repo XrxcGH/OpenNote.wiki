@@ -99,3 +99,8 @@ When the code studio is on, a code cell has an Open in code studio button. The c
 - Changing the language renames the main file to the new extension.
 - Scripts can use `setTimeout`, `setInterval`, and `console.table`. Timers run in virtual time and count toward the time limit.
 - A run uses the time limit set in Settings, and a missing pack shows a clear message.
+
+## Recent changes
+
+- The code studio offers completions.
+- A failed run after the time limit shows as failed.
