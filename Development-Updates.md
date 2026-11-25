@@ -2,6 +2,18 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 25, 2026: Third round of walk-through fixes
+
+The third round of fixes is now in beta. It covers ink, the shell, tools, and code.
+
+- Ink: an outside edit to a saved page is offered as a reload. An edit with unsaved changes is kept as a conflict copy.
+- Save notices: a page that cannot save says why, with a Retry button.
+- Shell: settings fit narrow windows and large text. Long folder paths wrap.
+- Tools: the calculator reads degrees and shows pair statistics. Imported spreadsheets keep alignment and dates.
+- Code: completions cover console members. Missing packs show a clear prompt.
+
+Some fixes were not checked by hand in the built app yet.
+
 ## Nov 24, 2026: Second round of walk-through fixes
 
 The second round of fixes is now in beta. It covers ink, saving, the shell, tools, code, and math.

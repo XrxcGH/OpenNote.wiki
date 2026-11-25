@@ -159,6 +159,11 @@ In Settings, Pen and touch, turn on **Write in text fields with the pen**. Then 
 
 ## Recent changes
 
+- The Shapes menu opens next to its button.
+- A saved page that an outside edit changed asks before it reloads.
+- An outside edit with unsaved changes is kept as a conflict copy.
+- Save-blocked and open-failed notices show a Retry button.
+
 - Shapes and Convert to text work from the More menu and from a lasso selection.
 - Lasso selections rotate 90 degrees from the selection bar.
 - Ctrl+C and Ctrl+V copy ink strokes within OpenNote.

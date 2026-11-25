@@ -114,6 +114,9 @@ Math, the grapher, 3D graphs, the calculator's modes, live solving, and diagrams
 
 ## Recent changes
 
+- The calculator reads degrees and shows statistics for pairs of values.
+- A line such as x=-4, x=1 reads as two answers.
+
 - The calculator reads deg, degree, and degrees as the degree sign.
 - Two-number pairs show labeled x and y statistics.
 - A line such as x=-4, x=1 reads as two answers, not a system.

@@ -85,5 +85,8 @@ Tables have 55 financial functions. They cover time value of money, depreciation
 
 ## Recent fixes
 
+- Imported spreadsheets keep their column alignment and dates.
+- Exported spreadsheets write dates and percents as typed values.
+
 - New tables are saved in the current sheet format.
 - A formula cell that shows a result selects its cell on one click. Double-click or F2 starts editing.

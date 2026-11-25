@@ -96,6 +96,10 @@ When the code studio is on, a code cell has an Open in code studio button. The c
 
 ## Recent fixes
 
+- Code studio offers completions for console members.
+- A pack-missing run shows Download and Cancel in the console.
+- A failed run past the time limit is reported as failed.
+
 - Changing the language renames the main file to the new extension.
 - Scripts can use `setTimeout`, `setInterval`, and `console.table`. Timers run in virtual time and count toward the time limit.
 - A run uses the time limit set in Settings, and a missing pack shows a clear message.
