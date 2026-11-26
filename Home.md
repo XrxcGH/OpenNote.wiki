@@ -16,7 +16,7 @@ Your notes stay in plain folders on your own computer. OpenNote needs no account
 
 ## Where things stand
 
-OpenNote is in beta testing. The current build is Beta 12 (0.1.0-beta.12). Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16). They are now in beta testing. Beta 12 adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and many fixes. Promotion into `main` is in review. See [Development updates](Development-Updates), [Release notes for Beta 8](Release-Notes-Beta-8) and [Roadmap and status](Roadmap-and-Status).
+OpenNote is in beta testing. The current build is Beta 12 (0.1.0-beta.12). Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16). They are now in beta testing. Beta 12 adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and many fixes. Beta 12 was merged into `main` on 2026-11-26 through pull request #242. No release or tag exists yet. See [Development updates](Development-Updates), [Release notes for Beta 8](Release-Notes-Beta-8) and [Roadmap and status](Roadmap-and-Status).
 
 To try it, follow [Getting started](Getting-Started) and [Installing and updating](Installing-and-Updating). The beta exe is unsigned, so Windows will warn you; choose More info, then Run anyway. Most features have not been tried by hand yet, so use the [test checklist](Testing-the-beta) to report what you find.
 

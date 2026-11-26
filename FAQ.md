@@ -10,7 +10,7 @@ An open-source note-taking app that combines writing, drawing, and recording in 
 
 ### Can I use it today?
 
-It is in beta testing. Phases 0 to 4 are done, and Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through pull request #16. They are now in beta testing. Beta 8 is the current test build. The beta files are unsigned, and most features have not been tried by hand. See [Installing and updating](Installing-and-Updating) and [Release notes for Beta 8](Release-Notes-Beta-8).
+It is in beta testing. Phases 0 to 4 are done, and Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through pull request #16. They are now in beta testing. Beta 12 is the current test build. It was merged into `main` on 2026-11-26. No release or tag exists yet. The beta files are unsigned, and most features have not been tried by hand. See [Installing and updating](Installing-and-Updating) and [Release notes for Beta 8](Release-Notes-Beta-8).
 
 ### Is it free?
 

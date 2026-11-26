@@ -2,9 +2,13 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
-## Nov 26, 2026: Beta 12 is ready to promote
+## Nov 26, 2026: Beta 12 is merged into main
 
-Beta 12 (0.1.0-beta.12) is ready to move from `beta` into `main`. The promotion is [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). It is not merged yet: one code-scanning alert is under review. `main` still points at the older merge. This is a plain merge, not a release. No version tag or release exists.
+Beta 12 (0.1.0-beta.12) was merged from `beta` into `main` on 2026-11-26 through [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). The merge commit is 9f9e1729fc6c8c2907642f9686175e48932deddd. The `beta` branch stays and points at the same commit. This is a plain merge, not a release. No version tag or release exists yet. A release needs the maintainer's tag and the signing setup.
+
+A test exe was built from that commit and delivered to a folder named OpenNote-Beta12. It is unsigned.
+
+Still to test by hand: a real stylus and palm rejection, microphone speech, printing, native file dialogs, Windows Hello, connector sign-in, and the real clipboard.
 
 What is in it:
 

@@ -2,7 +2,7 @@
 
 OpenNote is built in phases. Each phase adds a small set of features and ends with an exit gate: tests and measurements that must pass before the next phase counts as done. The plan has no dates on purpose. The gates decide when to move on.
 
-Beta 12 (0.1.0-beta.12) is the current test build, on the `beta` branch. It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and hardening and fixes from several walk-throughs. Promotion into `main` is in review as [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). See [Development updates](Development-Updates) and the older [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
+Beta 12 (0.1.0-beta.12) is the current test build, on `main` and `beta`, which point at the same commit. It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and hardening and fixes from several walk-throughs. Beta 12 was merged into `main` on 2026-11-26 through [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). No release or tag exists yet. See [Development updates](Development-Updates) and the older [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
 
 ## Phases
 
