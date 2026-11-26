@@ -1,6 +1,6 @@
 # FAQ
 
-Answers for the Beta 8 test build. See [Roadmap and status](Roadmap-and-Status) for what is done.
+Answers for the Beta 12 test build. See [Roadmap and status](Roadmap-and-Status) for what is done.
 
 ## Basics
 

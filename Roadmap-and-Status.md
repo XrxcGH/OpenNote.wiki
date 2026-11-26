@@ -2,7 +2,7 @@
 
 OpenNote is built in phases. Each phase adds a small set of features and ends with an exit gate: tests and measurements that must pass before the next phase counts as done. The plan has no dates on purpose. The gates decide when to move on.
 
-Beta 8 is the current test build. It is beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray. Beta 7 was merged into main through [PR #101](https://github.com/XrxcGH/OpenNote/pull/101). See [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
+Beta 12 (0.1.0-beta.12) is the current test build, on the `beta` branch. It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and hardening and fixes from several walk-throughs. Promotion into `main` is in review as [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). See [Development updates](Development-Updates) and the older [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
 
 ## Phases
 
@@ -15,14 +15,14 @@ Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branc
 | 2 | App shell and navigation | Light and dark themes, the notebook tree, the command palette, settings, first-run setup, and the self-updater | Done (Oct 2, 2026, [PR #8](https://github.com/XrxcGH/OpenNote/pull/8)) |
 | 3 | Document model and storage | The note file format, safe saves, crash recovery, undo, Trash, and page history | Done (Oct 2, 2026, [PR #9](https://github.com/XrxcGH/OpenNote/pull/9)) |
 | 4 | Typed notes | Text boxes anywhere on a page, formatting, Markdown shortcuts, images, basic tables, and code blocks | Done (Oct 2, 2026, [PR #15](https://github.com/XrxcGH/OpenNote/pull/15)) |
-| 5 | Ink | Pens, erasers, palm rejection, a lasso, and shape recognition | Built and in beta testing (Beta 8) |
-| 6 | Page views and export | Infinite and paginated pages, paper backgrounds, printing, and PDF export that matches the screen | Built and in beta testing (Beta 8) |
-| 7 | Smart tables and charts | Tables with formulas, sorting, and filters, plus charts made from them | Built and in beta testing (Beta 8) |
-| 8 | Search and linking | Instant search, page links, backlinks, and tags | Built and in beta testing (Beta 8) |
-| 9 | Audio recording | Recording with the microphone and system audio, and notes time-stamped to the sound | Built and in beta testing (Beta 8) |
-| 10 | Math and study tools | Math blocks, a function grapher, flashcards, and quizzes | Built and in beta testing (Beta 8) |
-| 11 | Import and export | Markdown, HTML, Word, and PDF export, and import from OneNote, Evernote, and Markdown folders | Built and in beta testing (Beta 8) |
-| 12 | On-device intelligence | Text in images, handwriting recognition, and transcription that run on your PC | Built and in beta testing (Beta 8) |
+| 5 | Ink | Pens, erasers, palm rejection, a lasso, and shape recognition | Built and in beta testing (Beta 12) |
+| 6 | Page views and export | Infinite and paginated pages, paper backgrounds, printing, and PDF export that matches the screen | Built and in beta testing (Beta 12) |
+| 7 | Smart tables and charts | Tables with formulas, sorting, and filters, plus charts made from them | Built and in beta testing (Beta 12) |
+| 8 | Search and linking | Instant search, page links, backlinks, and tags | Built and in beta testing (Beta 12) |
+| 9 | Audio recording | Recording with the microphone and system audio, and notes time-stamped to the sound | Built and in beta testing (Beta 12) |
+| 10 | Math and study tools | Math blocks, a function grapher, flashcards, and quizzes | Built and in beta testing (Beta 12) |
+| 11 | Import and export | Markdown, HTML, Word, and PDF export, and import from OneNote, Evernote, and Markdown folders | Built and in beta testing (Beta 12) |
+| 12 | On-device intelligence | Text in images, handwriting recognition, and transcription that run on your PC | Built and in beta testing (Beta 12) |
 | 13 | Hardening and beta | Fixes from soak and fuzz tests, an accessibility audit, translation files, and a public beta | Built, waiting on the beta period and code signing |
 | 14 | Windows release | The release checklist, signed exes, and version 1.0.0 | Built, waiting on the beta period, code signing, and the update key |
 

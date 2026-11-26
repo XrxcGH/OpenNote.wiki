@@ -1,6 +1,6 @@
 # Accessibility
 
-Status: built in the Beta 8 test build. Automated accessibility checks run on every pull request that changes the interface, and an NVDA run on Windows records what the screen reader says. A hand test with Narrator and NVDA has not been done yet. See [Roadmap and status](Roadmap-and-Status).
+Status: built and in the Beta 12 test build. Automated accessibility checks run on every pull request that changes the interface, and an NVDA run on Windows records what the screen reader says. A hand test with Narrator and NVDA has not been done yet. See [Roadmap and status](Roadmap-and-Status).
 
 OpenNote aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at the conformance level that most accessibility laws require (AA). Body text goes further and meets the highest level (AAA) of contrast, 7:1.
 

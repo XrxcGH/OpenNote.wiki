@@ -2,6 +2,20 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 26, 2026: Beta 12 is ready to promote
+
+Beta 12 (0.1.0-beta.12) is ready to move from `beta` into `main`. The promotion is [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). It is not merged yet: one code-scanning alert is under review. `main` still points at the older merge. This is a plain merge, not a release. No version tag or release exists.
+
+What is in it:
+
+- Text: Word-level formatting for typed notes.
+- Tables: Excel-level tables with formulas, number formats, validation, conditional formats, and Excel export.
+- Code: the in-app code studio with a project editor, runtimes, and completions.
+- Files: note formats v2, with older notes still opening.
+- Hardening: about 190 bugs fixed after four real-app walk-throughs. All feature lanes except one are merged.
+
+Still to test by hand: a real stylus and palm rejection, microphone speech and transcription, printing, native file dialogs, Windows Hello, connector sign-in, and the real clipboard. The built exe is not delivered yet. The delivered folder name will be added here once it exists.
+
 ## Nov 25, 2026: Third round of walk-through fixes
 
 The third round of fixes is now in beta. It covers ink, the shell, tools, and code.

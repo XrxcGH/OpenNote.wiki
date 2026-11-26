@@ -1,6 +1,6 @@
 # Repository map
 
-Where things live in the [OpenNote repository](https://github.com/XrxcGH/OpenNote), as of the `beta` branch for Beta 8. The `main` branch has the same layout, without the work that waits on `beta`.
+Where things live in the [OpenNote repository](https://github.com/XrxcGH/OpenNote), as of the `beta` branch for Beta 12. The `main` branch has the same layout, without the work that waits on `beta`.
 
 ## Top-level folders
 
