@@ -2,6 +2,20 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 29, 2026: Fourth round of walk-through fixes
+
+The fourth round of fixes is now in beta. It covers ink, storage, page blocks, search, and the shell.
+
+- Ink: a page that is wider than the window pans sideways. Draw tab tools and options have tooltips. Pen swatches show their colors in high contrast mode.
+- Storage: Restore from page history keeps a copy of the damaged file. A page whose notes folder is missing offers "Choose a notes folder". Backup failures say why.
+- Privacy: a damaged privacy file turns Work offline on. Background network traffic from the browser engine is off in every window.
+- Shell: the window menu opens without freezing other windows. Settings fit narrow windows and large text. A clear message shows when the profile path is too long.
+- Blocks: table column edges stay on their borders after a drag. Pasted HTML no longer trips the content security policy. Missing images and recordings show "File missing".
+- Search: results no longer overlap. Long lists show "Show more results". Undo in the title bar also undoes armed changes.
+- Tools: the calculator reads decimal commas. Dates follow the app language.
+
+Some fixes were not checked by hand in the built app yet.
+
 ## Nov 26, 2026: Beta 12 is merged into main
 
 Beta 12 (0.1.0-beta.12) was merged from `beta` into `main` on 2026-11-26 through [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). The merge commit is 9f9e1729fc6c8c2907642f9686175e48932deddd. The `beta` branch stays and points at the same commit. This is a plain merge, not a release. No version tag or release exists yet. A release needs the maintainer's tag and the signing setup.

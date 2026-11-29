@@ -59,3 +59,8 @@ In the linked pages pane, Link all shows every place the title appears without a
 ## Collections inside a page
 
 Type / and choose Insert a live collection, or use the Insert tab. Pick the pages of this section or a collection you saved. The block shows them as a list, table, board, calendar, or gallery and updates as your notes change.
+
+## Recent changes
+
+- Search results are a list that scrolls. Long lists show "Show more results" in steps of 50.
+- Undo in the title bar also undoes an armed change set.

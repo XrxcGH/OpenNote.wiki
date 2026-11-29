@@ -168,3 +168,7 @@ In Settings, Pen and touch, turn on **Write in text fields with the pen**. Then 
 - Lasso selections rotate 90 degrees from the selection bar.
 - Ctrl+C and Ctrl+V copy ink strokes within OpenNote.
 - Ink does not draw on toolbars, menus, or dialogs.
+
+- A page wider than the window pans sideways when you zoom in and draw past the text.
+- Draw tab tools and options show a tooltip. Pen swatches show their colors in high contrast mode.
+- The Measure tool's keyboard crosshair is 24 by 24 pixels.

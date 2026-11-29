@@ -81,3 +81,7 @@ Backups made after you protect a section hold it encrypted. Backups made before 
 - An outside edit that keeps the same revision is kept as a conflict copy.
 - Notebooks whose folder is missing are marked as missing in the notebook list.
 - The page says why it is not saving, and how to fix it.
+
+- Restore from page history keeps a copy of the damaged page file in the page's damaged folder first.
+- A page whose notes folder is gone offers "Choose a notes folder".
+- A failed backup gives the cause in the Storage settings and in a message.

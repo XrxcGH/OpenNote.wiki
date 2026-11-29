@@ -94,3 +94,9 @@ Open the command palette (Ctrl+K) to find any command or page by name. Many acti
 ## More windows
 
 A tool, such as the timers or the calculator, can pop out into its own window. A page can open in a new window from its tab menu. Both stay in sync with the main window.
+
+## Recent changes
+
+- The window menu opens without freezing other windows.
+- Settings fit narrow windows and large text. Small windows keep the caption buttons usable.
+- A message names the profile folder when its path is too long for WebView2.

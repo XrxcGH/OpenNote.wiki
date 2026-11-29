@@ -54,3 +54,8 @@ The program holds no personal data. Your notes are plain folders in a notes fold
 - Password-protected sections, Trash, and page history are on [Note storage and safety](Note-Storage-and-Safety).
 - The [security policy](https://github.com/XrxcGH/OpenNote/blob/main/SECURITY.md) explains how to report a problem privately.
 - Sync is end-to-end encrypted. See [Sync](Sync).
+
+## Recent changes
+
+- A damaged privacy file turns Work offline on. The damaged file is kept beside it, and the app shows a notice.
+- The browser engine starts with background network traffic off in every window.

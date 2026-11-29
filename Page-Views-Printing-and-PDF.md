@@ -43,3 +43,9 @@ Presets include a lab notebook, a planner, and a storyboard. You can set a prese
 - Lasso an area to export it as PDF, PNG, SVG, or Word, or copy it as an image.
 
 Page views and paper are built. Print and PDF on lined paper have been checked by tests and by reading the code, and nobody has sent one to a real printer by hand yet. The printer step is checked with a stand-in printer.
+
+## Recent changes
+
+- Table column edges stay on their borders after a column drag.
+- Images and recordings that are missing show "File missing" and stay in place.
+- Pasted HTML no longer triggers content security policy errors.
