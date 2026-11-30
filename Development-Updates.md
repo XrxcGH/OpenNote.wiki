@@ -2,6 +2,16 @@
 
 News about OpenNote, newest first. These entries are written for people who will use the app. The plan behind them is in [Roadmap and status](Roadmap-and-Status). Developers can find the details in [Phase 1 spike results](Phase-1-Spike-Results).
 
+## Nov 29, 2026: Fifth round of walk-through fixes
+
+Fixes from the fifth walk-through round.
+
+- A pasted file attachment no longer lands on top of an audio recording block.
+- Deleting a recovered recording also deletes its audio files.
+- The focus ring on Settings headings is no longer clipped.
+- The Properties pill no longer crosses the title bar in the Notebooks list.
+- The notice for a damaged privacy settings file names the privacy.json file.
+
 ## Nov 29, 2026: Fourth round of walk-through fixes
 
 The fourth round of fixes is now in beta. It covers ink, storage, page blocks, search, and the shell.

@@ -65,7 +65,7 @@ Turn on Check accessibility first in the Export, Print or PDF, or Send dialog. O
 
 ## Moving between blocks
 
-A page holds blocks: text, images, tables, and code. On a document page they stack from top to bottom. On a freeform page, text boxes sit wherever you put them. These keys move between them without the mouse.
+A page holds blocks: text, images, tables, and code. On a document page they stack from top to bottom. On a freeform page, text boxes sit wherever you put them. A pasted file or picture is placed in a free spot, so it never lands on top of a recording block. These keys move between blocks without the mouse.
 
 ![A code block with Python highlighting and its language label](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/block-code-dark.png)
 

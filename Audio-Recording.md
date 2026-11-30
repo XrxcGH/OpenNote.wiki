@@ -13,7 +13,7 @@ Record a lecture or a meeting while you type or write. Your notes are stamped wi
 3. Type or write your notes. Add a flag to mark a moment you want to find again.
 4. Pause, resume, or stop. A recording block appears on the page.
 
-OpenNote reminds you to tell everyone before you record a meeting. If the app stops while it records, it offers to recover the recording the next time you start.
+OpenNote reminds you to tell everyone before you record a meeting. If the app stops while it records, it offers to recover the recording the next time you start. Deleting a recovered recording also deletes its audio files.
 
 ## Play it back
 
