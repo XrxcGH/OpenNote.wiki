@@ -61,7 +61,7 @@ Home has five sections: Recent pages, Pinned pages, Today, Saved searches, and U
 
 *Light theme: [compact-layout-light.png](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/compact-layout-light.png)*
 
-In a narrow window or on a tablet, OpenNote shows one pane at a time. A drawer holds the notebooks, and a bottom bar switches between notebooks, pages, and the page. Undo and redo stay on the title bar.
+In a narrow window or on a tablet, OpenNote shows one pane at a time. A drawer holds the notebooks, and a bottom bar switches between notebooks, pages, and the page. Undo and redo stay on the title bar. On a compact screen with no page area, such as the Notebooks list, the Properties pill is hidden, so it never crosses the title bar.
 
 ## Focus mode, keep on top, and docking
 

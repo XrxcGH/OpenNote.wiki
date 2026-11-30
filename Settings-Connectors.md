@@ -1,6 +1,6 @@
 # Settings
 
-Press Ctrl+, to open Settings. A list of sections is on the left. Choose a section to see its options. Choose **Back to notes** to return. Changes take effect as you make them.
+Press Ctrl+, to open Settings. A list of sections is on the left. Choose a section to see its options. Choose **Back to notes** to return. Changes take effect as you make them. Focus rings on section headings are drawn in full, never cut off at the edge of the list.
 
 ![Appearance in Settings, with theme cards, page color, text size, and interface size](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/settings-appearance-dark.png)
 

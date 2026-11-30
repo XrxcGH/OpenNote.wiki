@@ -57,5 +57,5 @@ The program holds no personal data. Your notes are plain folders in a notes fold
 
 ## Recent changes
 
-- A damaged privacy file turns Work offline on. The damaged file is kept beside it, and the app shows a notice.
+- A damaged privacy.json file turns Work offline on. The damaged file is kept beside it, and the app shows a notice that names privacy.json.
 - The browser engine starts with background network traffic off in every window.
