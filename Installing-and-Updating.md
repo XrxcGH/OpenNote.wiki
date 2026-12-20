@@ -1,6 +1,6 @@
 # Installing and updating
 
-The current test build is Beta 12 (0.1.0-beta.12). It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and many fixes. There is no release or tag yet. Beta 12 is on `main` and `beta`, which point at the same commit. To build it, run `git switch main`, `npm install`, and `npx tauri build --no-bundle --target x86_64-pc-windows-msvc`. The [README](https://github.com/XrxcGH/OpenNote#try-the-beta) has the details. Releases will appear on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). The beta exe is unsigned and has no update key, so it does not update itself yet. A public beta opens in Phase 13, and the first signed release with auto-update ships as version 1.0.0 in Phase 14.
+Beta builds are on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). Open the newest release, then pick your file under Assets. [Getting started](Getting-Started#download-opennote) says which file fits your computer. After that, the beta updates itself. To build OpenNote from source instead, see the [README](https://github.com/XrxcGH/OpenNote#try-the-beta). The first stable release ships as version 1.0.0 in Phase 14.
 
 OpenNote is one file, and it never needs administrator rights.
 
@@ -12,7 +12,7 @@ Each release ships three Windows files: `OpenNote_Windows64.exe` for 64-bit PCs,
 
 The first time it starts, setup offers to move OpenNote into your own Programs folder (`%LOCALAPPDATA%\Programs\OpenNote`) and add it to the Start menu. After the move, OpenNote also shows in Windows Settings, then Apps, then Installed apps, with its version.
 
-To update the unsigned beta by hand, build the latest `beta` branch again, quit the app, and replace your current exe.
+You download the beta only once. After that, it finds, checks, and installs each new beta by itself.
 
 ## Remove OpenNote
 
@@ -24,7 +24,7 @@ The beta has a Mac build (`OpenNote_macOS.dmg`) and a Linux build (`OpenNote_Lin
 
 ## When updates arrive
 
-Once a signed release exists, OpenNote checks for updates in the background and installs them the way you chose in Settings, then Updates. A download that stops partway, because the PC slept or the network dropped, carries on from where it stopped the next time. On a metered network, such as a phone hotspot, automatic updates wait until you are on a network without a data limit. The update notice shows the release notes for the new version.
+OpenNote checks for updates in the background and installs them the way you chose in Settings, then Updates. A download that stops partway, because the PC slept or the network dropped, carries on from where it stopped the next time. On a metered network, such as a phone hotspot, automatic updates wait until you are on a network without a data limit. The update notice shows the release notes for the new version.
 
 Every update is checked against its signature before it is installed, whether it was downloaded in one go or in parts.
 

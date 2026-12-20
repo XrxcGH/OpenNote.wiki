@@ -1,12 +1,12 @@
 # Getting started
 
-OpenNote is in beta testing. The current build is Beta 8: beta 7 plus the finish-all lanes, the title bar and Saved fixes, and a dark theme that is a neutral gray. See [Release notes for Beta 8](Release-Notes-Beta-8). Read [Installing and updating](Installing-and-Updating) for how to get a build. On a Mac or Linux, read [macOS and Linux](macOS-and-Linux).
+OpenNote is in beta testing. Each beta on the [Releases page](https://github.com/XrxcGH/OpenNote/releases) lists what changed in it. Read [Installing and updating](Installing-and-Updating) for how to get a build. On a Mac or Linux, read [macOS and Linux](macOS-and-Linux).
 
 ![The setup welcome step in the dark theme, with the desk by the window](https://raw.githubusercontent.com/XrxcGH/OpenNote/beta/docs/screens/setup-welcome-dark.png)
 
 ## Download OpenNote
 
-There is no release yet. To try the beta, build it from the `beta` branch: run `git switch beta`, `npm install`, and `npx tauri build --no-bundle --target x86_64-pc-windows-msvc`. The [README](https://github.com/XrxcGH/OpenNote#try-the-beta) has the details. Once a release exists, it will appear on the [Releases page](https://github.com/XrxcGH/OpenNote/releases). OpenNote is one file, and a release will hold these files. Pick the one that matches your PC.
+Download OpenNote from the [Releases page](https://github.com/XrxcGH/OpenNote/releases). Open the newest release, then pick your file under Assets. OpenNote is one file, and each release holds these files. Pick the one that matches your PC.
 
 | File | Choose it if |
 |---|---|
@@ -19,6 +19,8 @@ There is no release yet. To try the beta, build it from the `beta` branch: run `
 To check a Windows PC, open Settings, then System, then About. "System type" says whether it is 64-bit, 32-bit, or Arm-based.
 
 A release also holds files that end in `.sig` and a file named `latest.json`. You don't need them. OpenNote uses them to find and check updates.
+
+The betas are not code signed yet. On Windows, SmartScreen warns about an unknown publisher. Choose More info, then Run anyway. On a Mac, open System Settings, then Privacy & Security, and choose Open Anyway. After that, the beta updates itself. To build OpenNote from source instead, see the [README](https://github.com/XrxcGH/OpenNote#try-the-beta).
 
 OpenNote runs on Windows 10 (version 22H2) and Windows 11. It uses Microsoft Edge WebView2, which is already part of both. If it is missing, OpenNote offers Microsoft's small installer.
 

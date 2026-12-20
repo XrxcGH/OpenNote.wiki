@@ -2,7 +2,7 @@
 
 This page is for maintainers. It summarizes how a release works. The full guide, with every command, is [docs/RELEASING.md](https://github.com/XrxcGH/OpenNote/blob/main/docs/RELEASING.md). The reasons behind the process are in [section 9 of the development plan](https://github.com/XrxcGH/OpenNote/blob/main/docs/DEVELOPMENT.md#9-distribution-and-updates).
 
-Beta builds are unsigned test builds. Code signing and the update key are the owner's, so the first signed release waits on them and on the beta period in Phase 13.
+Beta builds are test builds without code signing. They carry update signatures, so they update themselves. Code signing is the owner's, so the first signed release waits on it and on the beta period in Phase 13.
 
 ## The short version
 

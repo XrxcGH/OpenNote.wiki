@@ -2,11 +2,11 @@
 
 OpenNote is built in phases. Each phase adds a small set of features and ends with an exit gate: tests and measurements that must pass before the next phase counts as done. The plan has no dates on purpose. The gates decide when to move on.
 
-Beta 12 (0.1.0-beta.12) is the current test build, on `main` and `beta`, which point at the same commit. It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and hardening and fixes from several walk-throughs. Beta 12 was merged into `main` on 2026-11-26 through [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). No release or tag exists yet. See [Development updates](Development-Updates) and the older [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
+Beta 12 (0.1.0-beta.12) is the current test build, on `main` and `beta`, which point at the same commit. It adds Word-level text formatting, Excel-level tables, the in-app code studio, note formats v2, and hardening and fixes from several walk-throughs. Beta 12 was merged into `main` on 2026-11-26 through [PR #242](https://github.com/XrxcGH/OpenNote/pull/242). Beta builds are on the [Releases page](https://github.com/XrxcGH/OpenNote/releases), and they update themselves. See [Development updates](Development-Updates) and the older [Release notes for Beta 8](Release-Notes-Beta-8). A public beta opens in Phase 13, and version 1.0.0 ships in Phase 14.
 
 ## Phases
 
-Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16). They are now in beta testing. Phases 13 and 14 also wait on the beta period, code signing, and the update key.
+Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branch and merged into `main` on 2026-10-29 through [pull request #16](https://github.com/XrxcGH/OpenNote/pull/16). They are now in beta testing. Phases 13 and 14 also wait on the beta period and code signing.
 
 | Phase | Name | What it delivers | Status |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Phases 0 to 4 are done and merged. Phases 5 to 14 were built on the `beta` branc
 | 11 | Import and export | Markdown, HTML, Word, and PDF export, and import from OneNote, Evernote, and Markdown folders | Built and in beta testing (Beta 12) |
 | 12 | On-device intelligence | Text in images, handwriting recognition, and transcription that run on your PC | Built and in beta testing (Beta 12) |
 | 13 | Hardening and beta | Fixes from soak and fuzz tests, an accessibility audit, translation files, and a public beta | Built, waiting on the beta period and code signing |
-| 14 | Windows release | The release checklist, signed exes, and version 1.0.0 | Built, waiting on the beta period, code signing, and the update key |
+| 14 | Windows release | The release checklist, signed exes, and version 1.0.0 | Built, waiting on the beta period and code signing |
 
 ## Built since the phase plan
 

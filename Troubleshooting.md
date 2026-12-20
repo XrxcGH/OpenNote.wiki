@@ -6,7 +6,7 @@ This page covers known problems in the Beta 8 test build and the safety nets tha
 
 The beta builds are not code-signed. Code signing is reserved for the official releases.
 
-1. Get OpenNote only from the project's own repository. There is no release yet, so build the `beta` branch. Once a release exists, download it only from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
+1. Get OpenNote only from the project's own repository. Download it only from the [Releases page](https://github.com/XrxcGH/OpenNote/releases).
 2. If Edge says the file "isn't commonly downloaded", choose Keep.
 3. If Windows SmartScreen shows "Windows protected your PC", select More info, then Run anyway.
 
